@@ -1,0 +1,54 @@
+{
+  "repo": "enterprise-genai-workforce-impact-dataset",
+  "release": "v2026.12",
+  "files": [
+    {
+      "file": "Enterprise_GenAI_Adoption_Impact.parquet",
+      "rows": 100000,
+      "bytes": 1746380,
+      "columns": [
+        {
+          "column": "Company Name",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Industry",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Country",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "GenAI Tool",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Adoption Year",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Number of Employees Impacted",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "New Roles Created",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Training Hours Provided",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Productivity Change (%)",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Employee Sentiment",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 1000
+    }
+  ]
+}

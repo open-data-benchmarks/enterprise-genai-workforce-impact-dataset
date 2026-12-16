@@ -1,0 +1,1001 @@
+Company Name,Industry,Country,GenAI Tool,Adoption Year,Number of Employees Impacted,New Roles Created,Training Hours Provided,Productivity Change (%),Employee Sentiment
+Davis LLC Pvt. Ltd.,Healthcare,USA,Mixtral,2022,5277,8,657,25.2,"Productivity increased, but theres anxiety about job security. Job rotations have increased."
+"Roberts, Holland and Bradshaw Pvt. Ltd.",Telecom,South Africa,Claude,2023,18762,17,23021,27.5,"We now finish tasks faster, but some older employees are struggling. Clients now expect faster results due to AI use."
+Roman Inc Pvt. Ltd.,Advertising,India,Gemini,2023,11307,17,4680,11.5,"Productivity increased, but theres anxiety about job security. It changed how we communicate internally."
+Nguyen-Strickland Pvt. Ltd.,Technology,UK,Groq,2023,18834,12,1750,7.0,"AI helped me reduce repetitive tasks, but learning curve was steep. It changed how we communicate internally."
+Jackson PLC Pvt. Ltd.,Hospitality,UK,LLaMA,2024,8364,22,3925,2.5,"Job roles have shifted a lot, which is both good and scary. Clients now expect faster results due to AI use."
+Forbes Ltd Pvt. Ltd.,Entertainment,Switzerland,Gemini,2022,16082,16,11485,19.9,"New roles are exciting; transition was smoother than expected. Overall, its a big shift."
+"Barker, Williams and Lynch Pvt. Ltd.",Telecom,South Africa,Mixtral,2022,994,11,2593,6.6,"Job roles have shifted a lot, which is both good and scary. Overall, its a big shift."
+"Wheeler, Warner and Brown Pvt. Ltd.",Advertising,USA,Groq,2022,16429,16,11692,20.4,Collaboration improved; documentation and meetings are more efficient. My team adapted faster than others.
+"Ramirez, Wells and Cochran Pvt. Ltd.",Technology,South Korea,Gemini,2022,12952,7,22484,29.5,Theres concern that AI will replace some of us soon. My team adapted faster than others.
+Morris Inc Pvt. Ltd.,Legal Services,Switzerland,ChatGPT,2022,4144,24,20689,33.3,I love using AI—it makes my job easier and more fun. It changed how we communicate internally.
+Neal and Sons Pvt. Ltd.,Entertainment,Canada,Gemini,2023,10799,21,2672,22.4,"Job roles have shifted a lot, which is both good and scary. Job rotations have increased."
+Russell-Brown Pvt. Ltd.,Transportation,UK,Gemini,2022,14721,25,24129,12.4,"Job roles have shifted a lot, which is both good and scary. Internal newsletters now highlight AI use cases."
+Moore Inc Pvt. Ltd.,Retail,Canada,Mixtral,2022,10562,29,11833,28.3,"Job roles have shifted a lot, which is both good and scary. Job rotations have increased."
+Cantu Inc Pvt. Ltd.,Transportation,USA,Claude,2022,6908,13,18708,33.6,Collaboration improved; documentation and meetings are more efficient. HR hosted webinars weekly.
+Fisher PLC Pvt. Ltd.,Healthcare,UK,Gemini,2024,9583,13,10291,2.9,"AI helped me reduce repetitive tasks, but learning curve was steep. Monthly town halls discuss the AI rollout."
+"Garcia, Watts and Singh Pvt. Ltd.",Technology,India,ChatGPT,2024,17257,1,4167,6.1,Collaboration improved; documentation and meetings are more efficient. My team adapted faster than others.
+Johnson PLC Pvt. Ltd.,Advertising,Brazil,Mixtral,2023,249,22,1574,20.6,"We now finish tasks faster, but some older employees are struggling. Overall, its a big shift."
+Wright Inc Pvt. Ltd.,Legal Services,UAE,Claude,2022,8697,29,21301,9.2,Theres concern that AI will replace some of us soon. Clients now expect faster results due to AI use.
+"Bradley, Lewis and Smith Pvt. Ltd.",Healthcare,Singapore,Claude,2024,18804,24,16397,10.4,"Productivity increased, but theres anxiety about job security. My team adapted faster than others."
+Taylor-Gonzalez Pvt. Ltd.,Utilities,South Korea,LLaMA,2022,14352,27,3750,25.5,Theres concern that AI will replace some of us soon. HR hosted webinars weekly.
+Hawkins-Larsen Pvt. Ltd.,Healthcare,Germany,Mixtral,2022,18513,6,16373,19.0,I love using AI—it makes my job easier and more fun. My team adapted faster than others.
+Stewart-Chang Pvt. Ltd.,Finance,USA,Gemini,2024,5887,16,12534,32.5,"Productivity increased, but theres anxiety about job security. Clients now expect faster results due to AI use."
+Rose LLC Pvt. Ltd.,Finance,Australia,Gemini,2022,10914,5,8381,16.5,Theres concern that AI will replace some of us soon. Some departments feel left behind.
+Bell-Mitchell Pvt. Ltd.,Manufacturing,Australia,LLaMA,2024,17481,14,10061,12.1,"Productivity increased, but theres anxiety about job security. My team adapted faster than others."
+Walls-Murray Pvt. Ltd.,Telecom,Singapore,Gemini,2022,5977,6,9895,12.2,"AI helped me reduce repetitive tasks, but learning curve was steep. Job rotations have increased."
+James-Herrera Pvt. Ltd.,Telecom,Singapore,ChatGPT,2023,1078,21,20561,2.5,"Our workflows have improved drastically with generative AI. Overall, its a big shift."
+"Mcconnell, Stevens and Hamilton Pvt. Ltd.",Healthcare,Canada,ChatGPT,2023,5033,26,13139,8.7,"Mixed responses—management excited, staff feel uncertain. Internal newsletters now highlight AI use cases."
+Avila PLC Pvt. Ltd.,Technology,Switzerland,Groq,2023,11739,16,16383,10.9,"We now finish tasks faster, but some older employees are struggling. It changed how we communicate internally."
+Solomon-Spencer Pvt. Ltd.,Retail,Singapore,Gemini,2023,13027,4,2341,32.2,"Job roles have shifted a lot, which is both good and scary. HR hosted webinars weekly."
+Jordan Group Pvt. Ltd.,Legal Services,France,ChatGPT,2024,5341,5,2520,34.9,Our workflows have improved drastically with generative AI. Clients now expect faster results due to AI use.
+"Clements, Thompson and Richards Pvt. Ltd.",Entertainment,UK,LLaMA,2022,15904,11,4289,13.3,Collaboration improved; documentation and meetings are more efficient. It changed how we communicate internally.
+Weaver Ltd Pvt. Ltd.,Advertising,South Africa,LLaMA,2024,13477,18,5831,14.2,"We now finish tasks faster, but some older employees are struggling. It changed how we communicate internally."
+Lawson Group Pvt. Ltd.,Legal Services,Switzerland,ChatGPT,2024,4040,20,10012,28.8,"Mixed responses—management excited, staff feel uncertain. Some departments feel left behind."
+"Velasquez, Peterson and Castaneda Pvt. Ltd.",Retail,Brazil,LLaMA,2023,18161,26,16885,7.2,Theres concern that AI will replace some of us soon. Monthly town halls discuss the AI rollout.
+"Wood, Moyer and Trevino Pvt. Ltd.",Legal Services,Japan,Gemini,2023,16018,18,16599,21.0,"AI helped me reduce repetitive tasks, but learning curve was steep. Clients now expect faster results due to AI use."
+"Harris, Petty and Hudson Pvt. Ltd.",Legal Services,Japan,Groq,2022,15751,20,3480,27.5,"Our workflows have improved drastically with generative AI. Overall, its a big shift."
+Bell and Sons Pvt. Ltd.,Technology,Canada,LLaMA,2024,15115,5,9696,10.1,Our workflows have improved drastically with generative AI. Job rotations have increased.
+"Scott, Stafford and Montes Pvt. Ltd.",Retail,Singapore,Gemini,2023,3487,11,11256,30.9,"AI helped me reduce repetitive tasks, but learning curve was steep. Internal newsletters now highlight AI use cases."
+"Chase, Neal and Shea Pvt. Ltd.",Technology,Canada,ChatGPT,2024,9313,6,23983,10.2,Collaboration improved; documentation and meetings are more efficient. It changed how we communicate internally.
+"Powell, Hoffman and Bonilla Pvt. Ltd.",Technology,Germany,ChatGPT,2023,3672,23,4770,16.7,"We now finish tasks faster, but some older employees are struggling. Overall, its a big shift."
+Ruiz-Gomez Pvt. Ltd.,Telecom,Japan,LLaMA,2022,19797,20,24058,3.6,"Productivity increased, but theres anxiety about job security. Monthly town halls discuss the AI rollout."
+"Ramsey, Castro and Rogers Pvt. Ltd.",Education,UAE,LLaMA,2022,9493,1,21501,17.3,New roles are exciting; transition was smoother than expected. Some departments feel left behind.
+Olsen and Sons Pvt. Ltd.,Finance,Brazil,Claude,2022,2725,20,17914,30.0,New roles are exciting; transition was smoother than expected. Clients now expect faster results due to AI use.
+Barber-Cunningham Pvt. Ltd.,Utilities,Australia,Groq,2023,1512,9,13034,4.3,"We now finish tasks faster, but some older employees are struggling. Managers were initially skeptical."
+Villarreal PLC Pvt. Ltd.,Transportation,Japan,LLaMA,2022,16387,25,10936,7.9,"Mixed responses—management excited, staff feel uncertain. My team adapted faster than others."
+Murray-Walker Pvt. Ltd.,Transportation,USA,ChatGPT,2023,15807,11,7342,23.4,Theres concern that AI will replace some of us soon. HR hosted webinars weekly.
+"Hull, Obrien and Anderson Pvt. Ltd.",Transportation,Canada,LLaMA,2023,2713,1,10087,27.5,"Mixed responses—management excited, staff feel uncertain. Clients now expect faster results due to AI use."
+"Gentry, Mccoy and Rodriguez Pvt. Ltd.",Utilities,Germany,Gemini,2023,19536,25,14685,4.2,"AI helped me reduce repetitive tasks, but learning curve was steep. Clients now expect faster results due to AI use."
+Bridges Ltd Pvt. Ltd.,Entertainment,Japan,ChatGPT,2024,5901,18,12886,17.4,"Productivity increased, but theres anxiety about job security. My team adapted faster than others."
+Boyle-Smith Pvt. Ltd.,Healthcare,Brazil,ChatGPT,2022,1354,11,14373,17.4,"Mixed responses—management excited, staff feel uncertain. Some departments feel left behind."
+Dalton-Clark Pvt. Ltd.,Transportation,France,ChatGPT,2024,17137,21,16124,17.9,Theres concern that AI will replace some of us soon. Managers were initially skeptical.
+Cobb-Perez Pvt. Ltd.,Retail,UK,Gemini,2023,14764,27,17842,26.2,I love using AI—it makes my job easier and more fun. It changed how we communicate internally.
+Gomez PLC Pvt. Ltd.,Healthcare,Singapore,Gemini,2023,13826,10,20482,31.5,"We now finish tasks faster, but some older employees are struggling. Internal newsletters now highlight AI use cases."
+Walker Inc Pvt. Ltd.,Retail,Singapore,LLaMA,2022,3615,6,4399,16.0,"AI helped me reduce repetitive tasks, but learning curve was steep. Some departments feel left behind."
+"Melendez, Gardner and Preston Pvt. Ltd.",Utilities,UAE,Claude,2023,2952,20,13521,5.9,I love using AI—it makes my job easier and more fun. Managers were initially skeptical.
+"Nichols, Ramirez and Harper Pvt. Ltd.",Defense,UAE,ChatGPT,2022,7981,28,6712,24.6,New roles are exciting; transition was smoother than expected. Managers were initially skeptical.
+"Holt, Grant and Smith Pvt. Ltd.",Advertising,Germany,Groq,2023,14175,3,13321,7.1,"Collaboration improved; documentation and meetings are more efficient. Overall, its a big shift."
+Williams-Flynn Pvt. Ltd.,Defense,Australia,Gemini,2023,7125,12,13022,33.4,Theres concern that AI will replace some of us soon. Managers were initially skeptical.
+Brown Ltd Pvt. Ltd.,Manufacturing,Brazil,LLaMA,2024,5729,6,18158,34.0,Collaboration improved; documentation and meetings are more efficient. Internal newsletters now highlight AI use cases.
+Richardson-Montoya Pvt. Ltd.,Retail,Australia,Gemini,2022,19793,23,16512,5.1,"We now finish tasks faster, but some older employees are struggling. Some departments feel left behind."
+"Johnson, Vazquez and Jones Pvt. Ltd.",Manufacturing,Canada,Mixtral,2022,14607,12,16857,23.9,Collaboration improved; documentation and meetings are more efficient. Monthly town halls discuss the AI rollout.
+Sawyer-Green Pvt. Ltd.,Transportation,Japan,Mixtral,2024,6099,1,19433,21.8,New roles are exciting; transition was smoother than expected. It changed how we communicate internally.
+Johnson Inc Pvt. Ltd.,Defense,Canada,Mixtral,2023,17415,11,19154,17.7,"We now finish tasks faster, but some older employees are struggling. Managers were initially skeptical."
+Green Inc Pvt. Ltd.,Utilities,France,Claude,2022,913,28,16187,28.4,"We now finish tasks faster, but some older employees are struggling. It changed how we communicate internally."
+Jackson-Torres Pvt. Ltd.,Defense,USA,Claude,2024,1974,11,10974,18.2,"Productivity increased, but theres anxiety about job security. My team adapted faster than others."
+"Johnson, Marshall and Mahoney Pvt. Ltd.",Manufacturing,Germany,LLaMA,2022,12741,5,4396,10.3,I love using AI—it makes my job easier and more fun. Internal newsletters now highlight AI use cases.
+Stephenson Inc Pvt. Ltd.,Manufacturing,Canada,Mixtral,2024,16313,21,13280,27.4,Theres concern that AI will replace some of us soon. It changed how we communicate internally.
+Williams Ltd Pvt. Ltd.,Utilities,Canada,Mixtral,2022,3373,16,21769,5.6,New roles are exciting; transition was smoother than expected. Clients now expect faster results due to AI use.
+Dorsey Group Pvt. Ltd.,Retail,Germany,LLaMA,2023,19506,4,8381,27.2,I love using AI—it makes my job easier and more fun. My team adapted faster than others.
+"Brown, Wolfe and Taylor Pvt. Ltd.",Hospitality,Australia,Gemini,2023,5303,23,24353,20.7,"Productivity increased, but theres anxiety about job security. Overall, its a big shift."
+"Smith, Perez and Maldonado Pvt. Ltd.",Manufacturing,Singapore,Gemini,2024,2529,1,6241,4.9,Theres concern that AI will replace some of us soon. Some departments feel left behind.
+Arnold Inc Pvt. Ltd.,Retail,South Korea,Gemini,2024,6484,19,18107,12.3,I love using AI—it makes my job easier and more fun. Clients now expect faster results due to AI use.
+Thornton Group Pvt. Ltd.,Education,Brazil,Gemini,2023,6439,28,10085,17.0,Our workflows have improved drastically with generative AI. Managers were initially skeptical.
+Lewis-Edwards Pvt. Ltd.,Telecom,South Africa,ChatGPT,2024,4391,23,16528,24.5,I love using AI—it makes my job easier and more fun. Monthly town halls discuss the AI rollout.
+"Myers, Smith and Jones Pvt. Ltd.",Entertainment,Germany,LLaMA,2023,16509,16,7559,31.6,"Productivity increased, but theres anxiety about job security. HR hosted webinars weekly."
+Cruz Group Pvt. Ltd.,Legal Services,Germany,Groq,2022,6502,23,11280,18.6,Theres concern that AI will replace some of us soon. Monthly town halls discuss the AI rollout.
+Garcia-Henderson Pvt. Ltd.,Healthcare,France,ChatGPT,2023,17670,13,8827,8.0,Theres concern that AI will replace some of us soon. Clients now expect faster results due to AI use.
+Edwards-Jordan Pvt. Ltd.,Hospitality,South Africa,Claude,2023,5660,16,21448,3.1,"Productivity increased, but theres anxiety about job security. Managers were initially skeptical."
+Pena PLC Pvt. Ltd.,Entertainment,Japan,Groq,2022,3912,21,10976,21.3,Theres concern that AI will replace some of us soon. Internal newsletters now highlight AI use cases.
+"Miller, Snyder and Leblanc Pvt. Ltd.",Hospitality,UK,Mixtral,2023,1226,10,3776,24.9,Theres concern that AI will replace some of us soon. Job rotations have increased.
+Hall-Hoffman Pvt. Ltd.,Technology,South Africa,ChatGPT,2024,4635,4,20665,7.0,"I love using AI—it makes my job easier and more fun. Overall, its a big shift."
+"Murphy, Shelton and Hanson Pvt. Ltd.",Retail,USA,Groq,2024,428,20,24618,7.0,"Job roles have shifted a lot, which is both good and scary. Overall, its a big shift."
+Bennett Group Pvt. Ltd.,Retail,Singapore,Mixtral,2023,11116,7,6660,17.6,New roles are exciting; transition was smoother than expected. Clients now expect faster results due to AI use.
+Garza PLC Pvt. Ltd.,Defense,South Korea,Gemini,2024,9795,5,21730,20.1,"Productivity increased, but theres anxiety about job security. Monthly town halls discuss the AI rollout."
+"Nichols, Thomas and Jones Pvt. Ltd.",Education,South Korea,Groq,2024,1238,2,24204,7.2,"Job roles have shifted a lot, which is both good and scary. Job rotations have increased."
+Jones-Hopkins Pvt. Ltd.,Utilities,India,Gemini,2023,5503,1,24067,16.7,"We now finish tasks faster, but some older employees are struggling. Overall, its a big shift."
+Cummings-Franklin Pvt. Ltd.,Defense,Australia,Gemini,2023,2196,9,17561,10.2,"AI helped me reduce repetitive tasks, but learning curve was steep. Managers were initially skeptical."
+Smith-Martin Pvt. Ltd.,Advertising,Australia,ChatGPT,2023,17744,16,2847,16.0,"We now finish tasks faster, but some older employees are struggling. Monthly town halls discuss the AI rollout."
+Williams and Sons Pvt. Ltd.,Entertainment,Japan,ChatGPT,2023,11765,2,17494,30.5,"Mixed responses—management excited, staff feel uncertain. Overall, its a big shift."
+"Liu, Clayton and Smith Pvt. Ltd.",Telecom,France,Groq,2022,17121,11,3910,18.0,"Job roles have shifted a lot, which is both good and scary. Monthly town halls discuss the AI rollout."
+Colon-Hays Pvt. Ltd.,Utilities,Australia,Mixtral,2024,18505,21,11139,20.6,"Productivity increased, but theres anxiety about job security. My team adapted faster than others."
+Parker-Grant Pvt. Ltd.,Legal Services,South Africa,Gemini,2022,13170,13,19158,9.5,Our workflows have improved drastically with generative AI. Internal newsletters now highlight AI use cases.
+Nolan Inc Pvt. Ltd.,Education,South Korea,ChatGPT,2023,2853,4,12298,32.7,"Productivity increased, but theres anxiety about job security. Monthly town halls discuss the AI rollout."
+Schroeder-Brown Pvt. Ltd.,Healthcare,India,Gemini,2022,10640,6,11393,8.9,"Mixed responses—management excited, staff feel uncertain. Internal newsletters now highlight AI use cases."
+"Wolf, Rose and Thompson Pvt. Ltd.",Technology,USA,Groq,2024,18774,29,23570,25.6,"Mixed responses—management excited, staff feel uncertain. Monthly town halls discuss the AI rollout."
+Joyce-Davenport Pvt. Ltd.,Retail,Switzerland,LLaMA,2023,7363,2,16495,33.7,"New roles are exciting; transition was smoother than expected. Overall, its a big shift."
+"Hodges, Campbell and Chambers Pvt. Ltd.",Defense,UAE,Mixtral,2022,8918,10,23659,26.7,"I love using AI—it makes my job easier and more fun. Overall, its a big shift."
+Moore Group Pvt. Ltd.,Transportation,UAE,ChatGPT,2022,6625,29,4184,2.9,I love using AI—it makes my job easier and more fun. Monthly town halls discuss the AI rollout.
+"Cherry, Bailey and Riddle Pvt. Ltd.",Legal Services,Australia,ChatGPT,2024,12326,24,16002,5.6,"Job roles have shifted a lot, which is both good and scary. Monthly town halls discuss the AI rollout."
+"Delgado, York and Todd Pvt. Ltd.",Hospitality,UAE,Claude,2024,1443,15,1314,2.8,I love using AI—it makes my job easier and more fun. It changed how we communicate internally.
+Houston-Carter Pvt. Ltd.,Legal Services,India,Groq,2024,10047,29,13996,12.6,"Job roles have shifted a lot, which is both good and scary. Monthly town halls discuss the AI rollout."
+Clark-Clark Pvt. Ltd.,Advertising,Canada,LLaMA,2024,1609,27,6564,9.4,New roles are exciting; transition was smoother than expected. Some departments feel left behind.
+Williams-Nolan Pvt. Ltd.,Entertainment,South Korea,LLaMA,2024,19827,23,22743,12.3,I love using AI—it makes my job easier and more fun. Monthly town halls discuss the AI rollout.
+Molina-Cross Pvt. Ltd.,Advertising,UK,LLaMA,2022,3133,14,2093,17.0,Theres concern that AI will replace some of us soon. It changed how we communicate internally.
+Crawford Group Pvt. Ltd.,Retail,Canada,Claude,2023,4682,5,15466,9.2,New roles are exciting; transition was smoother than expected. Internal newsletters now highlight AI use cases.
+"Thomas, Alvarez and Edwards Pvt. Ltd.",Telecom,France,Claude,2024,2432,26,18335,24.6,"Productivity increased, but theres anxiety about job security. Overall, its a big shift."
+Foster Group Pvt. Ltd.,Legal Services,Japan,Groq,2024,16186,9,6518,34.6,"Our workflows have improved drastically with generative AI. Overall, its a big shift."
+"Harris, Lucero and Hayes Pvt. Ltd.",Legal Services,USA,Groq,2022,12145,19,4437,4.2,"Mixed responses—management excited, staff feel uncertain. Some departments feel left behind."
+"Kelly, Potter and Avila Pvt. Ltd.",Advertising,Brazil,Mixtral,2024,7716,1,6705,13.0,"We now finish tasks faster, but some older employees are struggling. Monthly town halls discuss the AI rollout."
+"Donaldson, Cooper and Keller Pvt. Ltd.",Technology,Germany,Gemini,2022,3362,17,13662,13.9,New roles are exciting; transition was smoother than expected. Monthly town halls discuss the AI rollout.
+Morgan LLC Pvt. Ltd.,Entertainment,Germany,Gemini,2023,15896,12,7451,8.8,Theres concern that AI will replace some of us soon. It changed how we communicate internally.
+"Carr, Norton and Ewing Pvt. Ltd.",Finance,South Korea,Mixtral,2024,3453,26,1515,34.1,New roles are exciting; transition was smoother than expected. HR hosted webinars weekly.
+"Thompson, Smith and Allen Pvt. Ltd.",Finance,Australia,Gemini,2023,1557,17,16488,17.3,"Productivity increased, but theres anxiety about job security. Internal newsletters now highlight AI use cases."
+Scott LLC Pvt. Ltd.,Entertainment,Australia,Claude,2023,5198,7,7650,7.3,Collaboration improved; documentation and meetings are more efficient. HR hosted webinars weekly.
+Miranda-Stewart Pvt. Ltd.,Retail,Japan,Groq,2022,6850,23,9940,33.8,Collaboration improved; documentation and meetings are more efficient. Job rotations have increased.
+White-Lawrence Pvt. Ltd.,Healthcare,Japan,Mixtral,2024,7661,25,13057,31.6,"We now finish tasks faster, but some older employees are struggling. Managers were initially skeptical."
+"Mcdaniel, Johnson and Robertson Pvt. Ltd.",Retail,UK,LLaMA,2024,11039,24,22030,5.6,Our workflows have improved drastically with generative AI. Managers were initially skeptical.
+"Molina, Morse and Jordan Pvt. Ltd.",Healthcare,South Africa,ChatGPT,2024,11831,9,11746,24.4,Our workflows have improved drastically with generative AI. Internal newsletters now highlight AI use cases.
+"Finley, Wilson and Hunt Pvt. Ltd.",Legal Services,UK,ChatGPT,2023,15433,10,17566,33.8,"Mixed responses—management excited, staff feel uncertain. Clients now expect faster results due to AI use."
+Webb-Braun Pvt. Ltd.,Transportation,South Africa,Mixtral,2024,7892,1,9357,3.7,New roles are exciting; transition was smoother than expected. It changed how we communicate internally.
+Potts-Simmons Pvt. Ltd.,Transportation,India,Claude,2022,14973,22,24853,27.0,"AI helped me reduce repetitive tasks, but learning curve was steep. Some departments feel left behind."
+Washington-Buck Pvt. Ltd.,Entertainment,South Korea,Gemini,2024,267,30,24682,25.9,"AI helped me reduce repetitive tasks, but learning curve was steep. My team adapted faster than others."
+Lewis Inc Pvt. Ltd.,Utilities,Australia,Gemini,2022,9427,9,12949,32.7,Collaboration improved; documentation and meetings are more efficient. Monthly town halls discuss the AI rollout.
+Taylor and Sons Pvt. Ltd.,Retail,Switzerland,Mixtral,2024,10142,26,17948,6.0,"AI helped me reduce repetitive tasks, but learning curve was steep. It changed how we communicate internally."
+Lyons PLC Pvt. Ltd.,Healthcare,UK,Claude,2024,16621,23,4070,11.3,I love using AI—it makes my job easier and more fun. HR hosted webinars weekly.
+Parker-Robinson Pvt. Ltd.,Healthcare,Singapore,Groq,2022,12400,16,9462,5.2,I love using AI—it makes my job easier and more fun. Some departments feel left behind.
+Day-Harris Pvt. Ltd.,Telecom,Switzerland,ChatGPT,2024,19947,23,9443,27.1,"Job roles have shifted a lot, which is both good and scary. Overall, its a big shift."
+Stevens-Reid Pvt. Ltd.,Entertainment,Switzerland,Groq,2024,4513,18,18618,21.9,"AI helped me reduce repetitive tasks, but learning curve was steep. Some departments feel left behind."
+Aguilar and Sons Pvt. Ltd.,Finance,Singapore,Claude,2024,6922,2,24111,22.3,"Job roles have shifted a lot, which is both good and scary. Some departments feel left behind."
+Smith and Sons Pvt. Ltd.,Defense,USA,Claude,2022,8103,10,22806,5.8,New roles are exciting; transition was smoother than expected. Job rotations have increased.
+"Cochran, Peck and Keller Pvt. Ltd.",Entertainment,South Korea,Groq,2024,8861,10,4551,34.6,"Job roles have shifted a lot, which is both good and scary. Monthly town halls discuss the AI rollout."
+"Cox, Higgins and Jenkins Pvt. Ltd.",Legal Services,Switzerland,Mixtral,2024,12689,27,14781,19.8,Collaboration improved; documentation and meetings are more efficient. Internal newsletters now highlight AI use cases.
+Perkins-Green Pvt. Ltd.,Technology,USA,Mixtral,2023,13047,7,6037,22.1,"Job roles have shifted a lot, which is both good and scary. My team adapted faster than others."
+Powell Inc Pvt. Ltd.,Healthcare,South Africa,Claude,2024,5978,29,9500,12.4,"AI helped me reduce repetitive tasks, but learning curve was steep. My team adapted faster than others."
+"Buckley, Phillips and Henderson Pvt. Ltd.",Advertising,UAE,LLaMA,2024,19053,21,19548,27.0,"Job roles have shifted a lot, which is both good and scary. It changed how we communicate internally."
+Sanchez-Herrera Pvt. Ltd.,Manufacturing,Switzerland,Mixtral,2023,6143,22,24077,13.1,"We now finish tasks faster, but some older employees are struggling. My team adapted faster than others."
+Hunt Inc Pvt. Ltd.,Education,UK,Gemini,2022,13298,9,3452,21.1,"Job roles have shifted a lot, which is both good and scary. Managers were initially skeptical."
+Williams-Wilkins Pvt. Ltd.,Legal Services,Canada,Gemini,2023,14250,9,11403,27.4,"New roles are exciting; transition was smoother than expected. Overall, its a big shift."
+Young Inc Pvt. Ltd.,Advertising,Singapore,Groq,2024,8184,13,24932,30.7,Our workflows have improved drastically with generative AI. Clients now expect faster results due to AI use.
+Crosby LLC Pvt. Ltd.,Legal Services,France,ChatGPT,2024,9808,3,10807,9.5,"Mixed responses—management excited, staff feel uncertain. Job rotations have increased."
+"Taylor, Martin and Johnson Pvt. Ltd.",Healthcare,India,Mixtral,2023,17405,18,3202,5.3,"AI helped me reduce repetitive tasks, but learning curve was steep. Managers were initially skeptical."
+"Goodman, Ball and Macias Pvt. Ltd.",Manufacturing,South Korea,Groq,2023,8309,21,14473,3.1,"Mixed responses—management excited, staff feel uncertain. HR hosted webinars weekly."
+Robinson-Phillips Pvt. Ltd.,Technology,UK,Groq,2023,18068,3,4863,4.5,Collaboration improved; documentation and meetings are more efficient. HR hosted webinars weekly.
+Bradford PLC Pvt. Ltd.,Finance,Japan,Groq,2024,12619,18,24782,13.6,"Mixed responses—management excited, staff feel uncertain. Managers were initially skeptical."
+Sutton Inc Pvt. Ltd.,Education,UK,Claude,2023,18287,2,10696,17.9,I love using AI—it makes my job easier and more fun. Managers were initially skeptical.
+Mccullough LLC Pvt. Ltd.,Hospitality,USA,LLaMA,2024,12227,28,12456,13.5,I love using AI—it makes my job easier and more fun. Clients now expect faster results due to AI use.
+"Taylor, Jordan and Baker Pvt. Ltd.",Defense,Singapore,Mixtral,2022,2079,11,4472,5.9,"Productivity increased, but theres anxiety about job security. Some departments feel left behind."
+Hughes LLC Pvt. Ltd.,Healthcare,Brazil,Claude,2023,10810,1,12912,22.8,"Mixed responses—management excited, staff feel uncertain. Managers were initially skeptical."
+"Downs, Walker and Singh Pvt. Ltd.",Healthcare,Japan,LLaMA,2023,308,9,6211,5.7,I love using AI—it makes my job easier and more fun. Some departments feel left behind.
+"Lewis, Nguyen and Becker Pvt. Ltd.",Finance,Switzerland,ChatGPT,2024,121,6,7252,32.4,New roles are exciting; transition was smoother than expected. Job rotations have increased.
+Griffin-Cox Pvt. Ltd.,Healthcare,Germany,LLaMA,2022,12727,7,8049,7.7,Collaboration improved; documentation and meetings are more efficient. Clients now expect faster results due to AI use.
+"Miller, Flores and Marshall Pvt. Ltd.",Hospitality,UK,Claude,2024,18488,2,16590,28.0,"AI helped me reduce repetitive tasks, but learning curve was steep. My team adapted faster than others."
+Henson Group Pvt. Ltd.,Legal Services,Germany,Groq,2022,12519,3,12969,30.2,Collaboration improved; documentation and meetings are more efficient. Some departments feel left behind.
+"Patterson, Green and Dunn Pvt. Ltd.",Healthcare,USA,Mixtral,2022,15084,14,21085,9.5,Our workflows have improved drastically with generative AI. My team adapted faster than others.
+"Brown, Kaufman and Cisneros Pvt. Ltd.",Transportation,Brazil,Mixtral,2024,13438,12,17776,3.7,Theres concern that AI will replace some of us soon. HR hosted webinars weekly.
+Henry-Graves Pvt. Ltd.,Legal Services,Germany,LLaMA,2022,18267,8,22855,29.1,Collaboration improved; documentation and meetings are more efficient. Monthly town halls discuss the AI rollout.
+"Fletcher, Campbell and Cunningham Pvt. Ltd.",Transportation,Switzerland,Mixtral,2022,5418,3,18303,32.8,"Mixed responses—management excited, staff feel uncertain. Internal newsletters now highlight AI use cases."
+Jackson-Knox Pvt. Ltd.,Transportation,Japan,Gemini,2023,4509,24,8034,24.9,I love using AI—it makes my job easier and more fun. Job rotations have increased.
+Leon PLC Pvt. Ltd.,Retail,South Africa,Gemini,2023,8356,19,22231,24.9,"AI helped me reduce repetitive tasks, but learning curve was steep. Internal newsletters now highlight AI use cases."
+"Hubbard, Lin and Jones Pvt. Ltd.",Education,USA,Mixtral,2024,11226,24,1545,29.0,New roles are exciting; transition was smoother than expected. Managers were initially skeptical.
+"James, Smith and Mclean Pvt. Ltd.",Education,France,LLaMA,2022,4252,13,13373,26.5,Collaboration improved; documentation and meetings are more efficient. It changed how we communicate internally.
+Weaver-Mason Pvt. Ltd.,Healthcare,UAE,Claude,2024,5243,8,1218,30.5,"Job roles have shifted a lot, which is both good and scary. It changed how we communicate internally."
+Smith Group Pvt. Ltd.,Transportation,USA,Claude,2023,13259,6,12663,3.3,"We now finish tasks faster, but some older employees are struggling. Job rotations have increased."
+"Pham, Fitzpatrick and Smith Pvt. Ltd.",Finance,Singapore,LLaMA,2023,12952,16,14532,10.3,Collaboration improved; documentation and meetings are more efficient. Internal newsletters now highlight AI use cases.
+Schultz-Rivers Pvt. Ltd.,Education,India,ChatGPT,2022,5718,28,5889,30.8,Theres concern that AI will replace some of us soon. It changed how we communicate internally.
+Martinez-Thompson Pvt. Ltd.,Legal Services,USA,Claude,2022,13574,30,13928,5.1,New roles are exciting; transition was smoother than expected. It changed how we communicate internally.
+Kelley Group Pvt. Ltd.,Technology,South Africa,Claude,2023,17641,21,6237,33.6,"Job roles have shifted a lot, which is both good and scary. Internal newsletters now highlight AI use cases."
+Smith PLC Pvt. Ltd.,Telecom,Japan,Gemini,2024,18253,23,22225,20.1,"Mixed responses—management excited, staff feel uncertain. Managers were initially skeptical."
+Kramer-Wells Pvt. Ltd.,Healthcare,India,ChatGPT,2022,17650,17,5425,4.6,"We now finish tasks faster, but some older employees are struggling. Internal newsletters now highlight AI use cases."
+Cameron-Buck Pvt. Ltd.,Defense,Brazil,Groq,2024,2049,9,5814,6.9,"AI helped me reduce repetitive tasks, but learning curve was steep. It changed how we communicate internally."
+Wilson-Smith Pvt. Ltd.,Advertising,Singapore,ChatGPT,2022,18789,30,11403,33.9,Theres concern that AI will replace some of us soon. HR hosted webinars weekly.
+Dean Group Pvt. Ltd.,Education,South Africa,Mixtral,2023,14169,8,12662,8.4,"We now finish tasks faster, but some older employees are struggling. Job rotations have increased."
+"Kelly, Spence and Bryant Pvt. Ltd.",Advertising,USA,Groq,2022,12852,17,18793,11.2,"AI helped me reduce repetitive tasks, but learning curve was steep. Some departments feel left behind."
+Long LLC Pvt. Ltd.,Retail,Germany,Mixtral,2023,17096,8,13718,16.5,"Productivity increased, but theres anxiety about job security. Internal newsletters now highlight AI use cases."
+"Fitzgerald, Barton and Johnson Pvt. Ltd.",Transportation,France,LLaMA,2024,10038,4,11706,27.3,"We now finish tasks faster, but some older employees are struggling. Overall, its a big shift."
+Gutierrez LLC Pvt. Ltd.,Manufacturing,South Korea,Claude,2023,16420,26,17949,18.7,Our workflows have improved drastically with generative AI. My team adapted faster than others.
+Johnson-Young Pvt. Ltd.,Manufacturing,UAE,Claude,2022,1243,30,24353,33.9,"We now finish tasks faster, but some older employees are struggling. My team adapted faster than others."
+"Hernandez, Collins and Aguilar Pvt. Ltd.",Transportation,UAE,Groq,2024,9449,26,8889,3.9,"Mixed responses—management excited, staff feel uncertain. Internal newsletters now highlight AI use cases."
+Haney-Adams Pvt. Ltd.,Transportation,Canada,Mixtral,2024,14765,8,23688,2.1,"AI helped me reduce repetitive tasks, but learning curve was steep. Managers were initially skeptical."
+Stafford-Bautista Pvt. Ltd.,Transportation,Singapore,Gemini,2024,16781,10,12371,5.8,New roles are exciting; transition was smoother than expected. Job rotations have increased.
+Myers Group Pvt. Ltd.,Advertising,Singapore,ChatGPT,2023,14662,29,955,29.3,Our workflows have improved drastically with generative AI. Internal newsletters now highlight AI use cases.
+Robinson Inc Pvt. Ltd.,Transportation,Australia,Groq,2022,382,7,3148,7.5,"Job roles have shifted a lot, which is both good and scary. My team adapted faster than others."
+Matthews Inc Pvt. Ltd.,Retail,Brazil,LLaMA,2024,2132,6,9298,8.0,"AI helped me reduce repetitive tasks, but learning curve was steep. Managers were initially skeptical."
+"Simmons, Stone and Bennett Pvt. Ltd.",Hospitality,UK,Claude,2024,6307,19,18218,5.1,"Productivity increased, but theres anxiety about job security. Job rotations have increased."
+"Austin, Deleon and West Pvt. Ltd.",Legal Services,France,Groq,2024,3650,26,24898,33.4,Our workflows have improved drastically with generative AI. Clients now expect faster results due to AI use.
+Wolf-Baker Pvt. Ltd.,Utilities,Switzerland,Mixtral,2023,16234,27,20809,6.1,"AI helped me reduce repetitive tasks, but learning curve was steep. Some departments feel left behind."
+Rowe Group Pvt. Ltd.,Entertainment,Japan,Gemini,2023,9428,24,4822,26.4,"Productivity increased, but theres anxiety about job security. Monthly town halls discuss the AI rollout."
+"Maynard, Martinez and Hernandez Pvt. Ltd.",Telecom,UAE,Mixtral,2022,6309,10,2035,14.8,"Productivity increased, but theres anxiety about job security. Monthly town halls discuss the AI rollout."
+Fox LLC Pvt. Ltd.,Utilities,Japan,Gemini,2024,14521,1,8128,27.4,"We now finish tasks faster, but some older employees are struggling. Internal newsletters now highlight AI use cases."
+"Webb, Walker and Turner Pvt. Ltd.",Manufacturing,Japan,Gemini,2023,19174,8,1497,5.5,"Collaboration improved; documentation and meetings are more efficient. Overall, its a big shift."
+Mitchell-Martinez Pvt. Ltd.,Utilities,Germany,Groq,2024,3521,4,11604,25.6,"AI helped me reduce repetitive tasks, but learning curve was steep. Monthly town halls discuss the AI rollout."
+Sherman-Powers Pvt. Ltd.,Finance,USA,Claude,2024,2583,23,6875,15.8,"We now finish tasks faster, but some older employees are struggling. Job rotations have increased."
+Hays Inc Pvt. Ltd.,Legal Services,Japan,Mixtral,2024,5566,11,23820,10.3,Theres concern that AI will replace some of us soon. My team adapted faster than others.
+"Thompson, Carter and Phillips Pvt. Ltd.",Legal Services,Singapore,LLaMA,2022,9572,18,22370,11.1,Theres concern that AI will replace some of us soon. Job rotations have increased.
+Villanueva-Farmer Pvt. Ltd.,Hospitality,Australia,Groq,2022,17397,10,3007,25.2,Theres concern that AI will replace some of us soon. It changed how we communicate internally.
+Smith Inc Pvt. Ltd.,Healthcare,South Africa,Groq,2022,8120,3,9742,6.8,Collaboration improved; documentation and meetings are more efficient. Some departments feel left behind.
+"Davis, Shelton and Montes Pvt. Ltd.",Legal Services,Brazil,LLaMA,2022,3218,8,21737,2.3,I love using AI—it makes my job easier and more fun. HR hosted webinars weekly.
+Ramirez-House Pvt. Ltd.,Education,Brazil,Mixtral,2023,9669,26,23368,22.0,"I love using AI—it makes my job easier and more fun. Overall, its a big shift."
+Green Group Pvt. Ltd.,Technology,Japan,Mixtral,2023,1094,29,12898,17.9,Collaboration improved; documentation and meetings are more efficient. Monthly town halls discuss the AI rollout.
+Campbell-Mcclure Pvt. Ltd.,Advertising,South Africa,Claude,2022,8359,4,6110,25.9,"We now finish tasks faster, but some older employees are struggling. Monthly town halls discuss the AI rollout."
+Christensen PLC Pvt. Ltd.,Telecom,Singapore,Mixtral,2022,15429,16,5569,15.2,Our workflows have improved drastically with generative AI. It changed how we communicate internally.
+"Johnson, Baird and Brown Pvt. Ltd.",Hospitality,France,ChatGPT,2024,11581,17,9410,16.5,"We now finish tasks faster, but some older employees are struggling. HR hosted webinars weekly."
+"Brown, Russell and Martin Pvt. Ltd.",Transportation,France,Gemini,2024,12067,24,2854,32.4,"We now finish tasks faster, but some older employees are struggling. HR hosted webinars weekly."
+Singleton Ltd Pvt. Ltd.,Utilities,Australia,LLaMA,2023,13730,15,4642,28.3,New roles are exciting; transition was smoother than expected. HR hosted webinars weekly.
+Cooper LLC Pvt. Ltd.,Finance,UK,LLaMA,2023,9702,6,19467,14.3,"Job roles have shifted a lot, which is both good and scary. Monthly town halls discuss the AI rollout."
+Sosa PLC Pvt. Ltd.,Entertainment,India,ChatGPT,2023,17988,29,14844,27.5,I love using AI—it makes my job easier and more fun. Job rotations have increased.
+Mejia-Garcia Pvt. Ltd.,Entertainment,Canada,Mixtral,2024,9447,11,15990,17.7,"Productivity increased, but theres anxiety about job security. HR hosted webinars weekly."
+Morrison-Howard Pvt. Ltd.,Manufacturing,South Africa,LLaMA,2023,15145,15,12470,29.9,Our workflows have improved drastically with generative AI. My team adapted faster than others.
+Salinas PLC Pvt. Ltd.,Hospitality,Singapore,Gemini,2022,6716,16,654,19.2,"We now finish tasks faster, but some older employees are struggling. HR hosted webinars weekly."
+"Brown, Short and Jackson Pvt. Ltd.",Finance,India,Gemini,2023,2052,7,9504,2.7,"We now finish tasks faster, but some older employees are struggling. Clients now expect faster results due to AI use."
+"Mills, Schultz and Carter Pvt. Ltd.",Defense,Canada,Mixtral,2023,9573,27,2205,10.1,"Productivity increased, but theres anxiety about job security. Internal newsletters now highlight AI use cases."
+Perry-Roberson Pvt. Ltd.,Healthcare,Brazil,LLaMA,2023,19209,26,21852,6.7,I love using AI—it makes my job easier and more fun. My team adapted faster than others.
+"Moore, Randall and Perez Pvt. Ltd.",Retail,South Africa,LLaMA,2024,15450,8,16228,26.7,"Productivity increased, but theres anxiety about job security. Job rotations have increased."
+Barker LLC Pvt. Ltd.,Entertainment,South Africa,Gemini,2023,14019,12,11855,10.1,"AI helped me reduce repetitive tasks, but learning curve was steep. Overall, its a big shift."
+Peterson and Sons Pvt. Ltd.,Entertainment,Brazil,ChatGPT,2024,11556,1,16832,14.9,"Job roles have shifted a lot, which is both good and scary. Clients now expect faster results due to AI use."
+"Kennedy, Abbott and Johnson Pvt. Ltd.",Advertising,Singapore,Gemini,2024,17413,17,19129,22.8,I love using AI—it makes my job easier and more fun. My team adapted faster than others.
+"Wright, Martinez and Brooks Pvt. Ltd.",Technology,Singapore,ChatGPT,2024,13580,21,2943,23.7,Theres concern that AI will replace some of us soon. Job rotations have increased.
+Lindsey-Richard Pvt. Ltd.,Technology,Brazil,Claude,2022,16953,10,24434,5.5,"Job roles have shifted a lot, which is both good and scary. Managers were initially skeptical."
+"Aguilar, Carson and Vasquez Pvt. Ltd.",Retail,South Korea,Claude,2022,3981,17,21167,27.7,"AI helped me reduce repetitive tasks, but learning curve was steep. Some departments feel left behind."
+Gonzalez Inc Pvt. Ltd.,Utilities,Germany,Groq,2023,11612,4,23984,27.9,New roles are exciting; transition was smoother than expected. HR hosted webinars weekly.
+Osborne-Leonard Pvt. Ltd.,Legal Services,Japan,Groq,2022,9053,23,24934,21.1,"AI helped me reduce repetitive tasks, but learning curve was steep. Internal newsletters now highlight AI use cases."
+Webb Group Pvt. Ltd.,Entertainment,UK,Gemini,2024,1569,12,8537,20.2,I love using AI—it makes my job easier and more fun. Internal newsletters now highlight AI use cases.
+Miller Inc Pvt. Ltd.,Technology,India,Claude,2022,6584,24,18124,7.1,"Mixed responses—management excited, staff feel uncertain. It changed how we communicate internally."
+Rivera-Yang Pvt. Ltd.,Technology,UK,Mixtral,2024,7547,9,15348,17.4,Collaboration improved; documentation and meetings are more efficient. HR hosted webinars weekly.
+Anderson-Cowan Pvt. Ltd.,Technology,Australia,Claude,2024,10663,14,13399,11.8,Our workflows have improved drastically with generative AI. HR hosted webinars weekly.
+Hansen-Smith Pvt. Ltd.,Transportation,UAE,Claude,2024,2980,30,14005,20.4,I love using AI—it makes my job easier and more fun. Managers were initially skeptical.
+"Hicks, Brown and Hoover Pvt. Ltd.",Utilities,Switzerland,Mixtral,2022,18374,2,11293,10.7,"Theres concern that AI will replace some of us soon. Overall, its a big shift."
+"Taylor, Holloway and Acevedo Pvt. Ltd.",Entertainment,Brazil,Groq,2022,17509,8,11705,20.5,"Job roles have shifted a lot, which is both good and scary. My team adapted faster than others."
+Butler PLC Pvt. Ltd.,Entertainment,Canada,LLaMA,2022,8143,15,16940,34.7,Theres concern that AI will replace some of us soon. Some departments feel left behind.
+"Olson, Young and Lee Pvt. Ltd.",Retail,Brazil,Claude,2022,10305,6,16225,31.3,Theres concern that AI will replace some of us soon. Managers were initially skeptical.
+"Murphy, Pratt and Williams Pvt. Ltd.",Healthcare,Canada,Groq,2024,10497,28,19229,10.6,"Productivity increased, but theres anxiety about job security. My team adapted faster than others."
+"Harmon, Jones and Walker Pvt. Ltd.",Hospitality,Australia,LLaMA,2022,13624,20,14954,25.8,New roles are exciting; transition was smoother than expected. Monthly town halls discuss the AI rollout.
+Flores Group Pvt. Ltd.,Manufacturing,South Africa,ChatGPT,2023,7867,10,12720,31.7,I love using AI—it makes my job easier and more fun. Clients now expect faster results due to AI use.
+Thompson-Salinas Pvt. Ltd.,Retail,Japan,Mixtral,2022,16148,30,23499,15.1,"AI helped me reduce repetitive tasks, but learning curve was steep. Some departments feel left behind."
+Caldwell-Monroe Pvt. Ltd.,Telecom,South Africa,ChatGPT,2022,16016,30,17754,4.5,New roles are exciting; transition was smoother than expected. My team adapted faster than others.
+Blankenship PLC Pvt. Ltd.,Retail,Brazil,Gemini,2024,8111,24,9690,34.4,"Job roles have shifted a lot, which is both good and scary. It changed how we communicate internally."
+Mccarthy and Sons Pvt. Ltd.,Advertising,UAE,Gemini,2022,15045,2,3820,13.9,Collaboration improved; documentation and meetings are more efficient. Monthly town halls discuss the AI rollout.
+Zavala Ltd Pvt. Ltd.,Legal Services,Singapore,LLaMA,2022,2507,25,17711,21.8,I love using AI—it makes my job easier and more fun. Job rotations have increased.
+Cardenas-Rodriguez Pvt. Ltd.,Transportation,South Africa,ChatGPT,2022,6412,4,11967,14.4,Theres concern that AI will replace some of us soon. My team adapted faster than others.
+Mahoney Group Pvt. Ltd.,Manufacturing,Australia,Groq,2022,17142,14,8007,29.4,"Productivity increased, but theres anxiety about job security. HR hosted webinars weekly."
+Hawkins Group Pvt. Ltd.,Telecom,India,Gemini,2023,13680,21,1761,22.2,"Productivity increased, but theres anxiety about job security. HR hosted webinars weekly."
+"Graham, Johnson and Jones Pvt. Ltd.",Utilities,Switzerland,Groq,2023,15107,21,17040,21.0,Theres concern that AI will replace some of us soon. Job rotations have increased.
+Page Inc Pvt. Ltd.,Hospitality,India,Gemini,2023,16462,10,18195,10.6,"I love using AI—it makes my job easier and more fun. Overall, its a big shift."
+Santana-Bond Pvt. Ltd.,Technology,Germany,Mixtral,2022,17379,29,4225,2.1,"We now finish tasks faster, but some older employees are struggling. Managers were initially skeptical."
+White-Ray Pvt. Ltd.,Hospitality,Switzerland,Groq,2024,8042,21,20251,21.5,"Productivity increased, but theres anxiety about job security. Managers were initially skeptical."
+"Brown, Wright and Bishop Pvt. Ltd.",Finance,UK,Gemini,2023,13570,1,17448,16.2,Collaboration improved; documentation and meetings are more efficient. Some departments feel left behind.
+Stafford-Collins Pvt. Ltd.,Finance,France,ChatGPT,2023,8236,2,15874,33.4,Collaboration improved; documentation and meetings are more efficient. Managers were initially skeptical.
+"Contreras, Adams and Ellis Pvt. Ltd.",Utilities,South Korea,Mixtral,2023,15092,24,4855,7.7,"Job roles have shifted a lot, which is both good and scary. Overall, its a big shift."
+Lang Ltd Pvt. Ltd.,Retail,USA,Mixtral,2023,4833,18,19693,6.2,"We now finish tasks faster, but some older employees are struggling. Some departments feel left behind."
+Buckley and Sons Pvt. Ltd.,Utilities,UAE,Gemini,2023,18339,1,4914,13.2,New roles are exciting; transition was smoother than expected. HR hosted webinars weekly.
+Cook PLC Pvt. Ltd.,Legal Services,Singapore,LLaMA,2024,19125,23,13837,6.8,I love using AI—it makes my job easier and more fun. It changed how we communicate internally.
+Koch-Garcia Pvt. Ltd.,Transportation,Canada,Claude,2024,15127,16,15754,11.1,"Productivity increased, but theres anxiety about job security. Internal newsletters now highlight AI use cases."
+Dickson-Green Pvt. Ltd.,Defense,UK,Claude,2024,12720,13,22653,26.2,"Productivity increased, but theres anxiety about job security. Overall, its a big shift."
+"Woods, Smith and Briggs Pvt. Ltd.",Hospitality,Japan,ChatGPT,2022,17811,23,6599,34.5,"Our workflows have improved drastically with generative AI. Overall, its a big shift."
+"Burnett, Stein and Valenzuela Pvt. Ltd.",Finance,India,LLaMA,2024,12988,14,5987,24.9,New roles are exciting; transition was smoother than expected. Internal newsletters now highlight AI use cases.
+Gonzales PLC Pvt. Ltd.,Transportation,Singapore,Gemini,2024,971,23,6737,9.5,"Productivity increased, but theres anxiety about job security. HR hosted webinars weekly."
+"Bowman, Ortiz and Miles Pvt. Ltd.",Legal Services,South Africa,Mixtral,2022,1758,11,21308,26.6,I love using AI—it makes my job easier and more fun. Clients now expect faster results due to AI use.
+Knight LLC Pvt. Ltd.,Manufacturing,France,Groq,2023,3967,4,10490,31.0,"AI helped me reduce repetitive tasks, but learning curve was steep. Clients now expect faster results due to AI use."
+Silva Group Pvt. Ltd.,Utilities,South Africa,LLaMA,2024,4468,24,12912,11.1,"Job roles have shifted a lot, which is both good and scary. Internal newsletters now highlight AI use cases."
+Doyle-Nelson Pvt. Ltd.,Transportation,Switzerland,Gemini,2022,5644,16,18568,10.8,New roles are exciting; transition was smoother than expected. Job rotations have increased.
+"Guzman, Jones and Proctor Pvt. Ltd.",Education,Japan,ChatGPT,2022,1316,6,15141,26.4,Theres concern that AI will replace some of us soon. My team adapted faster than others.
+Young LLC Pvt. Ltd.,Transportation,Brazil,Claude,2024,1990,13,21885,21.7,"Mixed responses—management excited, staff feel uncertain. Overall, its a big shift."
+Hernandez Ltd Pvt. Ltd.,Advertising,Australia,Claude,2022,6111,16,11081,30.5,New roles are exciting; transition was smoother than expected. Managers were initially skeptical.
+Lewis PLC Pvt. Ltd.,Telecom,Singapore,Claude,2024,5005,23,17812,10.8,New roles are exciting; transition was smoother than expected. Some departments feel left behind.
+Stark-Johnston Pvt. Ltd.,Entertainment,USA,LLaMA,2022,5849,14,14396,2.3,Theres concern that AI will replace some of us soon. HR hosted webinars weekly.
+Craig-Watts Pvt. Ltd.,Entertainment,Brazil,LLaMA,2022,5885,3,10453,20.2,"New roles are exciting; transition was smoother than expected. Overall, its a big shift."
+Henderson-Thomas Pvt. Ltd.,Entertainment,Japan,Gemini,2023,19265,7,22494,11.9,"We now finish tasks faster, but some older employees are struggling. Internal newsletters now highlight AI use cases."
+Ferguson Inc Pvt. Ltd.,Technology,Australia,Mixtral,2022,12913,29,12382,31.5,"Productivity increased, but theres anxiety about job security. Some departments feel left behind."
+Blevins Group Pvt. Ltd.,Hospitality,Brazil,LLaMA,2023,16384,25,688,28.0,I love using AI—it makes my job easier and more fun. Job rotations have increased.
+Harrison-Diaz Pvt. Ltd.,Entertainment,Germany,Gemini,2023,2942,12,21583,28.5,I love using AI—it makes my job easier and more fun. Job rotations have increased.
+Morgan and Sons Pvt. Ltd.,Healthcare,Canada,Gemini,2024,10978,20,16048,16.7,Our workflows have improved drastically with generative AI. Job rotations have increased.
+Schwartz-Murphy Pvt. Ltd.,Healthcare,France,Groq,2024,2708,18,6602,21.2,Theres concern that AI will replace some of us soon. Job rotations have increased.
+Nichols Group Pvt. Ltd.,Retail,Japan,Gemini,2024,11248,13,7335,28.2,I love using AI—it makes my job easier and more fun. HR hosted webinars weekly.
+Bradford-Tanner Pvt. Ltd.,Transportation,France,Claude,2023,3058,6,21795,17.0,"Job roles have shifted a lot, which is both good and scary. Clients now expect faster results due to AI use."
+Martinez Group Pvt. Ltd.,Defense,UAE,Claude,2022,12186,5,11993,31.6,Our workflows have improved drastically with generative AI. HR hosted webinars weekly.
+Barnes LLC Pvt. Ltd.,Education,France,Claude,2022,14108,28,9553,34.2,"Mixed responses—management excited, staff feel uncertain. Job rotations have increased."
+Brock-Thompson Pvt. Ltd.,Education,Brazil,Gemini,2023,7592,6,21506,26.6,New roles are exciting; transition was smoother than expected. My team adapted faster than others.
+Jenkins PLC Pvt. Ltd.,Healthcare,UAE,LLaMA,2022,930,27,16085,24.7,"AI helped me reduce repetitive tasks, but learning curve was steep. Job rotations have increased."
+Thomas and Sons Pvt. Ltd.,Utilities,South Korea,LLaMA,2024,16304,6,16445,13.5,"AI helped me reduce repetitive tasks, but learning curve was steep. Job rotations have increased."
+Nguyen Group Pvt. Ltd.,Entertainment,Japan,ChatGPT,2023,10702,2,8616,14.7,Our workflows have improved drastically with generative AI. Internal newsletters now highlight AI use cases.
+Hanson-Armstrong Pvt. Ltd.,Telecom,India,Groq,2022,157,18,768,32.7,"Job roles have shifted a lot, which is both good and scary. My team adapted faster than others."
+Martinez-Rios Pvt. Ltd.,Technology,Singapore,Groq,2022,8803,11,16322,27.1,I love using AI—it makes my job easier and more fun. It changed how we communicate internally.
+Lamb and Sons Pvt. Ltd.,Entertainment,Japan,LLaMA,2022,4290,25,21325,24.7,"Mixed responses—management excited, staff feel uncertain. Managers were initially skeptical."
+Ochoa-Mccullough Pvt. Ltd.,Manufacturing,UAE,ChatGPT,2024,1039,2,2519,7.0,"Job roles have shifted a lot, which is both good and scary. Internal newsletters now highlight AI use cases."
+Turner Ltd Pvt. Ltd.,Entertainment,Canada,Mixtral,2023,1405,29,13480,26.6,"Productivity increased, but theres anxiety about job security. Internal newsletters now highlight AI use cases."
+Clark-Bryan Pvt. Ltd.,Technology,Brazil,LLaMA,2024,9628,30,2200,20.8,"Mixed responses—management excited, staff feel uncertain. Internal newsletters now highlight AI use cases."
+"Soto, Sharp and Adkins Pvt. Ltd.",Advertising,Japan,Gemini,2024,10927,27,21246,13.4,"Theres concern that AI will replace some of us soon. Overall, its a big shift."
+Young Ltd Pvt. Ltd.,Finance,Switzerland,Claude,2024,14730,28,6120,16.7,"We now finish tasks faster, but some older employees are struggling. Overall, its a big shift."
+Moore-Valentine Pvt. Ltd.,Technology,USA,Claude,2022,11236,17,12294,14.6,Collaboration improved; documentation and meetings are more efficient. HR hosted webinars weekly.
+Barrett Ltd Pvt. Ltd.,Technology,Switzerland,LLaMA,2022,13645,1,13644,26.6,I love using AI—it makes my job easier and more fun. Internal newsletters now highlight AI use cases.
+Little-Beard Pvt. Ltd.,Utilities,France,Mixtral,2023,16289,25,778,23.6,"Productivity increased, but theres anxiety about job security. Some departments feel left behind."
+Lee and Sons Pvt. Ltd.,Advertising,France,Groq,2022,16151,27,20065,34.2,"We now finish tasks faster, but some older employees are struggling. HR hosted webinars weekly."
+Tucker-Hobbs Pvt. Ltd.,Technology,France,LLaMA,2023,11190,4,13224,20.0,"Productivity increased, but theres anxiety about job security. Some departments feel left behind."
+Berry-Deleon Pvt. Ltd.,Manufacturing,Canada,Mixtral,2023,11068,8,9788,19.7,Collaboration improved; documentation and meetings are more efficient. HR hosted webinars weekly.
+"Turner, Weaver and Warren Pvt. Ltd.",Finance,USA,Gemini,2023,10661,28,24333,11.2,"Productivity increased, but theres anxiety about job security. Monthly town halls discuss the AI rollout."
+Davis PLC Pvt. Ltd.,Hospitality,USA,Gemini,2022,10402,3,6522,20.9,"Job roles have shifted a lot, which is both good and scary. Overall, its a big shift."
+Knapp LLC Pvt. Ltd.,Hospitality,Brazil,Mixtral,2024,14568,2,2467,7.5,"Productivity increased, but theres anxiety about job security. Managers were initially skeptical."
+Gonzalez and Sons Pvt. Ltd.,Hospitality,Australia,Mixtral,2022,1251,18,2048,21.0,"Collaboration improved; documentation and meetings are more efficient. Overall, its a big shift."
+Malone and Sons Pvt. Ltd.,Retail,UK,Groq,2023,18680,21,23494,29.4,"Theres concern that AI will replace some of us soon. Overall, its a big shift."
+Cooper-Clark Pvt. Ltd.,Telecom,France,LLaMA,2022,5945,17,15596,24.4,Collaboration improved; documentation and meetings are more efficient. Managers were initially skeptical.
+"Holloway, Fields and Parker Pvt. Ltd.",Hospitality,Australia,Claude,2022,4813,17,12784,23.4,I love using AI—it makes my job easier and more fun. Monthly town halls discuss the AI rollout.
+Ballard and Sons Pvt. Ltd.,Entertainment,Germany,LLaMA,2023,16957,30,23808,13.8,"AI helped me reduce repetitive tasks, but learning curve was steep. Job rotations have increased."
+King-Patterson Pvt. Ltd.,Entertainment,South Africa,Groq,2022,13833,11,22797,18.2,"AI helped me reduce repetitive tasks, but learning curve was steep. Job rotations have increased."
+Harmon Group Pvt. Ltd.,Utilities,South Africa,LLaMA,2024,1076,10,16140,30.4,"Job roles have shifted a lot, which is both good and scary. Managers were initially skeptical."
+Trujillo Ltd Pvt. Ltd.,Entertainment,Switzerland,ChatGPT,2023,5799,23,16861,8.0,"Mixed responses—management excited, staff feel uncertain. It changed how we communicate internally."
+"Martin, Sawyer and Smith Pvt. Ltd.",Healthcare,Singapore,ChatGPT,2022,17700,10,16456,19.9,"Mixed responses—management excited, staff feel uncertain. Clients now expect faster results due to AI use."
+Shelton Inc Pvt. Ltd.,Finance,South Africa,Groq,2022,13359,9,20030,28.1,"AI helped me reduce repetitive tasks, but learning curve was steep. Monthly town halls discuss the AI rollout."
+Stewart and Sons Pvt. Ltd.,Defense,Germany,Mixtral,2022,4203,21,24851,31.8,"Mixed responses—management excited, staff feel uncertain. Overall, its a big shift."
+Logan-Olson Pvt. Ltd.,Telecom,Japan,LLaMA,2022,14970,14,18639,14.3,Theres concern that AI will replace some of us soon. Clients now expect faster results due to AI use.
+Ward Group Pvt. Ltd.,Transportation,Australia,LLaMA,2024,15999,19,8567,25.9,"We now finish tasks faster, but some older employees are struggling. It changed how we communicate internally."
+Miller-Reed Pvt. Ltd.,Legal Services,UAE,Mixtral,2024,6100,3,15029,4.5,I love using AI—it makes my job easier and more fun. Some departments feel left behind.
+"Cochran, Dixon and Thompson Pvt. Ltd.",Legal Services,USA,ChatGPT,2023,9978,9,19803,24.3,"We now finish tasks faster, but some older employees are struggling. Job rotations have increased."
+"Brown, Andersen and Jordan Pvt. Ltd.",Education,Australia,ChatGPT,2023,16328,30,24721,4.6,"We now finish tasks faster, but some older employees are struggling. Overall, its a big shift."
+Clark-Carlson Pvt. Ltd.,Defense,Switzerland,Gemini,2023,7800,25,9215,21.1,"Job roles have shifted a lot, which is both good and scary. My team adapted faster than others."
+"Richardson, Burke and Henderson Pvt. Ltd.",Manufacturing,South Korea,LLaMA,2024,4698,7,11011,8.5,New roles are exciting; transition was smoother than expected. My team adapted faster than others.
+Knox PLC Pvt. Ltd.,Technology,Germany,Claude,2022,19226,24,11430,13.7,"Job roles have shifted a lot, which is both good and scary. Job rotations have increased."
+King-Morgan Pvt. Ltd.,Entertainment,Brazil,Gemini,2022,2017,25,17955,8.9,"Mixed responses—management excited, staff feel uncertain. Overall, its a big shift."
+Scott Inc Pvt. Ltd.,Finance,USA,Gemini,2022,2949,25,15090,31.0,"Mixed responses—management excited, staff feel uncertain. Managers were initially skeptical."
+Logan-Rhodes Pvt. Ltd.,Retail,UAE,Mixtral,2022,10428,13,7901,34.2,"We now finish tasks faster, but some older employees are struggling. Overall, its a big shift."
+Evans Inc Pvt. Ltd.,Education,Germany,LLaMA,2024,3114,23,1875,20.7,Theres concern that AI will replace some of us soon. Some departments feel left behind.
+Lawson-Keller Pvt. Ltd.,Telecom,India,LLaMA,2023,4124,3,11553,27.7,"We now finish tasks faster, but some older employees are struggling. Overall, its a big shift."
+"Lawrence, Blankenship and Anderson Pvt. Ltd.",Retail,Singapore,Groq,2022,12025,29,13459,33.8,"Productivity increased, but theres anxiety about job security. Internal newsletters now highlight AI use cases."
+"Davis, Warren and Barnes Pvt. Ltd.",Legal Services,South Korea,LLaMA,2022,18489,12,2461,14.8,"Job roles have shifted a lot, which is both good and scary. My team adapted faster than others."
+Pennington-Johnson Pvt. Ltd.,Finance,Canada,Gemini,2022,132,2,9861,25.9,Theres concern that AI will replace some of us soon. Monthly town halls discuss the AI rollout.
+Cantrell-Simmons Pvt. Ltd.,Finance,Japan,LLaMA,2024,13772,17,11957,14.6,Collaboration improved; documentation and meetings are more efficient. It changed how we communicate internally.
+Wood-Cain Pvt. Ltd.,Entertainment,Australia,Gemini,2024,3580,12,19227,28.8,"AI helped me reduce repetitive tasks, but learning curve was steep. Monthly town halls discuss the AI rollout."
+"Rodgers, Davis and Hanson Pvt. Ltd.",Advertising,South Korea,Claude,2023,14223,21,11539,17.1,"We now finish tasks faster, but some older employees are struggling. My team adapted faster than others."
+Smith-Wallace Pvt. Ltd.,Hospitality,Canada,ChatGPT,2024,19288,21,10073,33.9,Collaboration improved; documentation and meetings are more efficient. Monthly town halls discuss the AI rollout.
+Miranda and Sons Pvt. Ltd.,Telecom,UAE,Gemini,2022,17832,4,18754,16.0,"Job roles have shifted a lot, which is both good and scary. My team adapted faster than others."
+Bryant and Sons Pvt. Ltd.,Telecom,Australia,Claude,2022,16659,21,14711,27.7,Collaboration improved; documentation and meetings are more efficient. Job rotations have increased.
+"Cross, Santana and Robbins Pvt. Ltd.",Utilities,Singapore,Mixtral,2024,6758,6,13413,13.2,New roles are exciting; transition was smoother than expected. Internal newsletters now highlight AI use cases.
+"Lin, Rosario and Hamilton Pvt. Ltd.",Retail,UAE,LLaMA,2023,10503,17,14490,5.1,"Mixed responses—management excited, staff feel uncertain. Some departments feel left behind."
+Brown-Palmer Pvt. Ltd.,Defense,South Africa,Groq,2023,6254,5,11634,21.6,"AI helped me reduce repetitive tasks, but learning curve was steep. HR hosted webinars weekly."
+Gray LLC Pvt. Ltd.,Hospitality,South Korea,LLaMA,2024,7445,18,6453,17.7,I love using AI—it makes my job easier and more fun. Internal newsletters now highlight AI use cases.
+Serrano-Donovan Pvt. Ltd.,Telecom,France,Mixtral,2023,10925,4,2781,10.0,"Mixed responses—management excited, staff feel uncertain. Job rotations have increased."
+"Macias, Rhodes and Garcia Pvt. Ltd.",Hospitality,UK,Gemini,2024,2243,4,21015,10.1,"Our workflows have improved drastically with generative AI. Overall, its a big shift."
+Jones-Webster Pvt. Ltd.,Telecom,India,ChatGPT,2024,7869,30,9844,26.1,"Job roles have shifted a lot, which is both good and scary. Clients now expect faster results due to AI use."
+"Newman, Rush and Ashley Pvt. Ltd.",Legal Services,UK,Groq,2024,10103,14,15865,21.1,"Mixed responses—management excited, staff feel uncertain. Managers were initially skeptical."
+Harris-Garza Pvt. Ltd.,Technology,USA,Mixtral,2024,14959,24,21337,10.9,New roles are exciting; transition was smoother than expected. Some departments feel left behind.
+Ramirez Group Pvt. Ltd.,Telecom,UAE,Claude,2024,6081,23,21357,30.2,Our workflows have improved drastically with generative AI. Managers were initially skeptical.
+Payne and Sons Pvt. Ltd.,Transportation,USA,Claude,2023,12362,19,11831,3.6,I love using AI—it makes my job easier and more fun. Job rotations have increased.
+Bryant PLC Pvt. Ltd.,Legal Services,France,Groq,2022,2866,13,17714,32.3,"Mixed responses—management excited, staff feel uncertain. It changed how we communicate internally."
+"Lane, Mcpherson and Reyes Pvt. Ltd.",Healthcare,UK,Groq,2024,19218,21,12214,13.6,Our workflows have improved drastically with generative AI. My team adapted faster than others.
+"Ali, Clements and Leblanc Pvt. Ltd.",Telecom,USA,Groq,2024,12143,29,4178,18.7,"AI helped me reduce repetitive tasks, but learning curve was steep. It changed how we communicate internally."
+Smith-Doyle Pvt. Ltd.,Retail,South Africa,Claude,2022,15089,15,20647,23.8,I love using AI—it makes my job easier and more fun. HR hosted webinars weekly.
+"Mills, Cooper and Baker Pvt. Ltd.",Retail,France,Mixtral,2024,12752,6,2266,9.2,Our workflows have improved drastically with generative AI. Some departments feel left behind.
+Doyle PLC Pvt. Ltd.,Defense,Brazil,Mixtral,2023,8328,9,7481,6.6,"We now finish tasks faster, but some older employees are struggling. My team adapted faster than others."
+Clark LLC Pvt. Ltd.,Legal Services,France,Groq,2024,17288,1,20300,14.3,"AI helped me reduce repetitive tasks, but learning curve was steep. Internal newsletters now highlight AI use cases."
+Romero Inc Pvt. Ltd.,Transportation,UK,LLaMA,2022,8803,26,10426,9.4,"New roles are exciting; transition was smoother than expected. Overall, its a big shift."
+Graham-Ferguson Pvt. Ltd.,Entertainment,Brazil,Gemini,2022,1750,15,17677,10.5,"Job roles have shifted a lot, which is both good and scary. HR hosted webinars weekly."
+White Inc Pvt. Ltd.,Hospitality,Brazil,Groq,2023,16382,12,7689,15.3,Our workflows have improved drastically with generative AI. It changed how we communicate internally.
+"Madden, Atkins and Shaw Pvt. Ltd.",Entertainment,UK,Gemini,2022,5241,20,16601,7.0,I love using AI—it makes my job easier and more fun. Some departments feel left behind.
+Allen-Hall Pvt. Ltd.,Utilities,Switzerland,LLaMA,2022,7589,13,19682,13.7,I love using AI—it makes my job easier and more fun. Some departments feel left behind.
+Jones-Thompson Pvt. Ltd.,Telecom,Australia,LLaMA,2022,17011,4,21922,10.2,I love using AI—it makes my job easier and more fun. Monthly town halls discuss the AI rollout.
+"Robinson, Adams and Myers Pvt. Ltd.",Technology,Canada,Claude,2023,8420,9,7654,8.4,New roles are exciting; transition was smoother than expected. Monthly town halls discuss the AI rollout.
+"Smith, White and Lee Pvt. Ltd.",Utilities,South Africa,Claude,2022,5693,15,12660,34.6,Collaboration improved; documentation and meetings are more efficient. Clients now expect faster results due to AI use.
+"Jensen, Conner and Fox Pvt. Ltd.",Utilities,USA,Mixtral,2022,9262,20,1034,15.1,"I love using AI—it makes my job easier and more fun. Overall, its a big shift."
+"Hernandez, Collins and Gillespie Pvt. Ltd.",Retail,Japan,Gemini,2023,5193,2,16161,8.2,"AI helped me reduce repetitive tasks, but learning curve was steep. Monthly town halls discuss the AI rollout."
+"Moses, Martin and Williams Pvt. Ltd.",Utilities,India,Groq,2023,1173,6,10731,8.7,I love using AI—it makes my job easier and more fun. Some departments feel left behind.
+Lawrence-Nguyen Pvt. Ltd.,Telecom,UAE,ChatGPT,2023,11588,13,20069,19.3,"Productivity increased, but theres anxiety about job security. My team adapted faster than others."
+"Brown, Gallagher and Wright Pvt. Ltd.",Retail,USA,ChatGPT,2023,6089,21,15728,12.1,"AI helped me reduce repetitive tasks, but learning curve was steep. Job rotations have increased."
+Davis-Diaz Pvt. Ltd.,Advertising,Germany,Mixtral,2022,15524,20,14397,24.4,Collaboration improved; documentation and meetings are more efficient. Managers were initially skeptical.
+Carlson-Martin Pvt. Ltd.,Transportation,UAE,Claude,2023,19064,28,16243,17.1,"Mixed responses—management excited, staff feel uncertain. Job rotations have increased."
+Gomez-Walker Pvt. Ltd.,Healthcare,South Africa,LLaMA,2022,4744,14,16502,8.5,"Job roles have shifted a lot, which is both good and scary. Overall, its a big shift."
+"Brown, Smith and Curry Pvt. Ltd.",Utilities,Australia,LLaMA,2023,14336,30,7954,21.8,"We now finish tasks faster, but some older employees are struggling. My team adapted faster than others."
+Wiley-Marks Pvt. Ltd.,Telecom,France,Mixtral,2024,13149,3,906,24.5,Our workflows have improved drastically with generative AI. My team adapted faster than others.
+"Miller, Vazquez and Calderon Pvt. Ltd.",Transportation,UK,Groq,2022,9317,3,7726,24.1,Collaboration improved; documentation and meetings are more efficient. Job rotations have increased.
+"Munoz, Gomez and Rogers Pvt. Ltd.",Advertising,Germany,LLaMA,2023,18755,25,11468,18.6,"Mixed responses—management excited, staff feel uncertain. HR hosted webinars weekly."
+Hopkins-Palmer Pvt. Ltd.,Telecom,Japan,Gemini,2022,11690,19,24035,18.6,New roles are exciting; transition was smoother than expected. It changed how we communicate internally.
+Lawrence Group Pvt. Ltd.,Manufacturing,South Africa,Claude,2024,8974,28,1857,16.9,New roles are exciting; transition was smoother than expected. Monthly town halls discuss the AI rollout.
+"Schaefer, Edwards and Oconnell Pvt. Ltd.",Hospitality,Brazil,Groq,2023,16639,16,24416,23.5,"We now finish tasks faster, but some older employees are struggling. HR hosted webinars weekly."
+Johnson-Cordova Pvt. Ltd.,Entertainment,France,Groq,2024,19467,1,23756,24.0,"Mixed responses—management excited, staff feel uncertain. My team adapted faster than others."
+"Murray, Edwards and Robbins Pvt. Ltd.",Entertainment,UAE,Groq,2024,10739,9,19408,23.3,"Job roles have shifted a lot, which is both good and scary. Some departments feel left behind."
+Miller-Schmidt Pvt. Ltd.,Entertainment,USA,Claude,2022,12512,27,12826,6.8,"Productivity increased, but theres anxiety about job security. Some departments feel left behind."
+Benton Inc Pvt. Ltd.,Manufacturing,Australia,Gemini,2022,13476,27,13545,29.8,Collaboration improved; documentation and meetings are more efficient. Internal newsletters now highlight AI use cases.
+Allen Ltd Pvt. Ltd.,Manufacturing,Germany,Claude,2024,9863,18,11101,7.7,"Job roles have shifted a lot, which is both good and scary. My team adapted faster than others."
+Banks-Burke Pvt. Ltd.,Advertising,Australia,Mixtral,2023,19122,8,16395,28.8,"Mixed responses—management excited, staff feel uncertain. Internal newsletters now highlight AI use cases."
+Anderson and Sons Pvt. Ltd.,Finance,France,LLaMA,2024,5445,11,10084,32.2,"Mixed responses—management excited, staff feel uncertain. Managers were initially skeptical."
+Evans-Keith Pvt. Ltd.,Entertainment,Brazil,Mixtral,2022,6010,15,12282,24.0,"AI helped me reduce repetitive tasks, but learning curve was steep. My team adapted faster than others."
+"Blake, Jones and Lawson Pvt. Ltd.",Transportation,Brazil,Gemini,2023,7573,30,17432,4.9,"Mixed responses—management excited, staff feel uncertain. Overall, its a big shift."
+Shah and Sons Pvt. Ltd.,Manufacturing,UK,Groq,2024,2819,23,11024,32.4,Our workflows have improved drastically with generative AI. Some departments feel left behind.
+Green-Green Pvt. Ltd.,Hospitality,Australia,Claude,2022,10489,21,23063,19.9,"We now finish tasks faster, but some older employees are struggling. Some departments feel left behind."
+Holloway-Gonzalez Pvt. Ltd.,Defense,Singapore,Claude,2022,16672,11,5441,8.6,New roles are exciting; transition was smoother than expected. Internal newsletters now highlight AI use cases.
+"Smith, Galvan and West Pvt. Ltd.",Entertainment,Germany,ChatGPT,2022,12347,12,11670,23.3,"Productivity increased, but theres anxiety about job security. Monthly town halls discuss the AI rollout."
+Carlson PLC Pvt. Ltd.,Utilities,USA,Claude,2024,2060,29,13022,25.3,Our workflows have improved drastically with generative AI. My team adapted faster than others.
+Campbell-Lewis Pvt. Ltd.,Hospitality,India,Gemini,2023,4292,6,20989,16.9,"AI helped me reduce repetitive tasks, but learning curve was steep. My team adapted faster than others."
+Adams-Nelson Pvt. Ltd.,Entertainment,Brazil,ChatGPT,2022,8132,12,12988,2.2,I love using AI—it makes my job easier and more fun. HR hosted webinars weekly.
+"Fuller, Sandoval and Wells Pvt. Ltd.",Education,UAE,Claude,2024,10027,24,15483,23.2,"Productivity increased, but theres anxiety about job security. Job rotations have increased."
+Price Inc Pvt. Ltd.,Finance,France,LLaMA,2022,3842,27,3540,25.6,"Mixed responses—management excited, staff feel uncertain. It changed how we communicate internally."
+Spencer Ltd Pvt. Ltd.,Hospitality,Brazil,Gemini,2022,8430,18,11995,23.6,"New roles are exciting; transition was smoother than expected. Overall, its a big shift."
+Harrison LLC Pvt. Ltd.,Telecom,Switzerland,Mixtral,2022,640,4,2761,15.8,"AI helped me reduce repetitive tasks, but learning curve was steep. Job rotations have increased."
+"Anderson, Nguyen and Henry Pvt. Ltd.",Healthcare,Germany,Claude,2024,15362,30,20621,34.6,Our workflows have improved drastically with generative AI. Clients now expect faster results due to AI use.
+"Sanchez, Morrison and Parker Pvt. Ltd.",Advertising,South Africa,Claude,2024,18515,7,11509,17.7,"Productivity increased, but theres anxiety about job security. Overall, its a big shift."
+Cobb-Reyes Pvt. Ltd.,Entertainment,Brazil,Groq,2022,12975,27,15301,29.6,Our workflows have improved drastically with generative AI. Job rotations have increased.
+"Lopez, Henry and Lowery Pvt. Ltd.",Telecom,South Africa,Claude,2022,6450,6,12293,28.0,"Productivity increased, but theres anxiety about job security. Some departments feel left behind."
+"Hines, Hawkins and Jenkins Pvt. Ltd.",Education,Singapore,Claude,2023,6275,22,12958,3.9,"Mixed responses—management excited, staff feel uncertain. My team adapted faster than others."
+"Reed, Barr and Weber Pvt. Ltd.",Utilities,India,Groq,2022,13706,18,20801,12.1,"Mixed responses—management excited, staff feel uncertain. Managers were initially skeptical."
+Greene-Finley Pvt. Ltd.,Entertainment,Germany,Groq,2022,651,23,8893,16.5,"Productivity increased, but theres anxiety about job security. Overall, its a big shift."
+"Nguyen, Hardin and Turner Pvt. Ltd.",Legal Services,UAE,Claude,2023,128,16,3879,7.3,I love using AI—it makes my job easier and more fun. Job rotations have increased.
+Garner-Cox Pvt. Ltd.,Advertising,Singapore,Gemini,2024,1716,16,24428,30.3,"Productivity increased, but theres anxiety about job security. Clients now expect faster results due to AI use."
+"Fitzgerald, Thomas and Archer Pvt. Ltd.",Entertainment,Brazil,ChatGPT,2024,12191,21,9833,23.6,"Job roles have shifted a lot, which is both good and scary. My team adapted faster than others."
+Best-Odonnell Pvt. Ltd.,Hospitality,Australia,Groq,2022,8098,22,11097,26.6,New roles are exciting; transition was smoother than expected. Clients now expect faster results due to AI use.
+Chan-Davis Pvt. Ltd.,Telecom,Japan,Mixtral,2022,2915,10,8022,9.2,"AI helped me reduce repetitive tasks, but learning curve was steep. Internal newsletters now highlight AI use cases."
+Jones LLC Pvt. Ltd.,Manufacturing,India,ChatGPT,2024,8857,4,19970,29.5,"Job roles have shifted a lot, which is both good and scary. Managers were initially skeptical."
+Richards PLC Pvt. Ltd.,Manufacturing,Australia,ChatGPT,2024,7212,1,7851,31.3,"AI helped me reduce repetitive tasks, but learning curve was steep. Job rotations have increased."
+"Lowe, Fitzgerald and Warner Pvt. Ltd.",Entertainment,UAE,LLaMA,2024,19582,22,3907,15.6,"We now finish tasks faster, but some older employees are struggling. Overall, its a big shift."
+Woods-Henderson Pvt. Ltd.,Healthcare,Japan,ChatGPT,2023,15013,26,2984,13.5,Our workflows have improved drastically with generative AI. Job rotations have increased.
+"Howard, Watson and Gonzalez Pvt. Ltd.",Utilities,Canada,Gemini,2022,4170,6,5962,23.4,New roles are exciting; transition was smoother than expected. HR hosted webinars weekly.
+Burgess-Williams Pvt. Ltd.,Entertainment,Canada,Gemini,2023,1847,22,12392,28.8,Our workflows have improved drastically with generative AI. Some departments feel left behind.
+Watson PLC Pvt. Ltd.,Utilities,UK,Gemini,2024,2859,19,24580,7.2,"Mixed responses—management excited, staff feel uncertain. Internal newsletters now highlight AI use cases."
+"Phillips, Bates and Mcfarland Pvt. Ltd.",Utilities,Singapore,LLaMA,2023,8542,19,618,33.7,"Mixed responses—management excited, staff feel uncertain. Clients now expect faster results due to AI use."
+Kim-Hanson Pvt. Ltd.,Utilities,UAE,LLaMA,2024,14523,13,17955,27.2,"AI helped me reduce repetitive tasks, but learning curve was steep. It changed how we communicate internally."
+Horn-Edwards Pvt. Ltd.,Education,Japan,Groq,2022,15603,10,5535,18.5,New roles are exciting; transition was smoother than expected. Some departments feel left behind.
+Chase-James Pvt. Ltd.,Education,Brazil,Groq,2022,7198,6,22203,33.7,"AI helped me reduce repetitive tasks, but learning curve was steep. It changed how we communicate internally."
+Jimenez-Martinez Pvt. Ltd.,Finance,Australia,Claude,2024,7039,8,14554,17.3,Collaboration improved; documentation and meetings are more efficient. My team adapted faster than others.
+Rivera-Velez Pvt. Ltd.,Defense,Japan,Mixtral,2024,8249,24,7465,25.9,"Mixed responses—management excited, staff feel uncertain. Clients now expect faster results due to AI use."
+Gonzalez LLC Pvt. Ltd.,Finance,Canada,Claude,2022,6959,30,4232,34.3,"AI helped me reduce repetitive tasks, but learning curve was steep. Managers were initially skeptical."
+"Ward, Foley and Fernandez Pvt. Ltd.",Transportation,Brazil,Groq,2023,11366,5,3807,5.7,"Productivity increased, but theres anxiety about job security. Some departments feel left behind."
+Higgins PLC Pvt. Ltd.,Education,Germany,Mixtral,2022,3659,28,9781,7.1,Theres concern that AI will replace some of us soon. Job rotations have increased.
+"Taylor, Jones and Oliver Pvt. Ltd.",Defense,France,Mixtral,2022,5308,10,17766,5.6,"AI helped me reduce repetitive tasks, but learning curve was steep. Internal newsletters now highlight AI use cases."
+Carr Ltd Pvt. Ltd.,Healthcare,France,LLaMA,2024,17637,24,3136,29.8,Collaboration improved; documentation and meetings are more efficient. Managers were initially skeptical.
+Roberts-Guerra Pvt. Ltd.,Telecom,South Korea,ChatGPT,2022,13107,26,22882,14.0,Theres concern that AI will replace some of us soon. Managers were initially skeptical.
+Turner-Wells Pvt. Ltd.,Hospitality,USA,Mixtral,2023,19606,1,10606,32.9,I love using AI—it makes my job easier and more fun. It changed how we communicate internally.
+Rivera-Garcia Pvt. Ltd.,Finance,Switzerland,LLaMA,2024,379,12,13543,8.2,"Productivity increased, but theres anxiety about job security. Overall, its a big shift."
+Torres-Jackson Pvt. Ltd.,Defense,Singapore,Claude,2024,13915,26,12262,13.4,Collaboration improved; documentation and meetings are more efficient. Internal newsletters now highlight AI use cases.
+"George, Clark and Steele Pvt. Ltd.",Hospitality,Japan,Groq,2024,7154,4,6820,17.4,Theres concern that AI will replace some of us soon. Managers were initially skeptical.
+Moss-Boyd Pvt. Ltd.,Healthcare,Australia,Claude,2023,17267,19,18122,20.9,New roles are exciting; transition was smoother than expected. Internal newsletters now highlight AI use cases.
+Ramsey-Carrillo Pvt. Ltd.,Hospitality,India,Mixtral,2023,18606,25,7881,32.0,"Job roles have shifted a lot, which is both good and scary. It changed how we communicate internally."
+Larson Group Pvt. Ltd.,Finance,Japan,Mixtral,2024,18995,17,6425,17.9,"Mixed responses—management excited, staff feel uncertain. My team adapted faster than others."
+Adams-Chapman Pvt. Ltd.,Technology,France,Gemini,2023,13503,11,23769,11.1,Theres concern that AI will replace some of us soon. Some departments feel left behind.
+"Moore, Parker and Flores Pvt. Ltd.",Manufacturing,South Africa,ChatGPT,2022,9537,2,3727,13.1,Theres concern that AI will replace some of us soon. Job rotations have increased.
+"Bell, Black and Barnett Pvt. Ltd.",Utilities,South Korea,Claude,2024,9913,29,6738,12.4,"We now finish tasks faster, but some older employees are struggling. Internal newsletters now highlight AI use cases."
+Tate-Brown Pvt. Ltd.,Education,Australia,Mixtral,2024,1664,13,22404,33.5,Our workflows have improved drastically with generative AI. HR hosted webinars weekly.
+Jarvis Inc Pvt. Ltd.,Technology,Canada,Gemini,2023,15742,11,7692,2.2,"Productivity increased, but theres anxiety about job security. Overall, its a big shift."
+"Patel, Davidson and Contreras Pvt. Ltd.",Utilities,Australia,LLaMA,2023,19105,15,24713,8.1,I love using AI—it makes my job easier and more fun. Some departments feel left behind.
+"Juarez, Fletcher and Mccarthy Pvt. Ltd.",Legal Services,Singapore,LLaMA,2024,11280,8,2528,31.2,"Mixed responses—management excited, staff feel uncertain. Monthly town halls discuss the AI rollout."
+Green PLC Pvt. Ltd.,Utilities,France,ChatGPT,2024,12737,25,2394,9.8,"Productivity increased, but theres anxiety about job security. HR hosted webinars weekly."
+Lloyd Group Pvt. Ltd.,Legal Services,Switzerland,Claude,2023,15265,11,1896,30.4,"We now finish tasks faster, but some older employees are struggling. Some departments feel left behind."
+"Cuevas, Collins and Kline Pvt. Ltd.",Hospitality,India,LLaMA,2024,5844,7,7175,21.2,Our workflows have improved drastically with generative AI. It changed how we communicate internally.
+Graham-Galvan Pvt. Ltd.,Education,Japan,LLaMA,2024,15722,23,5235,23.3,"AI helped me reduce repetitive tasks, but learning curve was steep. HR hosted webinars weekly."
+"Perez, Ryan and Park Pvt. Ltd.",Education,Brazil,Gemini,2022,8565,9,13371,17.9,I love using AI—it makes my job easier and more fun. Clients now expect faster results due to AI use.
+Browning-Bell Pvt. Ltd.,Telecom,Canada,LLaMA,2023,595,1,15210,14.6,New roles are exciting; transition was smoother than expected. Clients now expect faster results due to AI use.
+Mahoney LLC Pvt. Ltd.,Legal Services,France,ChatGPT,2022,6525,28,16753,33.8,"We now finish tasks faster, but some older employees are struggling. Internal newsletters now highlight AI use cases."
+Scott-Smith Pvt. Ltd.,Retail,India,LLaMA,2023,12162,21,4005,20.5,"Mixed responses—management excited, staff feel uncertain. Managers were initially skeptical."
+Quinn PLC Pvt. Ltd.,Legal Services,UK,LLaMA,2022,5597,7,13188,20.5,I love using AI—it makes my job easier and more fun. HR hosted webinars weekly.
+"Yang, Foster and Callahan Pvt. Ltd.",Education,USA,ChatGPT,2022,15288,10,16214,5.2,"Mixed responses—management excited, staff feel uncertain. Some departments feel left behind."
+Foster-Knight Pvt. Ltd.,Advertising,Japan,Gemini,2023,2247,22,4485,4.3,Theres concern that AI will replace some of us soon. My team adapted faster than others.
+Evans-Brown Pvt. Ltd.,Education,Japan,Mixtral,2024,4029,1,4597,29.2,"We now finish tasks faster, but some older employees are struggling. Monthly town halls discuss the AI rollout."
+Le Ltd Pvt. Ltd.,Hospitality,India,Claude,2024,16007,15,11411,7.8,"AI helped me reduce repetitive tasks, but learning curve was steep. Monthly town halls discuss the AI rollout."
+Barron-Kramer Pvt. Ltd.,Entertainment,Switzerland,ChatGPT,2024,14434,26,16270,12.6,"AI helped me reduce repetitive tasks, but learning curve was steep. Monthly town halls discuss the AI rollout."
+Flores and Sons Pvt. Ltd.,Advertising,UAE,LLaMA,2023,17744,2,22918,11.3,Collaboration improved; documentation and meetings are more efficient. Some departments feel left behind.
+"Porter, Cain and Clark Pvt. Ltd.",Transportation,South Korea,Gemini,2024,5960,17,3990,7.5,"We now finish tasks faster, but some older employees are struggling. Monthly town halls discuss the AI rollout."
+Wright-Sims Pvt. Ltd.,Defense,Switzerland,Mixtral,2022,3296,5,3842,5.6,Our workflows have improved drastically with generative AI. Job rotations have increased.
+"Robinson, Hernandez and Gilbert Pvt. Ltd.",Education,Brazil,Claude,2024,9316,20,23741,22.3,Theres concern that AI will replace some of us soon. Monthly town halls discuss the AI rollout.
+Montoya-Pope Pvt. Ltd.,Finance,South Africa,Claude,2023,3349,23,15657,4.9,Our workflows have improved drastically with generative AI. Internal newsletters now highlight AI use cases.
+Mcgee-Kelly Pvt. Ltd.,Technology,USA,Gemini,2024,19992,27,1147,12.3,I love using AI—it makes my job easier and more fun. Some departments feel left behind.
+Farley Ltd Pvt. Ltd.,Finance,South Korea,Gemini,2022,14314,2,20222,6.4,I love using AI—it makes my job easier and more fun. Internal newsletters now highlight AI use cases.
+Higgins-Davis Pvt. Ltd.,Legal Services,UAE,Groq,2023,11620,10,11453,33.8,"We now finish tasks faster, but some older employees are struggling. Internal newsletters now highlight AI use cases."
+Nguyen-Hart Pvt. Ltd.,Telecom,South Korea,ChatGPT,2022,19950,13,23938,33.3,"Productivity increased, but theres anxiety about job security. Monthly town halls discuss the AI rollout."
+Morris-Hanna Pvt. Ltd.,Advertising,South Africa,Gemini,2023,15487,9,7530,6.3,"Theres concern that AI will replace some of us soon. Overall, its a big shift."
+Scott and Sons Pvt. Ltd.,Healthcare,USA,ChatGPT,2023,3221,19,13420,35.0,"AI helped me reduce repetitive tasks, but learning curve was steep. Internal newsletters now highlight AI use cases."
+Duncan PLC Pvt. Ltd.,Entertainment,Japan,Groq,2023,13575,6,18861,29.8,New roles are exciting; transition was smoother than expected. Monthly town halls discuss the AI rollout.
+Hamilton-Walker Pvt. Ltd.,Telecom,India,Groq,2023,7795,3,16272,20.6,I love using AI—it makes my job easier and more fun. Clients now expect faster results due to AI use.
+Johnson Ltd Pvt. Ltd.,Manufacturing,South Africa,Groq,2023,8907,18,14656,9.0,"Productivity increased, but theres anxiety about job security. Internal newsletters now highlight AI use cases."
+Cohen Ltd Pvt. Ltd.,Finance,Japan,LLaMA,2022,12837,3,21399,22.1,"Productivity increased, but theres anxiety about job security. HR hosted webinars weekly."
+"Owens, Velez and Hardy Pvt. Ltd.",Defense,Switzerland,Mixtral,2023,14731,3,11289,11.4,Theres concern that AI will replace some of us soon. Some departments feel left behind.
+West-Reynolds Pvt. Ltd.,Legal Services,South Africa,Mixtral,2022,3360,7,12481,12.6,"New roles are exciting; transition was smoother than expected. Overall, its a big shift."
+"Walker, Wagner and Thompson Pvt. Ltd.",Manufacturing,Germany,Mixtral,2023,10958,6,6435,11.2,I love using AI—it makes my job easier and more fun. Some departments feel left behind.
+Austin-Taylor Pvt. Ltd.,Defense,South Africa,LLaMA,2022,2608,16,2404,31.4,"Productivity increased, but theres anxiety about job security. Clients now expect faster results due to AI use."
+Crawford-Walker Pvt. Ltd.,Finance,Switzerland,Claude,2023,13876,28,24143,9.0,Theres concern that AI will replace some of us soon. Clients now expect faster results due to AI use.
+Mills LLC Pvt. Ltd.,Entertainment,Switzerland,Gemini,2023,4418,23,5644,21.6,"AI helped me reduce repetitive tasks, but learning curve was steep. Some departments feel left behind."
+"Martin, Martinez and Foster Pvt. Ltd.",Advertising,Japan,Groq,2023,4541,18,22502,3.3,"Job roles have shifted a lot, which is both good and scary. Some departments feel left behind."
+Hawkins-Bryan Pvt. Ltd.,Entertainment,South Korea,Mixtral,2022,12500,3,20810,13.2,"Mixed responses—management excited, staff feel uncertain. Job rotations have increased."
+Martinez-Jones Pvt. Ltd.,Healthcare,Brazil,Gemini,2022,1165,20,2298,28.6,"Mixed responses—management excited, staff feel uncertain. Some departments feel left behind."
+"Salinas, Nichols and Hanson Pvt. Ltd.",Hospitality,Japan,ChatGPT,2023,11342,22,10447,29.0,"We now finish tasks faster, but some older employees are struggling. Monthly town halls discuss the AI rollout."
+"Roberts, Allen and Shaw Pvt. Ltd.",Telecom,Germany,Mixtral,2022,12890,14,10809,9.0,Theres concern that AI will replace some of us soon. My team adapted faster than others.
+Dunn Ltd Pvt. Ltd.,Advertising,South Korea,Gemini,2023,3583,23,15587,28.1,Our workflows have improved drastically with generative AI. Clients now expect faster results due to AI use.
+"Jordan, Flores and Reynolds Pvt. Ltd.",Utilities,Japan,ChatGPT,2023,8737,16,646,23.3,Theres concern that AI will replace some of us soon. Internal newsletters now highlight AI use cases.
+"Delgado, Ryan and Madden Pvt. Ltd.",Entertainment,UAE,LLaMA,2024,16582,26,900,22.6,I love using AI—it makes my job easier and more fun. Managers were initially skeptical.
+Miller and Sons Pvt. Ltd.,Defense,Brazil,Groq,2023,12709,22,21535,6.2,Our workflows have improved drastically with generative AI. Some departments feel left behind.
+Hicks-Hale Pvt. Ltd.,Finance,Switzerland,ChatGPT,2024,7497,24,12380,5.1,"Productivity increased, but theres anxiety about job security. Clients now expect faster results due to AI use."
+White-Davis Pvt. Ltd.,Retail,India,ChatGPT,2022,10853,9,13657,28.0,"Mixed responses—management excited, staff feel uncertain. Monthly town halls discuss the AI rollout."
+"Acevedo, Anderson and Lee Pvt. Ltd.",Retail,UAE,Mixtral,2024,1492,1,8240,31.1,New roles are exciting; transition was smoother than expected. HR hosted webinars weekly.
+"Johnson, Hart and Larsen Pvt. Ltd.",Retail,South Africa,Claude,2022,9262,5,2410,16.7,"Mixed responses—management excited, staff feel uncertain. It changed how we communicate internally."
+Lamb-Adams Pvt. Ltd.,Transportation,USA,Groq,2022,636,15,23111,29.7,"I love using AI—it makes my job easier and more fun. Overall, its a big shift."
+Andersen-Brock Pvt. Ltd.,Utilities,UAE,Groq,2024,16753,29,13331,3.1,"Job roles have shifted a lot, which is both good and scary. Managers were initially skeptical."
+Guerra-Wallace Pvt. Ltd.,Defense,Germany,Mixtral,2023,17443,15,830,28.4,"Mixed responses—management excited, staff feel uncertain. Some departments feel left behind."
+Sellers-Gross Pvt. Ltd.,Finance,South Korea,Groq,2023,12220,23,8656,11.5,Theres concern that AI will replace some of us soon. Job rotations have increased.
+"Cruz, Hendricks and Clark Pvt. Ltd.",Finance,India,Groq,2023,4895,8,11939,34.8,New roles are exciting; transition was smoother than expected. Monthly town halls discuss the AI rollout.
+"Anderson, Mcdonald and Maldonado Pvt. Ltd.",Legal Services,UK,Mixtral,2023,6058,13,16644,3.8,"AI helped me reduce repetitive tasks, but learning curve was steep. Monthly town halls discuss the AI rollout."
+"Mason, Schmidt and Curry Pvt. Ltd.",Hospitality,Brazil,Groq,2023,16733,5,5559,25.6,Theres concern that AI will replace some of us soon. My team adapted faster than others.
+Davis Ltd Pvt. Ltd.,Transportation,Switzerland,ChatGPT,2022,14575,25,8697,2.1,"Theres concern that AI will replace some of us soon. Overall, its a big shift."
+Hess PLC Pvt. Ltd.,Technology,Japan,ChatGPT,2023,7814,8,625,33.4,I love using AI—it makes my job easier and more fun. HR hosted webinars weekly.
+"West, Crawford and Allen Pvt. Ltd.",Retail,Switzerland,ChatGPT,2022,16746,18,4525,32.3,"Mixed responses—management excited, staff feel uncertain. Job rotations have increased."
+Mullen-Parker Pvt. Ltd.,Education,South Africa,Gemini,2024,16510,15,13535,9.5,Our workflows have improved drastically with generative AI. Some departments feel left behind.
+Finley-Cooper Pvt. Ltd.,Transportation,South Africa,Claude,2024,16074,29,17190,23.6,Collaboration improved; documentation and meetings are more efficient. My team adapted faster than others.
+Williams-Webb Pvt. Ltd.,Utilities,France,Groq,2022,11956,29,8877,3.6,"Productivity increased, but theres anxiety about job security. Managers were initially skeptical."
+"Woods, Austin and Mercer Pvt. Ltd.",Technology,USA,LLaMA,2022,11313,10,4247,3.7,"Job roles have shifted a lot, which is both good and scary. Some departments feel left behind."
+"Lucas, Mathis and Little Pvt. Ltd.",Healthcare,India,Claude,2022,16185,4,15270,26.9,I love using AI—it makes my job easier and more fun. It changed how we communicate internally.
+Marsh Ltd Pvt. Ltd.,Legal Services,Singapore,Gemini,2024,10736,9,3706,14.9,New roles are exciting; transition was smoother than expected. Internal newsletters now highlight AI use cases.
+Nelson-Zuniga Pvt. Ltd.,Transportation,India,Gemini,2022,4298,5,11508,33.4,"Our workflows have improved drastically with generative AI. Overall, its a big shift."
+"Mann, Robles and Solomon Pvt. Ltd.",Transportation,India,Groq,2022,18601,14,6864,28.6,"AI helped me reduce repetitive tasks, but learning curve was steep. Managers were initially skeptical."
+Weaver-Wade Pvt. Ltd.,Hospitality,Switzerland,LLaMA,2022,4060,23,11476,32.6,Collaboration improved; documentation and meetings are more efficient. HR hosted webinars weekly.
+Schmidt-Martinez Pvt. Ltd.,Utilities,UAE,Groq,2022,6076,29,5156,6.0,I love using AI—it makes my job easier and more fun. My team adapted faster than others.
+Adkins-Jones Pvt. Ltd.,Finance,Australia,Mixtral,2022,7534,1,13541,18.6,"Mixed responses—management excited, staff feel uncertain. My team adapted faster than others."
+"Wright, Pratt and Price Pvt. Ltd.",Entertainment,Japan,Mixtral,2024,1169,15,5667,23.9,Our workflows have improved drastically with generative AI. Clients now expect faster results due to AI use.
+Bass LLC Pvt. Ltd.,Education,USA,ChatGPT,2022,13300,26,7426,20.9,"Productivity increased, but theres anxiety about job security. Overall, its a big shift."
+Nelson Inc Pvt. Ltd.,Transportation,Switzerland,Groq,2024,13596,22,21718,27.1,"AI helped me reduce repetitive tasks, but learning curve was steep. Overall, its a big shift."
+White-Malone Pvt. Ltd.,Defense,India,LLaMA,2024,13123,20,17825,28.5,"Mixed responses—management excited, staff feel uncertain. Some departments feel left behind."
+Wallace-Hicks Pvt. Ltd.,Education,France,Claude,2022,5876,15,781,31.5,"Productivity increased, but theres anxiety about job security. Internal newsletters now highlight AI use cases."
+"Collier, Stewart and Adams Pvt. Ltd.",Telecom,Canada,LLaMA,2022,19603,12,20473,28.1,Collaboration improved; documentation and meetings are more efficient. My team adapted faster than others.
+"Alexander, Howard and Fletcher Pvt. Ltd.",Manufacturing,Canada,Gemini,2024,18946,20,17956,12.5,"AI helped me reduce repetitive tasks, but learning curve was steep. It changed how we communicate internally."
+"Solis, Ross and Schroeder Pvt. Ltd.",Advertising,Canada,Claude,2024,10608,30,3174,21.0,"Productivity increased, but theres anxiety about job security. It changed how we communicate internally."
+Johnson-Castaneda Pvt. Ltd.,Utilities,Brazil,Groq,2022,5867,11,21611,14.0,Collaboration improved; documentation and meetings are more efficient. HR hosted webinars weekly.
+"Skinner, Johns and Bryant Pvt. Ltd.",Technology,UAE,Claude,2022,19909,16,11260,22.5,"Productivity increased, but theres anxiety about job security. Managers were initially skeptical."
+Fritz-Walker Pvt. Ltd.,Education,Switzerland,Claude,2024,1438,2,1364,11.4,Theres concern that AI will replace some of us soon. Monthly town halls discuss the AI rollout.
+Hamilton-Ewing Pvt. Ltd.,Finance,India,Gemini,2024,3983,15,17563,2.7,New roles are exciting; transition was smoother than expected. Some departments feel left behind.
+"Williams, Green and Porter Pvt. Ltd.",Advertising,UK,Groq,2023,11793,18,9643,21.3,"Mixed responses—management excited, staff feel uncertain. Internal newsletters now highlight AI use cases."
+Wilson LLC Pvt. Ltd.,Manufacturing,Canada,Gemini,2024,14445,15,8690,29.7,"We now finish tasks faster, but some older employees are struggling. Monthly town halls discuss the AI rollout."
+Hernandez-David Pvt. Ltd.,Defense,South Africa,Claude,2024,10574,16,15292,22.9,"Job roles have shifted a lot, which is both good and scary. My team adapted faster than others."
+"Miles, Parker and Fowler Pvt. Ltd.",Advertising,Germany,Groq,2023,8983,3,15516,26.8,New roles are exciting; transition was smoother than expected. Monthly town halls discuss the AI rollout.
+Jackson Ltd Pvt. Ltd.,Transportation,Switzerland,Mixtral,2023,9420,20,7598,30.4,"Mixed responses—management excited, staff feel uncertain. Internal newsletters now highlight AI use cases."
+"Larson, Brown and Hobbs Pvt. Ltd.",Finance,South Korea,Claude,2022,1586,5,4691,33.2,"We now finish tasks faster, but some older employees are struggling. HR hosted webinars weekly."
+Stevenson-Cole Pvt. Ltd.,Legal Services,Singapore,Gemini,2023,19039,13,11782,34.0,"We now finish tasks faster, but some older employees are struggling. HR hosted webinars weekly."
+Hoover-Nielsen Pvt. Ltd.,Advertising,USA,Claude,2024,3574,29,10857,9.8,New roles are exciting; transition was smoother than expected. Clients now expect faster results due to AI use.
+"Price, Avery and Cunningham Pvt. Ltd.",Advertising,Switzerland,Gemini,2023,7754,27,10688,16.6,Our workflows have improved drastically with generative AI. Job rotations have increased.
+Holder-Potter Pvt. Ltd.,Defense,Japan,ChatGPT,2024,4777,12,24397,28.0,"AI helped me reduce repetitive tasks, but learning curve was steep. It changed how we communicate internally."
+Patton-Maldonado Pvt. Ltd.,Finance,South Africa,Mixtral,2024,5907,17,1025,32.6,"Theres concern that AI will replace some of us soon. Overall, its a big shift."
+Allen and Sons Pvt. Ltd.,Hospitality,South Africa,Gemini,2024,19060,3,21889,3.8,Collaboration improved; documentation and meetings are more efficient. Clients now expect faster results due to AI use.
+Sandoval and Sons Pvt. Ltd.,Advertising,USA,Groq,2024,6364,12,11016,12.3,New roles are exciting; transition was smoother than expected. My team adapted faster than others.
+"Hunter, Thomas and Saunders Pvt. Ltd.",Advertising,UAE,ChatGPT,2023,13943,9,11178,8.3,"Mixed responses—management excited, staff feel uncertain. Overall, its a big shift."
+"Fitzpatrick, Johnson and Curtis Pvt. Ltd.",Legal Services,UK,ChatGPT,2024,10377,17,7025,3.9,Collaboration improved; documentation and meetings are more efficient. Monthly town halls discuss the AI rollout.
+"Evans, Adams and Hill Pvt. Ltd.",Finance,Canada,Claude,2022,19998,11,2732,28.9,Theres concern that AI will replace some of us soon. Internal newsletters now highlight AI use cases.
+Cooper-Coleman Pvt. Ltd.,Hospitality,Switzerland,Mixtral,2024,9427,26,9584,3.5,"Theres concern that AI will replace some of us soon. Overall, its a big shift."
+Harris-Jones Pvt. Ltd.,Transportation,Switzerland,LLaMA,2023,12791,30,23450,16.7,New roles are exciting; transition was smoother than expected. Job rotations have increased.
+Wheeler-Caldwell Pvt. Ltd.,Manufacturing,France,Gemini,2024,8972,9,18888,7.6,"Productivity increased, but theres anxiety about job security. Managers were initially skeptical."
+Henderson Group Pvt. Ltd.,Retail,France,ChatGPT,2022,7803,25,19641,11.5,Theres concern that AI will replace some of us soon. Some departments feel left behind.
+"Wade, Watkins and Hubbard Pvt. Ltd.",Retail,Brazil,ChatGPT,2024,17545,7,4734,23.2,Theres concern that AI will replace some of us soon. HR hosted webinars weekly.
+Dillon-Martinez Pvt. Ltd.,Defense,Singapore,ChatGPT,2022,2229,6,22254,13.7,Theres concern that AI will replace some of us soon. Managers were initially skeptical.
+Smith-Garcia Pvt. Ltd.,Manufacturing,Australia,LLaMA,2023,14326,1,12911,12.4,"AI helped me reduce repetitive tasks, but learning curve was steep. It changed how we communicate internally."
+"Morales, Johnson and Perez Pvt. Ltd.",Defense,South Africa,LLaMA,2023,12056,5,16049,26.0,"Productivity increased, but theres anxiety about job security. HR hosted webinars weekly."
+"Phillips, Stewart and Martin Pvt. Ltd.",Defense,Switzerland,ChatGPT,2024,11815,15,24262,25.6,Theres concern that AI will replace some of us soon. Monthly town halls discuss the AI rollout.
+Anderson LLC Pvt. Ltd.,Technology,South Africa,ChatGPT,2023,1456,12,1461,9.7,I love using AI—it makes my job easier and more fun. Monthly town halls discuss the AI rollout.
+Copeland LLC Pvt. Ltd.,Utilities,Germany,Mixtral,2023,19549,5,11277,24.9,"Collaboration improved; documentation and meetings are more efficient. Overall, its a big shift."
+Pittman-Perez Pvt. Ltd.,Utilities,Switzerland,Claude,2023,3232,16,16897,16.7,Collaboration improved; documentation and meetings are more efficient. Managers were initially skeptical.
+Thompson-Lewis Pvt. Ltd.,Manufacturing,USA,Mixtral,2023,7270,17,17686,26.0,"I love using AI—it makes my job easier and more fun. Overall, its a big shift."
+Benitez-Rocha Pvt. Ltd.,Finance,India,Claude,2023,10881,15,15706,12.8,"Productivity increased, but theres anxiety about job security. It changed how we communicate internally."
+Barton Inc Pvt. Ltd.,Finance,Brazil,ChatGPT,2023,4964,24,3245,2.6,I love using AI—it makes my job easier and more fun. Monthly town halls discuss the AI rollout.
+Anderson PLC Pvt. Ltd.,Education,Germany,Groq,2024,12554,20,24236,30.6,"Job roles have shifted a lot, which is both good and scary. It changed how we communicate internally."
+Burton-Peterson Pvt. Ltd.,Legal Services,Switzerland,LLaMA,2024,10487,17,4757,11.9,I love using AI—it makes my job easier and more fun. Managers were initially skeptical.
+Pitts LLC Pvt. Ltd.,Manufacturing,Australia,Groq,2023,2580,24,966,13.3,"Job roles have shifted a lot, which is both good and scary. Managers were initially skeptical."
+Bruce PLC Pvt. Ltd.,Advertising,Australia,Groq,2023,17387,26,876,6.2,New roles are exciting; transition was smoother than expected. Managers were initially skeptical.
+Murillo-Price Pvt. Ltd.,Defense,Japan,ChatGPT,2022,3698,20,18129,21.3,"Mixed responses—management excited, staff feel uncertain. Monthly town halls discuss the AI rollout."
+Shaw Ltd Pvt. Ltd.,Retail,South Africa,ChatGPT,2022,13937,20,12880,6.3,"AI helped me reduce repetitive tasks, but learning curve was steep. Clients now expect faster results due to AI use."
+Snyder-Knapp Pvt. Ltd.,Utilities,South Korea,Gemini,2022,19888,27,1002,21.0,"AI helped me reduce repetitive tasks, but learning curve was steep. Clients now expect faster results due to AI use."
+Schmidt-Tran Pvt. Ltd.,Technology,USA,Groq,2023,1358,11,16616,15.0,"Mixed responses—management excited, staff feel uncertain. Managers were initially skeptical."
+Moreno-Reyes Pvt. Ltd.,Entertainment,UAE,LLaMA,2023,14733,19,17556,27.1,New roles are exciting; transition was smoother than expected. It changed how we communicate internally.
+Bradford Ltd Pvt. Ltd.,Finance,Japan,Groq,2023,15300,13,17946,32.4,"Our workflows have improved drastically with generative AI. Overall, its a big shift."
+"Allen, Curtis and York Pvt. Ltd.",Finance,India,Groq,2022,16660,11,11233,4.2,"We now finish tasks faster, but some older employees are struggling. My team adapted faster than others."
+Johnson-Smith Pvt. Ltd.,Technology,Australia,ChatGPT,2022,11680,30,17294,26.9,Our workflows have improved drastically with generative AI. Managers were initially skeptical.
+Diaz Inc Pvt. Ltd.,Finance,South Korea,Mixtral,2024,11533,29,9755,18.0,Theres concern that AI will replace some of us soon. Some departments feel left behind.
+"Savage, Payne and Carter Pvt. Ltd.",Education,Switzerland,Mixtral,2024,14518,15,6122,2.9,Our workflows have improved drastically with generative AI. Internal newsletters now highlight AI use cases.
+Greene Ltd Pvt. Ltd.,Retail,UAE,Mixtral,2022,12927,12,2043,14.7,"Productivity increased, but theres anxiety about job security. It changed how we communicate internally."
+Pope-Macdonald Pvt. Ltd.,Transportation,Brazil,Gemini,2024,10939,16,8288,32.4,Collaboration improved; documentation and meetings are more efficient. Monthly town halls discuss the AI rollout.
+Reyes-Giles Pvt. Ltd.,Healthcare,Australia,Claude,2024,19749,18,13376,28.2,Our workflows have improved drastically with generative AI. HR hosted webinars weekly.
+"Nunez, Taylor and Contreras Pvt. Ltd.",Hospitality,France,ChatGPT,2023,13638,13,19979,20.8,Theres concern that AI will replace some of us soon. Job rotations have increased.
+Jones-Baker Pvt. Ltd.,Advertising,Brazil,ChatGPT,2023,16093,8,10070,30.9,"Job roles have shifted a lot, which is both good and scary. My team adapted faster than others."
+Stone PLC Pvt. Ltd.,Healthcare,Brazil,Mixtral,2023,15190,26,18193,24.1,"Job roles have shifted a lot, which is both good and scary. HR hosted webinars weekly."
+"Yang, Soto and Carlson Pvt. Ltd.",Manufacturing,Brazil,LLaMA,2022,7613,21,9673,23.5,"Productivity increased, but theres anxiety about job security. HR hosted webinars weekly."
+"Herrera, Kelly and Powell Pvt. Ltd.",Entertainment,Canada,Groq,2024,19682,19,4616,4.9,"Job roles have shifted a lot, which is both good and scary. It changed how we communicate internally."
+Gray PLC Pvt. Ltd.,Defense,Germany,Mixtral,2024,4403,30,9332,18.3,I love using AI—it makes my job easier and more fun. My team adapted faster than others.
+Jackson-Thompson Pvt. Ltd.,Technology,Switzerland,Claude,2023,660,9,11323,6.9,"Productivity increased, but theres anxiety about job security. Internal newsletters now highlight AI use cases."
+Smith-Nelson Pvt. Ltd.,Legal Services,South Africa,Claude,2023,4488,4,20963,26.5,"Mixed responses—management excited, staff feel uncertain. HR hosted webinars weekly."
+Lewis-Fuller Pvt. Ltd.,Manufacturing,Germany,Mixtral,2022,383,24,24978,34.7,"Mixed responses—management excited, staff feel uncertain. Overall, its a big shift."
+"Collins, Mclaughlin and Rivers Pvt. Ltd.",Entertainment,Singapore,Claude,2023,5164,30,4802,25.9,"AI helped me reduce repetitive tasks, but learning curve was steep. Clients now expect faster results due to AI use."
+Brown-Gamble Pvt. Ltd.,Retail,Brazil,Groq,2024,6656,21,8020,21.9,Collaboration improved; documentation and meetings are more efficient. Monthly town halls discuss the AI rollout.
+"May, Jones and Hood Pvt. Ltd.",Healthcare,Brazil,Gemini,2024,13738,3,22919,22.7,Collaboration improved; documentation and meetings are more efficient. Monthly town halls discuss the AI rollout.
+Buckley-Singleton Pvt. Ltd.,Telecom,UAE,Gemini,2022,6045,28,15701,6.2,"AI helped me reduce repetitive tasks, but learning curve was steep. Internal newsletters now highlight AI use cases."
+"Morales, Bautista and Mathis Pvt. Ltd.",Entertainment,USA,Groq,2022,14098,20,5773,26.0,"Productivity increased, but theres anxiety about job security. Managers were initially skeptical."
+Leonard PLC Pvt. Ltd.,Defense,Switzerland,Claude,2023,18972,24,1751,30.1,"AI helped me reduce repetitive tasks, but learning curve was steep. HR hosted webinars weekly."
+Hodge and Sons Pvt. Ltd.,Advertising,Australia,LLaMA,2024,13392,9,20651,2.6,Theres concern that AI will replace some of us soon. My team adapted faster than others.
+Herrera-Thompson Pvt. Ltd.,Education,Canada,LLaMA,2023,3953,17,22008,21.7,"Mixed responses—management excited, staff feel uncertain. HR hosted webinars weekly."
+"Williamson, Warner and Pena Pvt. Ltd.",Technology,Australia,ChatGPT,2024,1528,10,18003,3.4,Theres concern that AI will replace some of us soon. Monthly town halls discuss the AI rollout.
+Lopez PLC Pvt. Ltd.,Defense,South Africa,Mixtral,2023,7021,27,12753,19.3,Theres concern that AI will replace some of us soon. Monthly town halls discuss the AI rollout.
+Hampton-Collins Pvt. Ltd.,Utilities,South Korea,Gemini,2024,10977,16,22692,25.4,Collaboration improved; documentation and meetings are more efficient. Internal newsletters now highlight AI use cases.
+Hawkins Ltd Pvt. Ltd.,Entertainment,Canada,ChatGPT,2023,10431,23,8533,32.4,Theres concern that AI will replace some of us soon. Internal newsletters now highlight AI use cases.
+Miller-Peters Pvt. Ltd.,Telecom,Germany,LLaMA,2023,7963,3,14596,19.5,Theres concern that AI will replace some of us soon. Job rotations have increased.
+Davidson-King Pvt. Ltd.,Legal Services,Germany,LLaMA,2024,741,30,13956,6.5,"New roles are exciting; transition was smoother than expected. Overall, its a big shift."
+"Ramirez, David and Phelps Pvt. Ltd.",Technology,Switzerland,ChatGPT,2023,16395,12,18580,3.8,Our workflows have improved drastically with generative AI. It changed how we communicate internally.
+Thomas-Gonzalez Pvt. Ltd.,Retail,Canada,LLaMA,2023,17101,4,19495,28.9,"Productivity increased, but theres anxiety about job security. Overall, its a big shift."
+"Ponce, Dixon and Jensen Pvt. Ltd.",Education,UAE,Groq,2024,7297,20,17770,27.7,Collaboration improved; documentation and meetings are more efficient. HR hosted webinars weekly.
+Lin-Rogers Pvt. Ltd.,Manufacturing,France,ChatGPT,2022,217,8,23313,26.5,Our workflows have improved drastically with generative AI. Job rotations have increased.
+Suarez-Hernandez Pvt. Ltd.,Manufacturing,Brazil,Gemini,2023,14178,8,5672,3.6,"I love using AI—it makes my job easier and more fun. Overall, its a big shift."
+Chase-Johnson Pvt. Ltd.,Advertising,South Korea,Claude,2024,18028,19,23915,15.1,Collaboration improved; documentation and meetings are more efficient. Clients now expect faster results due to AI use.
+Jackson-Rodriguez Pvt. Ltd.,Transportation,UAE,ChatGPT,2023,14712,2,1778,19.8,"Mixed responses—management excited, staff feel uncertain. Some departments feel left behind."
+Johnson and Sons Pvt. Ltd.,Retail,Singapore,Mixtral,2024,19548,29,17489,13.8,"AI helped me reduce repetitive tasks, but learning curve was steep. Clients now expect faster results due to AI use."
+Allen LLC Pvt. Ltd.,Finance,France,ChatGPT,2024,9202,11,10237,17.1,I love using AI—it makes my job easier and more fun. HR hosted webinars weekly.
+Vega-Morrison Pvt. Ltd.,Hospitality,India,LLaMA,2023,5515,3,8582,14.9,"AI helped me reduce repetitive tasks, but learning curve was steep. Clients now expect faster results due to AI use."
+Gibson Group Pvt. Ltd.,Finance,Singapore,Claude,2023,13537,22,4823,12.0,"AI helped me reduce repetitive tasks, but learning curve was steep. Job rotations have increased."
+Barnes-Mercado Pvt. Ltd.,Legal Services,Brazil,Groq,2023,8103,1,16600,26.3,New roles are exciting; transition was smoother than expected. HR hosted webinars weekly.
+Jordan-Benson Pvt. Ltd.,Transportation,Singapore,Gemini,2022,5537,7,2243,14.8,"Mixed responses—management excited, staff feel uncertain. Managers were initially skeptical."
+"Spencer, Carter and Hines Pvt. Ltd.",Hospitality,Switzerland,Groq,2022,13688,25,4862,21.2,Collaboration improved; documentation and meetings are more efficient. Managers were initially skeptical.
+"Dickerson, Austin and Munoz Pvt. Ltd.",Hospitality,South Africa,Mixtral,2024,506,7,11819,21.6,New roles are exciting; transition was smoother than expected. Monthly town halls discuss the AI rollout.
+Gentry-Dean Pvt. Ltd.,Education,India,Claude,2022,14424,10,17692,26.4,New roles are exciting; transition was smoother than expected. Job rotations have increased.
+Jackson and Sons Pvt. Ltd.,Advertising,France,Groq,2023,5577,12,6208,8.5,"Mixed responses—management excited, staff feel uncertain. Internal newsletters now highlight AI use cases."
+Castillo-Mccoy Pvt. Ltd.,Finance,France,Claude,2024,2671,10,11040,32.0,Theres concern that AI will replace some of us soon. HR hosted webinars weekly.
+Horne-Perez Pvt. Ltd.,Healthcare,Singapore,Mixtral,2024,19083,1,9291,26.6,"AI helped me reduce repetitive tasks, but learning curve was steep. Overall, its a big shift."
+Mccoy and Sons Pvt. Ltd.,Telecom,UAE,Groq,2024,19722,2,8393,6.3,"Productivity increased, but theres anxiety about job security. Managers were initially skeptical."
+White-Mckee Pvt. Ltd.,Education,Australia,Claude,2022,14438,14,11279,10.0,"New roles are exciting; transition was smoother than expected. Overall, its a big shift."
+Harrison and Sons Pvt. Ltd.,Education,Australia,Groq,2023,8205,25,4007,5.3,I love using AI—it makes my job easier and more fun. Some departments feel left behind.
+"Gomez, Miles and Mcgrath Pvt. Ltd.",Hospitality,France,ChatGPT,2023,3181,13,17612,21.1,Our workflows have improved drastically with generative AI. Monthly town halls discuss the AI rollout.
+Guerrero LLC Pvt. Ltd.,Telecom,UAE,Mixtral,2024,7255,8,2693,2.5,"Mixed responses—management excited, staff feel uncertain. My team adapted faster than others."
+English Inc Pvt. Ltd.,Manufacturing,France,ChatGPT,2023,13179,20,10657,27.1,I love using AI—it makes my job easier and more fun. Monthly town halls discuss the AI rollout.
+Mcintyre Inc Pvt. Ltd.,Manufacturing,India,Gemini,2023,12827,13,15623,29.0,I love using AI—it makes my job easier and more fun. HR hosted webinars weekly.
+Brown-Thompson Pvt. Ltd.,Healthcare,UK,Gemini,2024,17243,30,6289,10.1,"Mixed responses—management excited, staff feel uncertain. Internal newsletters now highlight AI use cases."
+Dyer and Sons Pvt. Ltd.,Finance,South Korea,Gemini,2024,12360,1,4466,2.0,Our workflows have improved drastically with generative AI. Internal newsletters now highlight AI use cases.
+Michael LLC Pvt. Ltd.,Telecom,Japan,LLaMA,2022,6607,5,3945,15.0,"Productivity increased, but theres anxiety about job security. My team adapted faster than others."
+"Mcguire, Nelson and Young Pvt. Ltd.",Defense,India,Gemini,2022,6141,2,7962,27.8,"AI helped me reduce repetitive tasks, but learning curve was steep. Some departments feel left behind."
+"Cook, Terry and Cruz Pvt. Ltd.",Defense,Switzerland,Gemini,2022,5368,15,11899,19.8,"We now finish tasks faster, but some older employees are struggling. HR hosted webinars weekly."
+Williams Group Pvt. Ltd.,Manufacturing,UK,LLaMA,2023,6929,20,20426,24.2,"I love using AI—it makes my job easier and more fun. Overall, its a big shift."
+Adams Ltd Pvt. Ltd.,Hospitality,UK,ChatGPT,2023,1566,7,1623,11.1,Theres concern that AI will replace some of us soon. Job rotations have increased.
+Arnold-Pennington Pvt. Ltd.,Manufacturing,Japan,LLaMA,2022,6908,23,18226,12.6,New roles are exciting; transition was smoother than expected. Monthly town halls discuss the AI rollout.
+"Mccall, Mcdonald and Stewart Pvt. Ltd.",Advertising,UK,Claude,2024,10599,17,3913,27.3,Theres concern that AI will replace some of us soon. It changed how we communicate internally.
+Barnes-Mills Pvt. Ltd.,Utilities,Germany,Gemini,2022,6459,25,16203,7.7,Theres concern that AI will replace some of us soon. It changed how we communicate internally.
+"Terry, Johnson and Wilson Pvt. Ltd.",Healthcare,France,ChatGPT,2022,18763,12,12976,11.7,"We now finish tasks faster, but some older employees are struggling. Internal newsletters now highlight AI use cases."
+Martinez-Williams Pvt. Ltd.,Advertising,Canada,Gemini,2023,4722,10,13752,34.7,Collaboration improved; documentation and meetings are more efficient. Job rotations have increased.
+"Wood, Barnes and Fields Pvt. Ltd.",Education,South Africa,ChatGPT,2022,13741,29,8085,8.8,I love using AI—it makes my job easier and more fun. Job rotations have increased.
+Johnson LLC Pvt. Ltd.,Legal Services,France,Gemini,2022,7177,28,19105,24.4,"Productivity increased, but theres anxiety about job security. Monthly town halls discuss the AI rollout."
+Bentley-Martinez Pvt. Ltd.,Education,France,ChatGPT,2022,11083,21,23001,22.7,I love using AI—it makes my job easier and more fun. Managers were initially skeptical.
+"Torres, Perez and Oconnor Pvt. Ltd.",Retail,South Africa,Mixtral,2024,4441,17,916,9.2,"AI helped me reduce repetitive tasks, but learning curve was steep. My team adapted faster than others."
+Rodriguez Ltd Pvt. Ltd.,Defense,Australia,Mixtral,2022,10673,22,12075,18.4,Our workflows have improved drastically with generative AI. Managers were initially skeptical.
+"Hunt, Thomas and Torres Pvt. Ltd.",Healthcare,Canada,Mixtral,2024,2182,25,19958,7.6,"AI helped me reduce repetitive tasks, but learning curve was steep. HR hosted webinars weekly."
+"Baker, Day and Scott Pvt. Ltd.",Manufacturing,UAE,Groq,2024,7676,13,22225,6.8,Our workflows have improved drastically with generative AI. Clients now expect faster results due to AI use.
+Parker-Roberts Pvt. Ltd.,Retail,Brazil,Groq,2023,6914,26,8551,19.4,"New roles are exciting; transition was smoother than expected. Overall, its a big shift."
+Hernandez-Roman Pvt. Ltd.,Manufacturing,India,Mixtral,2024,11571,26,6368,13.8,"We now finish tasks faster, but some older employees are struggling. Overall, its a big shift."
+"Taylor, Mcmahon and Ford Pvt. Ltd.",Healthcare,USA,Gemini,2024,17571,12,12931,2.7,New roles are exciting; transition was smoother than expected. Managers were initially skeptical.
+Hoffman-Arias Pvt. Ltd.,Healthcare,France,Mixtral,2024,11478,26,21713,33.5,"We now finish tasks faster, but some older employees are struggling. Overall, its a big shift."
+Williams PLC Pvt. Ltd.,Technology,France,Mixtral,2022,1531,15,7397,21.0,"AI helped me reduce repetitive tasks, but learning curve was steep. My team adapted faster than others."
+"Petty, Rios and Delgado Pvt. Ltd.",Defense,Germany,Claude,2024,6361,8,4752,6.6,I love using AI—it makes my job easier and more fun. Monthly town halls discuss the AI rollout.
+Baker-Miller Pvt. Ltd.,Utilities,France,Groq,2024,10671,22,14750,20.3,I love using AI—it makes my job easier and more fun. Internal newsletters now highlight AI use cases.
+Price Ltd Pvt. Ltd.,Utilities,UK,Groq,2023,2075,19,7114,12.3,"Our workflows have improved drastically with generative AI. Overall, its a big shift."
+"Phillips, Middleton and Walters Pvt. Ltd.",Advertising,South Korea,ChatGPT,2022,13357,26,14321,9.7,"We now finish tasks faster, but some older employees are struggling. Some departments feel left behind."
+Graham-Smith Pvt. Ltd.,Utilities,Singapore,LLaMA,2024,4958,20,11397,28.3,"Job roles have shifted a lot, which is both good and scary. Managers were initially skeptical."
+Powers Inc Pvt. Ltd.,Technology,South Africa,LLaMA,2024,3184,20,7555,34.6,Our workflows have improved drastically with generative AI. HR hosted webinars weekly.
+Sherman PLC Pvt. Ltd.,Manufacturing,Japan,Mixtral,2022,467,12,700,8.7,"Mixed responses—management excited, staff feel uncertain. It changed how we communicate internally."
+Peterson-Scott Pvt. Ltd.,Education,Australia,Groq,2022,360,9,5258,4.4,"AI helped me reduce repetitive tasks, but learning curve was steep. Internal newsletters now highlight AI use cases."
+Trujillo-Booth Pvt. Ltd.,Manufacturing,UAE,Mixtral,2022,4870,10,23399,7.0,"Productivity increased, but theres anxiety about job security. Monthly town halls discuss the AI rollout."
+Brooks Ltd Pvt. Ltd.,Retail,Canada,LLaMA,2023,9358,9,18688,4.3,"Job roles have shifted a lot, which is both good and scary. Overall, its a big shift."
+"Williams, Lopez and Collins Pvt. Ltd.",Transportation,South Africa,Claude,2022,4566,23,4851,14.0,New roles are exciting; transition was smoother than expected. Clients now expect faster results due to AI use.
+Thomas-Ortiz Pvt. Ltd.,Healthcare,South Africa,Claude,2022,175,29,13372,8.1,Our workflows have improved drastically with generative AI. Monthly town halls discuss the AI rollout.
+"Zimmerman, Ward and Gonzales Pvt. Ltd.",Entertainment,Switzerland,ChatGPT,2023,9872,16,7902,27.1,"Job roles have shifted a lot, which is both good and scary. Job rotations have increased."
+Weaver Group Pvt. Ltd.,Telecom,Canada,Claude,2024,15803,6,13677,15.1,"Job roles have shifted a lot, which is both good and scary. HR hosted webinars weekly."
+Smith Ltd Pvt. Ltd.,Defense,Canada,LLaMA,2024,19806,16,5170,27.4,I love using AI—it makes my job easier and more fun. Clients now expect faster results due to AI use.
+Woods PLC Pvt. Ltd.,Telecom,Germany,Gemini,2024,2898,16,21595,6.2,Collaboration improved; documentation and meetings are more efficient. Some departments feel left behind.
+Lutz Inc Pvt. Ltd.,Healthcare,Singapore,ChatGPT,2024,1228,13,3305,19.0,"Productivity increased, but theres anxiety about job security. Overall, its a big shift."
+Adkins-Erickson Pvt. Ltd.,Telecom,Japan,Gemini,2023,7400,4,19271,8.9,I love using AI—it makes my job easier and more fun. Internal newsletters now highlight AI use cases.
+Bright-Cox Pvt. Ltd.,Entertainment,Australia,Groq,2024,17788,20,12148,18.2,Collaboration improved; documentation and meetings are more efficient. Some departments feel left behind.
+Ortiz Group Pvt. Ltd.,Legal Services,Japan,Gemini,2023,5482,25,14017,12.8,"AI helped me reduce repetitive tasks, but learning curve was steep. Monthly town halls discuss the AI rollout."
+"Santos, Perez and Smith Pvt. Ltd.",Utilities,France,Gemini,2022,9558,21,3663,22.5,"We now finish tasks faster, but some older employees are struggling. Job rotations have increased."
+Russo PLC Pvt. Ltd.,Transportation,Canada,Gemini,2024,5275,28,9672,9.9,"Job roles have shifted a lot, which is both good and scary. Job rotations have increased."
+Rios Ltd Pvt. Ltd.,Utilities,UAE,Claude,2024,14144,24,21509,9.9,Collaboration improved; documentation and meetings are more efficient. Clients now expect faster results due to AI use.
+Hunter Ltd Pvt. Ltd.,Advertising,Switzerland,ChatGPT,2023,357,7,12155,22.4,Theres concern that AI will replace some of us soon. My team adapted faster than others.
+Jones PLC Pvt. Ltd.,Telecom,Australia,Gemini,2024,4916,26,15991,26.5,"Mixed responses—management excited, staff feel uncertain. Job rotations have increased."
+"Knight, Garcia and Davis Pvt. Ltd.",Transportation,Germany,Mixtral,2024,14281,17,24468,14.8,"Productivity increased, but theres anxiety about job security. Some departments feel left behind."
+Gregory-Little Pvt. Ltd.,Healthcare,UAE,Claude,2022,13115,10,22234,10.5,Our workflows have improved drastically with generative AI. Managers were initially skeptical.
+"Walls, Mack and Pittman Pvt. Ltd.",Hospitality,France,LLaMA,2024,7403,2,13611,6.7,"Mixed responses—management excited, staff feel uncertain. HR hosted webinars weekly."
+Guerrero Inc Pvt. Ltd.,Telecom,South Africa,LLaMA,2023,8614,3,11470,21.1,"Our workflows have improved drastically with generative AI. Overall, its a big shift."
+Stone-Ballard Pvt. Ltd.,Technology,India,Groq,2024,5399,5,11385,5.8,I love using AI—it makes my job easier and more fun. Internal newsletters now highlight AI use cases.
+"Hunt, Turner and Haney Pvt. Ltd.",Defense,Singapore,Groq,2022,10938,15,21341,32.8,"AI helped me reduce repetitive tasks, but learning curve was steep. Job rotations have increased."
+Garcia-Martinez Pvt. Ltd.,Healthcare,Australia,LLaMA,2023,15037,3,3070,12.9,"Productivity increased, but theres anxiety about job security. Overall, its a big shift."
+"Grimes, Stewart and Evans Pvt. Ltd.",Transportation,South Africa,ChatGPT,2024,9168,28,23560,19.0,New roles are exciting; transition was smoother than expected. Monthly town halls discuss the AI rollout.
+"Olson, Gonzalez and Rios Pvt. Ltd.",Manufacturing,Switzerland,Mixtral,2024,5856,11,12800,12.8,"We now finish tasks faster, but some older employees are struggling. It changed how we communicate internally."
+Brown PLC Pvt. Ltd.,Technology,Japan,Gemini,2024,1322,13,2380,17.6,"I love using AI—it makes my job easier and more fun. Overall, its a big shift."
+"Rose, Morgan and Stuart Pvt. Ltd.",Education,Canada,Claude,2023,7060,17,7984,19.7,"Job roles have shifted a lot, which is both good and scary. Job rotations have increased."
+Stewart-Cole Pvt. Ltd.,Telecom,USA,Mixtral,2024,7014,9,19861,25.3,"We now finish tasks faster, but some older employees are struggling. Internal newsletters now highlight AI use cases."
+Horne-Rose Pvt. Ltd.,Defense,South Korea,Mixtral,2023,4974,9,10159,2.2,Theres concern that AI will replace some of us soon. Managers were initially skeptical.
+Strickland-Campos Pvt. Ltd.,Hospitality,UAE,Claude,2023,18697,1,24699,19.0,Theres concern that AI will replace some of us soon. Clients now expect faster results due to AI use.
+"Simmons, Stone and Munoz Pvt. Ltd.",Hospitality,Canada,ChatGPT,2023,15005,11,10396,31.2,"Productivity increased, but theres anxiety about job security. Monthly town halls discuss the AI rollout."
+Elliott-Garcia Pvt. Ltd.,Technology,USA,Gemini,2023,7658,30,18675,30.1,"New roles are exciting; transition was smoother than expected. Overall, its a big shift."
+Gutierrez Group Pvt. Ltd.,Retail,UAE,Gemini,2022,9392,26,21215,32.3,"Mixed responses—management excited, staff feel uncertain. Internal newsletters now highlight AI use cases."
+Murray Group Pvt. Ltd.,Utilities,India,Gemini,2022,17759,16,21278,27.4,"Mixed responses—management excited, staff feel uncertain. Overall, its a big shift."
+"Smith, Evans and Jones Pvt. Ltd.",Healthcare,Germany,Mixtral,2022,17911,18,512,5.8,Collaboration improved; documentation and meetings are more efficient. Some departments feel left behind.
+Reid and Sons Pvt. Ltd.,Retail,South Korea,Claude,2022,10031,10,20452,34.8,I love using AI—it makes my job easier and more fun. Managers were initially skeptical.
+Taylor PLC Pvt. Ltd.,Hospitality,India,Groq,2024,2324,15,23049,28.7,"AI helped me reduce repetitive tasks, but learning curve was steep. Some departments feel left behind."
+Nguyen Ltd Pvt. Ltd.,Manufacturing,UAE,Gemini,2022,13263,28,3521,34.6,Theres concern that AI will replace some of us soon. It changed how we communicate internally.
+"Smith, Stuart and Mills Pvt. Ltd.",Telecom,Australia,LLaMA,2023,7890,1,2978,20.9,"Collaboration improved; documentation and meetings are more efficient. Overall, its a big shift."
+Robinson-Schultz Pvt. Ltd.,Healthcare,Brazil,LLaMA,2024,6692,15,23837,21.8,"AI helped me reduce repetitive tasks, but learning curve was steep. Overall, its a big shift."
+Wilson Ltd Pvt. Ltd.,Technology,South Korea,ChatGPT,2022,3355,30,4299,15.4,"AI helped me reduce repetitive tasks, but learning curve was steep. It changed how we communicate internally."
+Rivas Group Pvt. Ltd.,Education,Switzerland,Claude,2022,1197,9,11980,33.2,New roles are exciting; transition was smoother than expected. Monthly town halls discuss the AI rollout.
+Rivas-Robertson Pvt. Ltd.,Finance,USA,Groq,2024,9026,27,18347,4.0,"Productivity increased, but theres anxiety about job security. Internal newsletters now highlight AI use cases."
+Terrell-Delacruz Pvt. Ltd.,Entertainment,Canada,Mixtral,2023,13723,2,10913,3.6,"I love using AI—it makes my job easier and more fun. Overall, its a big shift."
+Mendoza-Gomez Pvt. Ltd.,Education,Singapore,Mixtral,2023,14057,26,21911,31.8,"We now finish tasks faster, but some older employees are struggling. It changed how we communicate internally."
+"Berger, Flynn and Gomez Pvt. Ltd.",Entertainment,Japan,Gemini,2022,19805,2,2640,24.1,Theres concern that AI will replace some of us soon. Managers were initially skeptical.
+"Duncan, Martinez and Burton Pvt. Ltd.",Manufacturing,Switzerland,Claude,2024,13546,28,5441,11.9,Our workflows have improved drastically with generative AI. Clients now expect faster results due to AI use.
+"Kramer, Lucero and Andrews Pvt. Ltd.",Retail,Canada,ChatGPT,2024,13364,21,12279,22.9,New roles are exciting; transition was smoother than expected. Job rotations have increased.
+Nielsen Group Pvt. Ltd.,Finance,Australia,Groq,2022,8967,12,19943,26.5,"We now finish tasks faster, but some older employees are struggling. Some departments feel left behind."
+"Lee, Wilson and Moore Pvt. Ltd.",Transportation,UAE,Gemini,2023,19763,29,1668,21.2,"Job roles have shifted a lot, which is both good and scary. Clients now expect faster results due to AI use."
+Cruz-Murray Pvt. Ltd.,Advertising,South Africa,Groq,2023,12276,5,24257,5.6,"Productivity increased, but theres anxiety about job security. Overall, its a big shift."
+Fox-Jones Pvt. Ltd.,Manufacturing,Japan,Gemini,2024,12926,28,14325,28.7,Theres concern that AI will replace some of us soon. Some departments feel left behind.
+"Villarreal, Gonzalez and Ward Pvt. Ltd.",Defense,Switzerland,Mixtral,2023,2118,29,21089,10.0,"We now finish tasks faster, but some older employees are struggling. Some departments feel left behind."
+"Edwards, Moody and Hernandez Pvt. Ltd.",Utilities,USA,Mixtral,2023,5051,22,10151,24.6,Collaboration improved; documentation and meetings are more efficient. It changed how we communicate internally.
+"Ruiz, Bush and Lee Pvt. Ltd.",Education,UK,LLaMA,2022,8167,18,13273,28.0,"Mixed responses—management excited, staff feel uncertain. My team adapted faster than others."
+Collins and Sons Pvt. Ltd.,Utilities,Switzerland,Groq,2023,2270,1,13605,3.1,Theres concern that AI will replace some of us soon. Internal newsletters now highlight AI use cases.
+Price PLC Pvt. Ltd.,Transportation,Switzerland,Mixtral,2024,18513,2,13882,5.5,New roles are exciting; transition was smoother than expected. Monthly town halls discuss the AI rollout.
+Melton-Walker Pvt. Ltd.,Hospitality,France,ChatGPT,2023,19133,9,6302,15.7,"Productivity increased, but theres anxiety about job security. Internal newsletters now highlight AI use cases."
+Hughes and Sons Pvt. Ltd.,Advertising,UAE,Gemini,2023,19369,22,15574,34.3,"AI helped me reduce repetitive tasks, but learning curve was steep. Clients now expect faster results due to AI use."
+"Evans, Murphy and Meza Pvt. Ltd.",Manufacturing,France,ChatGPT,2022,12231,3,15241,2.1,Our workflows have improved drastically with generative AI. Clients now expect faster results due to AI use.
+Vargas and Sons Pvt. Ltd.,Entertainment,Germany,Claude,2023,13217,5,23308,6.7,I love using AI—it makes my job easier and more fun. It changed how we communicate internally.
+"Wilkinson, Good and Roman Pvt. Ltd.",Telecom,Singapore,Groq,2024,9011,9,7636,27.7,"Job roles have shifted a lot, which is both good and scary. Internal newsletters now highlight AI use cases."
+Barber Group Pvt. Ltd.,Telecom,Switzerland,Groq,2023,15482,6,18965,30.9,Theres concern that AI will replace some of us soon. Clients now expect faster results due to AI use.
+Marshall PLC Pvt. Ltd.,Telecom,Japan,Gemini,2023,15491,1,10015,18.2,"We now finish tasks faster, but some older employees are struggling. Internal newsletters now highlight AI use cases."
+Williams-Meyers Pvt. Ltd.,Defense,Switzerland,Mixtral,2022,19978,10,7241,12.7,Theres concern that AI will replace some of us soon. Job rotations have increased.
+Gallagher-Delgado Pvt. Ltd.,Retail,South Africa,Claude,2022,15020,3,8215,18.9,New roles are exciting; transition was smoother than expected. Clients now expect faster results due to AI use.
+Hester-Mckinney Pvt. Ltd.,Entertainment,South Korea,LLaMA,2023,3672,12,16922,11.0,"We now finish tasks faster, but some older employees are struggling. Some departments feel left behind."
+Lee-Thompson Pvt. Ltd.,Defense,UAE,Gemini,2023,10956,17,14367,13.5,"We now finish tasks faster, but some older employees are struggling. Managers were initially skeptical."
+"Dawson, Henderson and Lee Pvt. Ltd.",Healthcare,Japan,Claude,2023,3507,30,5160,11.1,"Theres concern that AI will replace some of us soon. Overall, its a big shift."
+Guerra-Reynolds Pvt. Ltd.,Defense,UK,Groq,2023,11238,21,7920,31.9,"AI helped me reduce repetitive tasks, but learning curve was steep. HR hosted webinars weekly."
+Nelson-Johnson Pvt. Ltd.,Hospitality,India,LLaMA,2023,6476,26,18163,30.1,"I love using AI—it makes my job easier and more fun. Overall, its a big shift."
+James-Spencer Pvt. Ltd.,Legal Services,South Africa,Groq,2022,8469,4,23550,28.5,"Job roles have shifted a lot, which is both good and scary. My team adapted faster than others."
+Lowe Ltd Pvt. Ltd.,Legal Services,India,Claude,2022,2196,4,18687,19.8,"Mixed responses—management excited, staff feel uncertain. Some departments feel left behind."
+Keller Ltd Pvt. Ltd.,Technology,France,Mixtral,2022,11869,5,538,12.6,Collaboration improved; documentation and meetings are more efficient. Clients now expect faster results due to AI use.
+Jimenez-Taylor Pvt. Ltd.,Defense,India,ChatGPT,2022,15761,25,20837,33.4,"AI helped me reduce repetitive tasks, but learning curve was steep. It changed how we communicate internally."
+Eaton-Brady Pvt. Ltd.,Transportation,France,Groq,2022,18438,24,2073,26.9,Our workflows have improved drastically with generative AI. Job rotations have increased.
+Lee-Hall Pvt. Ltd.,Healthcare,India,Claude,2022,6944,25,24872,3.6,"Job roles have shifted a lot, which is both good and scary. My team adapted faster than others."
+Brown and Sons Pvt. Ltd.,Defense,Singapore,ChatGPT,2023,10035,14,9324,10.5,I love using AI—it makes my job easier and more fun. Internal newsletters now highlight AI use cases.
+"Jones, Deleon and Henry Pvt. Ltd.",Retail,UAE,Groq,2024,3260,15,8585,12.3,I love using AI—it makes my job easier and more fun. Clients now expect faster results due to AI use.
+Key Inc Pvt. Ltd.,Technology,France,Groq,2024,17603,1,3955,10.8,"We now finish tasks faster, but some older employees are struggling. Overall, its a big shift."
+Chen-Lynch Pvt. Ltd.,Advertising,India,Mixtral,2023,6663,4,17174,33.2,"Job roles have shifted a lot, which is both good and scary. It changed how we communicate internally."
+"Hardin, Burns and Jones Pvt. Ltd.",Technology,Singapore,Claude,2024,9611,23,16485,31.8,"Job roles have shifted a lot, which is both good and scary. Overall, its a big shift."
+Clark-Foster Pvt. Ltd.,Finance,Singapore,LLaMA,2022,4143,26,7888,35.0,"Mixed responses—management excited, staff feel uncertain. Monthly town halls discuss the AI rollout."
+Torres PLC Pvt. Ltd.,Technology,South Africa,ChatGPT,2024,16326,29,2225,25.5,"AI helped me reduce repetitive tasks, but learning curve was steep. Some departments feel left behind."
+Williams Inc Pvt. Ltd.,Advertising,Japan,Mixtral,2022,2693,9,13701,13.0,New roles are exciting; transition was smoother than expected. Some departments feel left behind.
+Reyes LLC Pvt. Ltd.,Telecom,France,Gemini,2024,2742,4,10703,26.8,"We now finish tasks faster, but some older employees are struggling. Managers were initially skeptical."
+Kim-Wells Pvt. Ltd.,Technology,UK,Mixtral,2023,5731,9,23447,22.9,I love using AI—it makes my job easier and more fun. It changed how we communicate internally.
+"Walton, Herman and Spencer Pvt. Ltd.",Retail,Singapore,LLaMA,2024,1794,23,18852,24.7,New roles are exciting; transition was smoother than expected. Job rotations have increased.
+"Morgan, Coleman and Gordon Pvt. Ltd.",Education,Switzerland,LLaMA,2023,3722,27,10932,13.5,Collaboration improved; documentation and meetings are more efficient. Some departments feel left behind.
+Patterson-Sharp Pvt. Ltd.,Utilities,Japan,ChatGPT,2023,3376,17,3137,22.9,Our workflows have improved drastically with generative AI. Monthly town halls discuss the AI rollout.
+"Norman, English and Douglas Pvt. Ltd.",Entertainment,UAE,Claude,2024,6697,9,15936,14.2,Our workflows have improved drastically with generative AI. Monthly town halls discuss the AI rollout.
+"Parsons, Johnson and Wilson Pvt. Ltd.",Utilities,UK,Claude,2024,6872,22,18072,23.9,"We now finish tasks faster, but some older employees are struggling. Managers were initially skeptical."
+"Hess, Lewis and Richmond Pvt. Ltd.",Healthcare,Canada,ChatGPT,2024,11129,4,24557,26.2,New roles are exciting; transition was smoother than expected. Some departments feel left behind.
+"Rivera, Adkins and Morrison Pvt. Ltd.",Education,India,ChatGPT,2023,16999,7,14987,20.0,"Job roles have shifted a lot, which is both good and scary. Overall, its a big shift."
+Jefferson-Sanford Pvt. Ltd.,Finance,Canada,ChatGPT,2022,126,28,9844,9.8,"I love using AI—it makes my job easier and more fun. Overall, its a big shift."
+Edwards-Scott Pvt. Ltd.,Transportation,USA,Groq,2023,15408,7,12727,28.7,"We now finish tasks faster, but some older employees are struggling. It changed how we communicate internally."
+"Knight, Lee and Morgan Pvt. Ltd.",Legal Services,Brazil,ChatGPT,2024,5612,7,17397,24.6,New roles are exciting; transition was smoother than expected. Some departments feel left behind.
+"Walker, Taylor and Mcneil Pvt. Ltd.",Retail,Canada,Groq,2022,8217,27,6146,21.3,Theres concern that AI will replace some of us soon. Some departments feel left behind.
+Wyatt Group Pvt. Ltd.,Transportation,Japan,Mixtral,2022,19092,7,22203,16.6,"Mixed responses—management excited, staff feel uncertain. Clients now expect faster results due to AI use."
+Mason-Jimenez Pvt. Ltd.,Technology,South Africa,Groq,2024,7726,18,23076,26.4,Theres concern that AI will replace some of us soon. Job rotations have increased.
+Singh-Evans Pvt. Ltd.,Hospitality,Brazil,Groq,2024,9349,25,13891,4.7,New roles are exciting; transition was smoother than expected. It changed how we communicate internally.
+"Scott, Diaz and Rollins Pvt. Ltd.",Finance,Canada,Gemini,2024,5528,27,9642,27.6,"AI helped me reduce repetitive tasks, but learning curve was steep. HR hosted webinars weekly."
+Allen-Alexander Pvt. Ltd.,Healthcare,USA,ChatGPT,2022,12178,28,24030,7.0,Theres concern that AI will replace some of us soon. Job rotations have increased.
+Becker and Sons Pvt. Ltd.,Technology,Australia,Gemini,2024,8246,21,16962,2.0,I love using AI—it makes my job easier and more fun. Monthly town halls discuss the AI rollout.
+Cook-Nelson Pvt. Ltd.,Advertising,Brazil,LLaMA,2023,2592,27,9129,21.0,New roles are exciting; transition was smoother than expected. Managers were initially skeptical.
+"Cannon, Mckinney and Foster Pvt. Ltd.",Education,Japan,Gemini,2023,10507,5,7901,31.9,Our workflows have improved drastically with generative AI. Managers were initially skeptical.
+Castro and Sons Pvt. Ltd.,Entertainment,Switzerland,Groq,2024,19801,4,20492,26.1,"Mixed responses—management excited, staff feel uncertain. Job rotations have increased."
+"Bean, Mccarty and Bates Pvt. Ltd.",Defense,Brazil,Gemini,2022,3359,20,20709,34.2,New roles are exciting; transition was smoother than expected. Some departments feel left behind.
+Underwood PLC Pvt. Ltd.,Finance,USA,Mixtral,2022,18966,30,9346,17.1,New roles are exciting; transition was smoother than expected. Managers were initially skeptical.
+Anderson Ltd Pvt. Ltd.,Hospitality,Singapore,LLaMA,2022,4567,1,6540,33.0,Theres concern that AI will replace some of us soon. It changed how we communicate internally.
+"Higgins, Torres and Lee Pvt. Ltd.",Healthcare,Switzerland,Mixtral,2022,12047,29,23681,33.0,"Productivity increased, but theres anxiety about job security. Monthly town halls discuss the AI rollout."
+"Miller, Gonzalez and Garrett Pvt. Ltd.",Defense,France,Gemini,2024,7802,12,19046,28.5,New roles are exciting; transition was smoother than expected. Clients now expect faster results due to AI use.
+"Rice, Cook and Jones Pvt. Ltd.",Defense,Singapore,Gemini,2024,13457,9,23034,17.2,New roles are exciting; transition was smoother than expected. My team adapted faster than others.
+Dougherty LLC Pvt. Ltd.,Retail,South Korea,Groq,2024,16698,19,15224,30.8,"AI helped me reduce repetitive tasks, but learning curve was steep. My team adapted faster than others."
+"Jacobs, Luna and Kelley Pvt. Ltd.",Entertainment,Australia,Mixtral,2024,8980,28,15189,25.6,"Mixed responses—management excited, staff feel uncertain. Job rotations have increased."
+"Morris, Moore and Olson Pvt. Ltd.",Utilities,Germany,Gemini,2023,7996,11,8347,19.2,"Collaboration improved; documentation and meetings are more efficient. Overall, its a big shift."
+Bright and Sons Pvt. Ltd.,Legal Services,Singapore,Groq,2022,5402,28,17722,21.1,"AI helped me reduce repetitive tasks, but learning curve was steep. Monthly town halls discuss the AI rollout."
+Campbell LLC Pvt. Ltd.,Transportation,Germany,LLaMA,2023,17092,19,17587,17.7,Theres concern that AI will replace some of us soon. Some departments feel left behind.
+Sandoval-Mccarthy Pvt. Ltd.,Defense,Australia,LLaMA,2022,1380,19,11300,34.6,I love using AI—it makes my job easier and more fun. It changed how we communicate internally.
+House-Marks Pvt. Ltd.,Advertising,Brazil,Claude,2022,16492,14,11400,22.1,"Mixed responses—management excited, staff feel uncertain. It changed how we communicate internally."
+"Jones, Gentry and Ford Pvt. Ltd.",Telecom,Canada,LLaMA,2023,4172,26,1892,32.6,"AI helped me reduce repetitive tasks, but learning curve was steep. HR hosted webinars weekly."
+Payne-Heath Pvt. Ltd.,Education,Brazil,Claude,2022,12685,22,1661,21.0,"Productivity increased, but theres anxiety about job security. HR hosted webinars weekly."
+Lewis and Sons Pvt. Ltd.,Advertising,South Korea,Mixtral,2022,12901,12,3746,6.8,I love using AI—it makes my job easier and more fun. Clients now expect faster results due to AI use.
+Mcclain-Duffy Pvt. Ltd.,Manufacturing,UAE,ChatGPT,2023,1322,6,3738,33.6,Theres concern that AI will replace some of us soon. My team adapted faster than others.
+Newton Ltd Pvt. Ltd.,Education,Singapore,LLaMA,2024,9059,13,13930,16.3,"AI helped me reduce repetitive tasks, but learning curve was steep. Some departments feel left behind."
+Aguirre PLC Pvt. Ltd.,Utilities,France,Mixtral,2024,14039,14,23270,33.7,I love using AI—it makes my job easier and more fun. Some departments feel left behind.
+"Silva, Waller and Keller Pvt. Ltd.",Hospitality,Singapore,Groq,2023,15355,6,22893,9.0,"Productivity increased, but theres anxiety about job security. HR hosted webinars weekly."
+White-Dickson Pvt. Ltd.,Hospitality,South Korea,ChatGPT,2024,18737,24,21593,29.7,"AI helped me reduce repetitive tasks, but learning curve was steep. Overall, its a big shift."
+"Barker, Cook and Love Pvt. Ltd.",Finance,South Africa,Mixtral,2023,6337,3,16576,18.4,"We now finish tasks faster, but some older employees are struggling. HR hosted webinars weekly."
+Patton LLC Pvt. Ltd.,Entertainment,South Korea,Claude,2022,3538,27,18246,24.0,"AI helped me reduce repetitive tasks, but learning curve was steep. Managers were initially skeptical."
+Pacheco Inc Pvt. Ltd.,Education,Germany,Gemini,2023,15974,18,4089,21.1,"Job roles have shifted a lot, which is both good and scary. Overall, its a big shift."
+Osborne-Hebert Pvt. Ltd.,Telecom,India,Claude,2024,5620,3,21809,23.3,Our workflows have improved drastically with generative AI. HR hosted webinars weekly.
+"Hays, Watts and Gray Pvt. Ltd.",Hospitality,USA,Mixtral,2023,10622,28,2199,17.3,Our workflows have improved drastically with generative AI. HR hosted webinars weekly.
+"Cruz, Grant and Johnston Pvt. Ltd.",Manufacturing,Switzerland,Mixtral,2024,13537,13,10397,21.8,Collaboration improved; documentation and meetings are more efficient. Clients now expect faster results due to AI use.
+Wolf PLC Pvt. Ltd.,Hospitality,Germany,LLaMA,2022,11585,7,12414,7.3,Our workflows have improved drastically with generative AI. Clients now expect faster results due to AI use.
+Williams LLC Pvt. Ltd.,Entertainment,South Korea,Gemini,2023,636,18,18742,15.7,"Mixed responses—management excited, staff feel uncertain. HR hosted webinars weekly."
+Baldwin and Sons Pvt. Ltd.,Utilities,Singapore,Mixtral,2023,13644,1,23105,11.4,"Mixed responses—management excited, staff feel uncertain. Monthly town halls discuss the AI rollout."
+"Rose, Lang and Taylor Pvt. Ltd.",Advertising,Germany,LLaMA,2024,573,28,4169,20.9,"I love using AI—it makes my job easier and more fun. Overall, its a big shift."
+Lara-Gonzalez Pvt. Ltd.,Advertising,Singapore,Mixtral,2023,1615,9,15178,12.3,I love using AI—it makes my job easier and more fun. Managers were initially skeptical.
+Bryant Ltd Pvt. Ltd.,Manufacturing,Canada,Groq,2024,8009,17,10352,25.5,New roles are exciting; transition was smoother than expected. Some departments feel left behind.
+"Bates, Chandler and Adams Pvt. Ltd.",Telecom,Canada,LLaMA,2023,3173,25,22178,4.5,"Mixed responses—management excited, staff feel uncertain. Some departments feel left behind."
+Chavez PLC Pvt. Ltd.,Healthcare,Germany,LLaMA,2023,18205,4,24643,22.2,Our workflows have improved drastically with generative AI. Job rotations have increased.
+"Wolfe, Patrick and Payne Pvt. Ltd.",Healthcare,Germany,Gemini,2022,4501,5,13146,25.8,Collaboration improved; documentation and meetings are more efficient. Job rotations have increased.
+Jackson LLC Pvt. Ltd.,Technology,UK,Gemini,2024,9290,29,919,16.6,I love using AI—it makes my job easier and more fun. Job rotations have increased.
+Roy-Lee Pvt. Ltd.,Telecom,UAE,Gemini,2023,17445,29,1918,12.1,"We now finish tasks faster, but some older employees are struggling. Clients now expect faster results due to AI use."
+"Rodriguez, King and Wiggins Pvt. Ltd.",Education,France,LLaMA,2023,18859,23,21701,24.7,"We now finish tasks faster, but some older employees are struggling. Monthly town halls discuss the AI rollout."
+"Sparks, Kelly and Mckee Pvt. Ltd.",Hospitality,France,LLaMA,2023,15812,15,20134,33.9,"I love using AI—it makes my job easier and more fun. Overall, its a big shift."
+Ortiz PLC Pvt. Ltd.,Entertainment,UAE,ChatGPT,2023,13442,6,6506,31.9,"Job roles have shifted a lot, which is both good and scary. Job rotations have increased."
+Byrd-Patrick Pvt. Ltd.,Education,India,Mixtral,2024,4937,7,3642,11.5,"AI helped me reduce repetitive tasks, but learning curve was steep. Clients now expect faster results due to AI use."
+Booth Group Pvt. Ltd.,Telecom,South Korea,Claude,2024,13774,1,20236,30.6,"Job roles have shifted a lot, which is both good and scary. My team adapted faster than others."
+"Miller, Wolfe and Wilson Pvt. Ltd.",Entertainment,Canada,LLaMA,2024,8986,27,22919,5.5,Collaboration improved; documentation and meetings are more efficient. Clients now expect faster results due to AI use.
+"Robbins, Henry and Larson Pvt. Ltd.",Healthcare,India,Mixtral,2022,17758,24,23428,31.0,"Mixed responses—management excited, staff feel uncertain. It changed how we communicate internally."
+Robinson-Stevens Pvt. Ltd.,Hospitality,Brazil,LLaMA,2024,9348,7,15257,17.3,I love using AI—it makes my job easier and more fun. Managers were initially skeptical.
+Murray-Jones Pvt. Ltd.,Retail,India,Claude,2024,9096,25,9492,12.1,"New roles are exciting; transition was smoother than expected. Overall, its a big shift."
+"Hayes, Schmidt and Smith Pvt. Ltd.",Defense,France,Groq,2024,17970,28,15584,26.7,Our workflows have improved drastically with generative AI. HR hosted webinars weekly.
+Boone-Young Pvt. Ltd.,Defense,South Korea,Claude,2022,1473,11,23642,2.2,"Productivity increased, but theres anxiety about job security. Monthly town halls discuss the AI rollout."
+Snow-Aguilar Pvt. Ltd.,Entertainment,South Africa,Groq,2023,13512,20,1984,13.5,Collaboration improved; documentation and meetings are more efficient. Internal newsletters now highlight AI use cases.
+Ferguson and Sons Pvt. Ltd.,Defense,USA,Groq,2023,10710,15,17852,20.0,Theres concern that AI will replace some of us soon. Some departments feel left behind.
+"Jackson, Dorsey and Ramirez Pvt. Ltd.",Finance,South Korea,Gemini,2022,6779,17,20200,5.4,Theres concern that AI will replace some of us soon. Monthly town halls discuss the AI rollout.
+"Gonzalez, King and Johnson Pvt. Ltd.",Technology,USA,Gemini,2023,13852,3,13415,25.9,"Mixed responses—management excited, staff feel uncertain. Some departments feel left behind."
+Munoz PLC Pvt. Ltd.,Entertainment,USA,ChatGPT,2022,4091,8,6919,30.9,New roles are exciting; transition was smoother than expected. Managers were initially skeptical.
+"Hall, Sanchez and Stafford Pvt. Ltd.",Manufacturing,India,LLaMA,2023,16950,12,1598,23.6,Our workflows have improved drastically with generative AI. Job rotations have increased.
+"Grant, Franklin and Miller Pvt. Ltd.",Telecom,Brazil,ChatGPT,2023,13072,18,5134,34.7,"Productivity increased, but theres anxiety about job security. Managers were initially skeptical."
+"Pennington, Huynh and Hurst Pvt. Ltd.",Utilities,Japan,ChatGPT,2024,6688,18,4790,24.8,"Job roles have shifted a lot, which is both good and scary. My team adapted faster than others."
+Jordan LLC Pvt. Ltd.,Hospitality,Germany,Claude,2024,8062,26,22764,11.3,Our workflows have improved drastically with generative AI. Monthly town halls discuss the AI rollout.
+"Clark, Evans and Taylor Pvt. Ltd.",Transportation,Switzerland,LLaMA,2023,18692,4,1874,28.4,Our workflows have improved drastically with generative AI. Managers were initially skeptical.
+Tran-Duffy Pvt. Ltd.,Transportation,Australia,Gemini,2024,12575,4,19335,7.4,I love using AI—it makes my job easier and more fun. Monthly town halls discuss the AI rollout.
+"Robinson, Gaines and Bowman Pvt. Ltd.",Finance,South Africa,Mixtral,2022,11791,26,11210,26.7,"We now finish tasks faster, but some older employees are struggling. Clients now expect faster results due to AI use."
+"Jones, Riggs and Bowman Pvt. Ltd.",Hospitality,Germany,ChatGPT,2022,7667,30,10531,3.2,I love using AI—it makes my job easier and more fun. Internal newsletters now highlight AI use cases.
+Odonnell Group Pvt. Ltd.,Education,Brazil,ChatGPT,2022,4815,10,4456,24.6,"AI helped me reduce repetitive tasks, but learning curve was steep. Managers were initially skeptical."
+Tucker Inc Pvt. Ltd.,Defense,USA,LLaMA,2024,10265,26,9126,5.1,"AI helped me reduce repetitive tasks, but learning curve was steep. My team adapted faster than others."
+"Mathis, Wood and Stewart Pvt. Ltd.",Advertising,Switzerland,Mixtral,2023,17630,29,6881,26.8,"I love using AI—it makes my job easier and more fun. Overall, its a big shift."
+Hays Group Pvt. Ltd.,Education,Brazil,Gemini,2024,9653,10,15261,3.0,"I love using AI—it makes my job easier and more fun. Overall, its a big shift."
+Logan Ltd Pvt. Ltd.,Healthcare,India,ChatGPT,2023,16831,22,20965,10.5,"Mixed responses—management excited, staff feel uncertain. My team adapted faster than others."
+Sandoval PLC Pvt. Ltd.,Manufacturing,Switzerland,Gemini,2023,2795,14,13765,29.3,"Mixed responses—management excited, staff feel uncertain. Managers were initially skeptical."
+"George, Mann and Griffin Pvt. Ltd.",Transportation,UK,Mixtral,2023,4356,13,7757,12.6,"AI helped me reduce repetitive tasks, but learning curve was steep. Internal newsletters now highlight AI use cases."
+Lee PLC Pvt. Ltd.,Healthcare,Switzerland,LLaMA,2023,2425,16,17679,16.4,"Collaboration improved; documentation and meetings are more efficient. Overall, its a big shift."
+Parrish Ltd Pvt. Ltd.,Legal Services,Switzerland,Gemini,2024,5300,8,23354,29.2,Collaboration improved; documentation and meetings are more efficient. Monthly town halls discuss the AI rollout.
+"Morris, Jenkins and Shepard Pvt. Ltd.",Manufacturing,Singapore,ChatGPT,2023,3257,8,19508,2.1,Our workflows have improved drastically with generative AI. Some departments feel left behind.
+Brooks and Sons Pvt. Ltd.,Healthcare,UK,Gemini,2024,8805,23,9046,32.0,"Theres concern that AI will replace some of us soon. Overall, its a big shift."
+"Peterson, Jones and Higgins Pvt. Ltd.",Manufacturing,Singapore,ChatGPT,2023,15671,30,1090,8.7,Collaboration improved; documentation and meetings are more efficient. Managers were initially skeptical.
+Adams and Sons Pvt. Ltd.,Advertising,UAE,ChatGPT,2024,599,4,14921,20.3,Our workflows have improved drastically with generative AI. Internal newsletters now highlight AI use cases.
+"Christensen, George and Kelley Pvt. Ltd.",Legal Services,Japan,Gemini,2023,12895,28,12657,30.3,"Mixed responses—management excited, staff feel uncertain. My team adapted faster than others."
+"Harris, Thomas and Perkins Pvt. Ltd.",Retail,Canada,Groq,2022,16995,23,7342,12.6,Collaboration improved; documentation and meetings are more efficient. It changed how we communicate internally.
+"Jacobs, Burns and Hutchinson Pvt. Ltd.",Technology,UK,Groq,2024,16773,16,24144,4.3,I love using AI—it makes my job easier and more fun. Job rotations have increased.
+Moore and Sons Pvt. Ltd.,Advertising,Japan,Gemini,2022,2694,26,6613,14.5,"We now finish tasks faster, but some older employees are struggling. It changed how we communicate internally."
+Martinez-Reeves Pvt. Ltd.,Hospitality,Switzerland,LLaMA,2023,19745,8,14606,31.0,"I love using AI—it makes my job easier and more fun. Overall, its a big shift."
+Acevedo-Hunt Pvt. Ltd.,Advertising,South Africa,Gemini,2024,1537,9,14380,4.2,Collaboration improved; documentation and meetings are more efficient. Monthly town halls discuss the AI rollout.
+"Roberts, Strong and Martinez Pvt. Ltd.",Healthcare,Switzerland,LLaMA,2023,12607,12,20377,30.3,Theres concern that AI will replace some of us soon. Managers were initially skeptical.
+"Henry, Chambers and Barber Pvt. Ltd.",Manufacturing,Japan,Claude,2024,3467,20,6561,5.4,"Mixed responses—management excited, staff feel uncertain. Overall, its a big shift."
+Rodriguez-Martin Pvt. Ltd.,Finance,Australia,LLaMA,2024,487,12,7184,33.6,"AI helped me reduce repetitive tasks, but learning curve was steep. My team adapted faster than others."
+"Gonzalez, Carpenter and Green Pvt. Ltd.",Retail,Brazil,Mixtral,2023,2368,8,21352,30.9,Our workflows have improved drastically with generative AI. Clients now expect faster results due to AI use.
+"Fowler, Anderson and Moore Pvt. Ltd.",Transportation,South Africa,ChatGPT,2022,8934,8,18378,31.0,Our workflows have improved drastically with generative AI. Managers were initially skeptical.
+"Smith, Marshall and Garcia Pvt. Ltd.",Advertising,South Africa,Gemini,2023,17924,20,3684,29.1,"We now finish tasks faster, but some older employees are struggling. My team adapted faster than others."
+"Moore, Craig and Casey Pvt. Ltd.",Utilities,Australia,LLaMA,2022,1173,17,6965,31.1,Our workflows have improved drastically with generative AI. Managers were initially skeptical.
+Wilson-Woodard Pvt. Ltd.,Manufacturing,Canada,Groq,2022,16585,7,13194,28.2,Collaboration improved; documentation and meetings are more efficient. Monthly town halls discuss the AI rollout.
+"Flores, Cox and Baker Pvt. Ltd.",Education,Germany,Groq,2023,3677,2,6349,22.8,"We now finish tasks faster, but some older employees are struggling. Some departments feel left behind."
+"Browning, Hall and Day Pvt. Ltd.",Technology,Canada,Gemini,2024,6970,18,2400,20.5,New roles are exciting; transition was smoother than expected. My team adapted faster than others.
+Barry-Swanson Pvt. Ltd.,Technology,Australia,Groq,2024,14003,14,24975,9.3,New roles are exciting; transition was smoother than expected. Managers were initially skeptical.
+"Smith, Golden and Schmidt Pvt. Ltd.",Advertising,Canada,LLaMA,2024,5487,9,18125,22.5,Collaboration improved; documentation and meetings are more efficient. Clients now expect faster results due to AI use.
+"Johnson, Ortiz and Palmer Pvt. Ltd.",Retail,USA,Groq,2024,17079,26,12479,2.9,I love using AI—it makes my job easier and more fun. Clients now expect faster results due to AI use.
+Francis-Brown Pvt. Ltd.,Hospitality,Brazil,Gemini,2024,972,28,8993,12.4,"Mixed responses—management excited, staff feel uncertain. Some departments feel left behind."
+Simmons PLC Pvt. Ltd.,Retail,Singapore,ChatGPT,2023,3784,14,1291,24.3,Collaboration improved; documentation and meetings are more efficient. Managers were initially skeptical.
+Scott Group Pvt. Ltd.,Transportation,Germany,Groq,2024,4442,13,19383,28.0,Collaboration improved; documentation and meetings are more efficient. Clients now expect faster results due to AI use.
+"Salazar, Silva and Benson Pvt. Ltd.",Finance,Brazil,ChatGPT,2023,16198,5,17242,33.5,New roles are exciting; transition was smoother than expected. Internal newsletters now highlight AI use cases.
+Lopez Group Pvt. Ltd.,Healthcare,Australia,Gemini,2024,12347,1,3641,4.5,Our workflows have improved drastically with generative AI. Internal newsletters now highlight AI use cases.
+Snow LLC Pvt. Ltd.,Entertainment,India,Groq,2022,15493,13,22134,22.3,New roles are exciting; transition was smoother than expected. Internal newsletters now highlight AI use cases.
+"Mullins, Harris and Paul Pvt. Ltd.",Hospitality,Singapore,Groq,2024,2032,14,17604,2.1,New roles are exciting; transition was smoother than expected. It changed how we communicate internally.
+Torres-Hughes Pvt. Ltd.,Entertainment,India,ChatGPT,2023,15893,26,12020,14.0,"Mixed responses—management excited, staff feel uncertain. Job rotations have increased."
+"Graves, Ferguson and Scott Pvt. Ltd.",Utilities,UAE,Groq,2023,7835,12,2277,22.4,New roles are exciting; transition was smoother than expected. Clients now expect faster results due to AI use.
+"Shaw, Porter and Baker Pvt. Ltd.",Finance,Australia,Gemini,2022,3328,26,23126,29.3,"Mixed responses—management excited, staff feel uncertain. HR hosted webinars weekly."
+Moody-Shea Pvt. Ltd.,Technology,Canada,Gemini,2022,16613,5,4987,24.0,"Productivity increased, but theres anxiety about job security. Clients now expect faster results due to AI use."
+"Long, Patterson and Lee Pvt. Ltd.",Advertising,UK,ChatGPT,2022,9070,2,14617,14.0,New roles are exciting; transition was smoother than expected. Some departments feel left behind.
+"Weiss, Reynolds and Hobbs Pvt. Ltd.",Education,Japan,ChatGPT,2023,433,22,892,24.7,"We now finish tasks faster, but some older employees are struggling. Internal newsletters now highlight AI use cases."
+Stewart-Palmer Pvt. Ltd.,Legal Services,South Africa,LLaMA,2024,8221,12,23665,9.3,"Job roles have shifted a lot, which is both good and scary. It changed how we communicate internally."
+Martinez-Gomez Pvt. Ltd.,Finance,South Korea,LLaMA,2024,2829,11,24540,12.7,I love using AI—it makes my job easier and more fun. My team adapted faster than others.
+Flores Ltd Pvt. Ltd.,Advertising,India,Claude,2022,6155,10,10291,25.2,Theres concern that AI will replace some of us soon. Monthly town halls discuss the AI rollout.
+Cohen-Morgan Pvt. Ltd.,Advertising,Singapore,ChatGPT,2023,6636,16,3776,31.4,New roles are exciting; transition was smoother than expected. Managers were initially skeptical.
+"Heath, Hammond and Weaver Pvt. Ltd.",Education,India,LLaMA,2022,6850,12,561,22.3,"AI helped me reduce repetitive tasks, but learning curve was steep. Internal newsletters now highlight AI use cases."
+Charles Inc Pvt. Ltd.,Transportation,UAE,Claude,2023,7957,20,18792,23.6,Our workflows have improved drastically with generative AI. It changed how we communicate internally.
+Miller-Wang Pvt. Ltd.,Healthcare,USA,Claude,2023,5026,20,20811,3.8,New roles are exciting; transition was smoother than expected. HR hosted webinars weekly.
+Wallace-Velez Pvt. Ltd.,Defense,South Korea,ChatGPT,2024,16874,21,12347,23.1,"New roles are exciting; transition was smoother than expected. Overall, its a big shift."
+"Jones, Little and Hunt Pvt. Ltd.",Technology,Singapore,Gemini,2022,12495,26,5801,25.4,I love using AI—it makes my job easier and more fun. Clients now expect faster results due to AI use.
+"Padilla, Lyons and Lara Pvt. Ltd.",Telecom,Australia,LLaMA,2023,8159,23,17604,26.9,Our workflows have improved drastically with generative AI. Managers were initially skeptical.
+"Patterson, Adams and Smith Pvt. Ltd.",Telecom,USA,LLaMA,2023,14873,1,20317,20.1,"Productivity increased, but theres anxiety about job security. Clients now expect faster results due to AI use."
+Ford Inc Pvt. Ltd.,Manufacturing,Switzerland,ChatGPT,2023,10392,19,17383,33.0,"Productivity increased, but theres anxiety about job security. Managers were initially skeptical."
+Alvarez Inc Pvt. Ltd.,Finance,South Africa,Groq,2022,16679,10,7835,34.5,"Mixed responses—management excited, staff feel uncertain. It changed how we communicate internally."
+Todd-Bowers Pvt. Ltd.,Advertising,South Africa,Gemini,2022,7080,7,16060,9.0,I love using AI—it makes my job easier and more fun. It changed how we communicate internally.
+Mitchell Group Pvt. Ltd.,Legal Services,India,Mixtral,2022,18595,26,8758,5.7,"Productivity increased, but theres anxiety about job security. Overall, its a big shift."
+Miller-Santos Pvt. Ltd.,Retail,UAE,Gemini,2024,18553,29,4697,33.9,I love using AI—it makes my job easier and more fun. Some departments feel left behind.
+Braun Inc Pvt. Ltd.,Technology,USA,Groq,2024,18749,26,1238,24.9,Our workflows have improved drastically with generative AI. Internal newsletters now highlight AI use cases.
+"Rodriguez, Jones and Harris Pvt. Ltd.",Hospitality,UK,ChatGPT,2023,2710,1,22433,33.3,Collaboration improved; documentation and meetings are more efficient. Job rotations have increased.
+Jordan Ltd Pvt. Ltd.,Defense,Singapore,LLaMA,2024,5289,29,19942,20.5,"AI helped me reduce repetitive tasks, but learning curve was steep. It changed how we communicate internally."
+"Sandoval, Duncan and Swanson Pvt. Ltd.",Hospitality,USA,Mixtral,2024,4805,1,12490,7.4,"Job roles have shifted a lot, which is both good and scary. Monthly town halls discuss the AI rollout."
+Hammond PLC Pvt. Ltd.,Legal Services,France,ChatGPT,2022,3364,9,14246,21.9,Our workflows have improved drastically with generative AI. My team adapted faster than others.
+"Valdez, Poole and Gordon Pvt. Ltd.",Legal Services,South Africa,Groq,2023,13754,30,3921,8.2,"Job roles have shifted a lot, which is both good and scary. It changed how we communicate internally."
+"Johnson, Thomas and Burns Pvt. Ltd.",Advertising,Brazil,Gemini,2023,781,29,18734,16.3,"Job roles have shifted a lot, which is both good and scary. Job rotations have increased."
+Walker LLC Pvt. Ltd.,Defense,USA,Groq,2023,5361,15,892,20.2,"Collaboration improved; documentation and meetings are more efficient. Overall, its a big shift."
+Martinez-Kent Pvt. Ltd.,Retail,Australia,LLaMA,2022,7662,25,6321,3.6,Our workflows have improved drastically with generative AI. Monthly town halls discuss the AI rollout.
+"Harper, Marks and Wilkins Pvt. Ltd.",Finance,Japan,Mixtral,2024,3349,16,8014,18.6,"Productivity increased, but theres anxiety about job security. Clients now expect faster results due to AI use."
+"Hampton, Estes and Walsh Pvt. Ltd.",Utilities,Germany,Groq,2023,11358,24,15424,11.3,New roles are exciting; transition was smoother than expected. Clients now expect faster results due to AI use.
+"Wells, Dominguez and Pace Pvt. Ltd.",Legal Services,UAE,Groq,2024,10403,13,5192,18.4,"New roles are exciting; transition was smoother than expected. Overall, its a big shift."
+Carpenter-Sanchez Pvt. Ltd.,Transportation,UAE,ChatGPT,2024,9226,8,19597,23.4,I love using AI—it makes my job easier and more fun. Monthly town halls discuss the AI rollout.
+Adams PLC Pvt. Ltd.,Utilities,Singapore,Mixtral,2023,8329,18,5130,10.2,I love using AI—it makes my job easier and more fun. Some departments feel left behind.
+Williams-White Pvt. Ltd.,Telecom,Switzerland,Claude,2023,3281,21,14172,33.7,"AI helped me reduce repetitive tasks, but learning curve was steep. HR hosted webinars weekly."
+"Cooper, Anderson and Miller Pvt. Ltd.",Entertainment,UK,LLaMA,2022,10131,11,6156,4.0,Our workflows have improved drastically with generative AI. It changed how we communicate internally.
+"Leach, Cook and James Pvt. Ltd.",Transportation,India,Gemini,2023,7869,20,20718,22.0,"Mixed responses—management excited, staff feel uncertain. My team adapted faster than others."
+Rich PLC Pvt. Ltd.,Healthcare,UK,ChatGPT,2023,10362,24,18113,16.7,"Productivity increased, but theres anxiety about job security. Internal newsletters now highlight AI use cases."
+"Franklin, David and Barnett Pvt. Ltd.",Entertainment,Switzerland,Gemini,2022,1208,11,1117,30.2,Collaboration improved; documentation and meetings are more efficient. HR hosted webinars weekly.
+"Baker, Gutierrez and Pearson Pvt. Ltd.",Education,South Korea,Claude,2022,6875,18,4612,23.3,Collaboration improved; documentation and meetings are more efficient. Job rotations have increased.
+Yates Ltd Pvt. Ltd.,Telecom,UAE,LLaMA,2023,3502,28,19424,32.6,"Productivity increased, but theres anxiety about job security. Some departments feel left behind."
+Smith-Wood Pvt. Ltd.,Retail,Brazil,ChatGPT,2024,3298,8,5021,16.8,"AI helped me reduce repetitive tasks, but learning curve was steep. Overall, its a big shift."
+Hernandez-Turner Pvt. Ltd.,Legal Services,Singapore,Groq,2022,17791,13,24712,24.3,Our workflows have improved drastically with generative AI. Clients now expect faster results due to AI use.
+"Jackson, Ayers and Compton Pvt. Ltd.",Legal Services,France,Mixtral,2024,3463,11,18684,17.7,New roles are exciting; transition was smoother than expected. It changed how we communicate internally.
+Hodge-Taylor Pvt. Ltd.,Technology,South Africa,Gemini,2023,11014,19,6364,17.2,Our workflows have improved drastically with generative AI. Managers were initially skeptical.
+Perry Ltd Pvt. Ltd.,Entertainment,South Africa,Gemini,2022,9638,1,4967,25.6,"AI helped me reduce repetitive tasks, but learning curve was steep. Some departments feel left behind."
+"Goodwin, Wright and Morales Pvt. Ltd.",Manufacturing,Canada,Mixtral,2024,3465,16,15740,18.2,"Productivity increased, but theres anxiety about job security. Internal newsletters now highlight AI use cases."
+Carr-Murphy Pvt. Ltd.,Entertainment,Singapore,ChatGPT,2023,1947,8,4272,31.5,Collaboration improved; documentation and meetings are more efficient. Managers were initially skeptical.
+"Ramirez, Miller and James Pvt. Ltd.",Telecom,UK,LLaMA,2024,3281,9,23071,29.5,"Mixed responses—management excited, staff feel uncertain. Job rotations have increased."
+"Pollard, West and Jefferson Pvt. Ltd.",Advertising,Singapore,ChatGPT,2023,15052,8,14288,31.9,"Productivity increased, but theres anxiety about job security. Managers were initially skeptical."
+Kemp Group Pvt. Ltd.,Education,South Korea,Gemini,2024,10407,26,13463,33.8,Theres concern that AI will replace some of us soon. Clients now expect faster results due to AI use.
+Taylor-Taylor Pvt. Ltd.,Transportation,Switzerland,LLaMA,2022,2217,27,1981,22.3,"We now finish tasks faster, but some older employees are struggling. Job rotations have increased."
+"Ferrell, Flores and Allen Pvt. Ltd.",Retail,UK,Mixtral,2022,5259,5,19143,3.3,"Mixed responses—management excited, staff feel uncertain. My team adapted faster than others."
+"Bryant, Marshall and Smith Pvt. Ltd.",Transportation,Brazil,Claude,2022,10352,15,8046,14.0,"Productivity increased, but theres anxiety about job security. Some departments feel left behind."
+Crawford-Christensen Pvt. Ltd.,Technology,Australia,Mixtral,2022,12141,7,20265,19.5,"Job roles have shifted a lot, which is both good and scary. Monthly town halls discuss the AI rollout."
+Christensen LLC Pvt. Ltd.,Utilities,Brazil,ChatGPT,2024,5582,28,14324,16.5,Collaboration improved; documentation and meetings are more efficient. Managers were initially skeptical.
+"Oneill, Brown and Crawford Pvt. Ltd.",Education,UK,Gemini,2023,3571,13,14474,11.5,Our workflows have improved drastically with generative AI. Monthly town halls discuss the AI rollout.
+"Williams, Salazar and Small Pvt. Ltd.",Transportation,Singapore,Mixtral,2022,10112,25,15965,5.6,"We now finish tasks faster, but some older employees are struggling. Monthly town halls discuss the AI rollout."
+Castro-Wilson Pvt. Ltd.,Entertainment,Japan,Claude,2024,19875,6,7894,8.5,"AI helped me reduce repetitive tasks, but learning curve was steep. Monthly town halls discuss the AI rollout."
+Barnett Ltd Pvt. Ltd.,Technology,France,Groq,2022,7967,24,1359,27.9,I love using AI—it makes my job easier and more fun. It changed how we communicate internally.
+"Miller, Espinoza and Joseph Pvt. Ltd.",Entertainment,South Korea,LLaMA,2023,12782,6,9021,24.2,"Mixed responses—management excited, staff feel uncertain. Some departments feel left behind."
+Barnes-Chen Pvt. Ltd.,Manufacturing,UK,Mixtral,2023,14974,26,16677,10.5,"We now finish tasks faster, but some older employees are struggling. Managers were initially skeptical."
+Houston-Lopez Pvt. Ltd.,Legal Services,France,ChatGPT,2024,7210,26,950,4.3,"Productivity increased, but theres anxiety about job security. Monthly town halls discuss the AI rollout."
+Crawford Inc Pvt. Ltd.,Utilities,Canada,Groq,2022,13573,3,23223,20.7,"Mixed responses—management excited, staff feel uncertain. Internal newsletters now highlight AI use cases."
+Johnson-Murray Pvt. Ltd.,Retail,UAE,Claude,2023,1288,22,8303,10.0,Theres concern that AI will replace some of us soon. Clients now expect faster results due to AI use.
+Nichols-Haley Pvt. Ltd.,Education,South Africa,Claude,2023,12418,30,16481,7.3,"AI helped me reduce repetitive tasks, but learning curve was steep. Clients now expect faster results due to AI use."
+West-Hanson Pvt. Ltd.,Defense,France,Gemini,2024,13464,30,20117,11.0,"AI helped me reduce repetitive tasks, but learning curve was steep. Monthly town halls discuss the AI rollout."
+Macias-Taylor Pvt. Ltd.,Healthcare,South Africa,Groq,2024,11953,26,3961,29.9,Theres concern that AI will replace some of us soon. Managers were initially skeptical.
+Patel Inc Pvt. Ltd.,Defense,South Africa,Mixtral,2024,11886,21,7522,33.7,"AI helped me reduce repetitive tasks, but learning curve was steep. Overall, its a big shift."
+Sawyer LLC Pvt. Ltd.,Entertainment,UAE,Gemini,2023,5765,26,17160,19.0,"AI helped me reduce repetitive tasks, but learning curve was steep. Clients now expect faster results due to AI use."
+Rojas LLC Pvt. Ltd.,Legal Services,USA,Groq,2022,6302,18,13996,4.3,"AI helped me reduce repetitive tasks, but learning curve was steep. Monthly town halls discuss the AI rollout."
+Patterson Ltd Pvt. Ltd.,Telecom,South Africa,Claude,2022,1871,10,9421,20.6,New roles are exciting; transition was smoother than expected. Monthly town halls discuss the AI rollout.
+Myers PLC Pvt. Ltd.,Retail,France,Mixtral,2024,3181,16,12119,32.9,"We now finish tasks faster, but some older employees are struggling. It changed how we communicate internally."
+"Smith, Hendrix and Pitts Pvt. Ltd.",Technology,South Korea,LLaMA,2022,12875,4,2204,32.0,Theres concern that AI will replace some of us soon. Job rotations have increased.
+Harris-Vang Pvt. Ltd.,Education,Singapore,Gemini,2024,3834,3,15449,24.6,"Mixed responses—management excited, staff feel uncertain. Clients now expect faster results due to AI use."
+Mcdonald-Rose Pvt. Ltd.,Telecom,Germany,ChatGPT,2022,9173,25,14041,19.6,Our workflows have improved drastically with generative AI. My team adapted faster than others.
+"Ramirez, Price and Parker Pvt. Ltd.",Utilities,Singapore,Mixtral,2023,4432,6,7382,27.6,"We now finish tasks faster, but some older employees are struggling. Clients now expect faster results due to AI use."
+Kelly Ltd Pvt. Ltd.,Technology,UAE,ChatGPT,2022,15289,14,23611,19.5,Our workflows have improved drastically with generative AI. Internal newsletters now highlight AI use cases.
+Bullock PLC Pvt. Ltd.,Education,Japan,Claude,2024,9109,21,18456,26.5,I love using AI—it makes my job easier and more fun. Job rotations have increased.
+"Daniel, Thomas and Peters Pvt. Ltd.",Retail,Canada,Gemini,2024,17999,7,12176,31.8,"Productivity increased, but theres anxiety about job security. My team adapted faster than others."
+"Stafford, Cole and Carpenter Pvt. Ltd.",Defense,Brazil,LLaMA,2024,6172,28,23512,20.7,"New roles are exciting; transition was smoother than expected. Overall, its a big shift."
+Flores-Miller Pvt. Ltd.,Healthcare,UK,Groq,2022,16593,4,21448,19.2,Collaboration improved; documentation and meetings are more efficient. It changed how we communicate internally.
+"Kemp, Wilson and Cox Pvt. Ltd.",Manufacturing,Australia,Groq,2023,8049,7,21061,21.9,Our workflows have improved drastically with generative AI. HR hosted webinars weekly.
+"Parker, Crosby and Abbott Pvt. Ltd.",Manufacturing,South Korea,Claude,2022,13306,3,7186,27.5,Theres concern that AI will replace some of us soon. My team adapted faster than others.
+Simpson Group Pvt. Ltd.,Education,Canada,Gemini,2023,11294,18,23759,8.9,"I love using AI—it makes my job easier and more fun. Overall, its a big shift."
+"Krause, Evans and Anderson Pvt. Ltd.",Education,Canada,Claude,2024,17496,9,3959,34.4,New roles are exciting; transition was smoother than expected. Monthly town halls discuss the AI rollout.
+"Conrad, Stanley and Flowers Pvt. Ltd.",Hospitality,Switzerland,LLaMA,2023,6754,21,10780,26.0,"Productivity increased, but theres anxiety about job security. Overall, its a big shift."
+"Clark, Knapp and Rodgers Pvt. Ltd.",Finance,USA,Gemini,2023,7462,20,21286,3.7,Our workflows have improved drastically with generative AI. Managers were initially skeptical.
+Mills Inc Pvt. Ltd.,Education,Australia,Mixtral,2022,12520,13,976,3.1,"AI helped me reduce repetitive tasks, but learning curve was steep. Monthly town halls discuss the AI rollout."
+"Warren, Sims and Douglas Pvt. Ltd.",Advertising,Singapore,LLaMA,2023,5280,20,6998,2.6,"Productivity increased, but theres anxiety about job security. It changed how we communicate internally."
+"White, Hardy and Williams Pvt. Ltd.",Finance,Japan,Gemini,2023,13745,14,8572,15.5,Collaboration improved; documentation and meetings are more efficient. Some departments feel left behind.
+Carroll-Murphy Pvt. Ltd.,Education,Brazil,Groq,2022,15485,17,24294,24.2,Our workflows have improved drastically with generative AI. My team adapted faster than others.
+Delgado Inc Pvt. Ltd.,Education,South Korea,Groq,2023,13065,2,5655,33.9,I love using AI—it makes my job easier and more fun. Clients now expect faster results due to AI use.
+Harris PLC Pvt. Ltd.,Manufacturing,Singapore,Mixtral,2022,4987,20,8582,28.9,"AI helped me reduce repetitive tasks, but learning curve was steep. Internal newsletters now highlight AI use cases."
+"Gutierrez, Acosta and Lucero Pvt. Ltd.",Transportation,Singapore,Mixtral,2023,9826,29,15547,34.7,I love using AI—it makes my job easier and more fun. Managers were initially skeptical.
+Phillips-Mcgee Pvt. Ltd.,Transportation,UK,ChatGPT,2022,10057,2,22865,4.8,"Mixed responses—management excited, staff feel uncertain. Monthly town halls discuss the AI rollout."
+Palmer LLC Pvt. Ltd.,Finance,France,Mixtral,2023,9020,9,5214,5.5,Collaboration improved; documentation and meetings are more efficient. Clients now expect faster results due to AI use.
+Guerra-Murphy Pvt. Ltd.,Technology,Singapore,Mixtral,2022,17224,5,6104,14.3,"AI helped me reduce repetitive tasks, but learning curve was steep. Clients now expect faster results due to AI use."
+"Bauer, Ware and Davis Pvt. Ltd.",Advertising,Germany,Groq,2024,3411,1,2988,26.3,"Job roles have shifted a lot, which is both good and scary. My team adapted faster than others."
+Johnson Group Pvt. Ltd.,Entertainment,Singapore,LLaMA,2023,3308,3,20668,21.7,"Our workflows have improved drastically with generative AI. Overall, its a big shift."
+Reynolds-Thomas Pvt. Ltd.,Telecom,USA,ChatGPT,2024,16208,1,1541,19.3,New roles are exciting; transition was smoother than expected. Internal newsletters now highlight AI use cases.
+"Mcknight, Johnson and Scott Pvt. Ltd.",Education,Canada,ChatGPT,2024,18157,6,3537,18.3,"Productivity increased, but theres anxiety about job security. Monthly town halls discuss the AI rollout."
+Dillon-Henry Pvt. Ltd.,Hospitality,India,Mixtral,2024,19194,30,6701,26.4,"Productivity increased, but theres anxiety about job security. Managers were initially skeptical."
+"Wheeler, Carrillo and Miller Pvt. Ltd.",Legal Services,Singapore,Gemini,2023,5976,4,8867,26.0,Our workflows have improved drastically with generative AI. Job rotations have increased.
+Brown LLC Pvt. Ltd.,Advertising,France,Groq,2023,1782,16,16320,23.1,"We now finish tasks faster, but some older employees are struggling. Some departments feel left behind."
+"Gross, Nelson and Roth Pvt. Ltd.",Finance,Australia,Gemini,2024,7299,18,17471,17.8,"Mixed responses—management excited, staff feel uncertain. Monthly town halls discuss the AI rollout."
+Coleman LLC Pvt. Ltd.,Healthcare,UK,Groq,2023,7937,3,1368,3.8,"We now finish tasks faster, but some older employees are struggling. Overall, its a big shift."
+King-Curtis Pvt. Ltd.,Technology,Singapore,ChatGPT,2023,19863,25,21630,12.2,I love using AI—it makes my job easier and more fun. My team adapted faster than others.
+Pierce PLC Pvt. Ltd.,Transportation,Brazil,Groq,2022,6476,23,4001,14.1,"Productivity increased, but theres anxiety about job security. My team adapted faster than others."
+Adams-Paul Pvt. Ltd.,Entertainment,France,Claude,2024,13221,22,13225,2.7,"Mixed responses—management excited, staff feel uncertain. Some departments feel left behind."
+"Thompson, Garcia and Trevino Pvt. Ltd.",Retail,France,Groq,2024,4900,15,24023,23.7,"AI helped me reduce repetitive tasks, but learning curve was steep. Managers were initially skeptical."
+Wilson and Sons Pvt. Ltd.,Finance,USA,LLaMA,2023,1114,24,1136,20.4,Collaboration improved; documentation and meetings are more efficient. Clients now expect faster results due to AI use.
+"Ruiz, Ford and Paul Pvt. Ltd.",Retail,Australia,Groq,2024,1812,12,12829,9.7,"Job roles have shifted a lot, which is both good and scary. HR hosted webinars weekly."
+Lang-Cervantes Pvt. Ltd.,Retail,USA,ChatGPT,2024,12014,3,20270,18.5,"Job roles have shifted a lot, which is both good and scary. Internal newsletters now highlight AI use cases."
+Drake-Martinez Pvt. Ltd.,Legal Services,India,Claude,2024,10998,14,8694,12.9,"We now finish tasks faster, but some older employees are struggling. Some departments feel left behind."
+Matthews LLC Pvt. Ltd.,Healthcare,Canada,ChatGPT,2024,4771,24,8994,10.5,"Our workflows have improved drastically with generative AI. Overall, its a big shift."
+"Lewis, Torres and Jones Pvt. Ltd.",Manufacturing,Switzerland,Gemini,2022,9047,27,2537,34.2,Collaboration improved; documentation and meetings are more efficient. HR hosted webinars weekly.
+"Friedman, Hall and Sanchez Pvt. Ltd.",Entertainment,Germany,Gemini,2024,14936,4,2633,13.7,"Mixed responses—management excited, staff feel uncertain. HR hosted webinars weekly."
+Webster Ltd Pvt. Ltd.,Telecom,France,LLaMA,2024,18082,19,9414,30.9,"Job roles have shifted a lot, which is both good and scary. Managers were initially skeptical."
+"Walters, Sanford and Jones Pvt. Ltd.",Transportation,India,ChatGPT,2023,1977,14,3348,5.4,Collaboration improved; documentation and meetings are more efficient. Internal newsletters now highlight AI use cases.
+Cummings and Sons Pvt. Ltd.,Defense,UK,Groq,2022,15619,23,23276,31.6,I love using AI—it makes my job easier and more fun. HR hosted webinars weekly.
+"Hurley, Murphy and Beasley Pvt. Ltd.",Finance,Canada,Gemini,2022,5843,29,7913,11.5,Our workflows have improved drastically with generative AI. Monthly town halls discuss the AI rollout.
+White LLC Pvt. Ltd.,Technology,Canada,Groq,2023,18010,21,20467,11.9,"Mixed responses—management excited, staff feel uncertain. Managers were initially skeptical."
+Castillo-Conrad Pvt. Ltd.,Retail,Brazil,Gemini,2022,2158,12,7235,29.5,Theres concern that AI will replace some of us soon. Monthly town halls discuss the AI rollout.
+Garcia-Jensen Pvt. Ltd.,Advertising,USA,Mixtral,2023,12990,28,18572,23.0,New roles are exciting; transition was smoother than expected. My team adapted faster than others.
+Melendez Group Pvt. Ltd.,Retail,Japan,Gemini,2023,13578,18,22775,4.3,"Productivity increased, but theres anxiety about job security. Clients now expect faster results due to AI use."
+Reed LLC Pvt. Ltd.,Education,Australia,Claude,2022,8627,8,11870,19.5,"Productivity increased, but theres anxiety about job security. HR hosted webinars weekly."
+"Stokes, Lee and Thompson Pvt. Ltd.",Defense,Germany,Claude,2023,14876,30,3982,29.3,I love using AI—it makes my job easier and more fun. Some departments feel left behind.
+"Collins, Christian and Steele Pvt. Ltd.",Transportation,UK,Claude,2023,11083,7,19507,14.8,"We now finish tasks faster, but some older employees are struggling. Overall, its a big shift."
+Jenkins-Dixon Pvt. Ltd.,Utilities,USA,Mixtral,2023,6676,25,12093,15.1,"Mixed responses—management excited, staff feel uncertain. Job rotations have increased."
+"Miller, Long and Wells Pvt. Ltd.",Manufacturing,Canada,ChatGPT,2022,17158,30,7550,18.8,Collaboration improved; documentation and meetings are more efficient. Managers were initially skeptical.
+Reyes-York Pvt. Ltd.,Telecom,South Africa,Gemini,2024,13293,28,13467,14.2,"We now finish tasks faster, but some older employees are struggling. Some departments feel left behind."
+Kirk Group Pvt. Ltd.,Hospitality,India,Mixtral,2022,104,2,17595,14.9,"Productivity increased, but theres anxiety about job security. Clients now expect faster results due to AI use."
+"Morton, Vaughn and Banks Pvt. Ltd.",Technology,Singapore,ChatGPT,2022,18034,3,24855,34.2,"AI helped me reduce repetitive tasks, but learning curve was steep. My team adapted faster than others."
+"Leach, Williams and Higgins Pvt. Ltd.",Retail,South Africa,Mixtral,2024,12124,2,2432,9.0,"AI helped me reduce repetitive tasks, but learning curve was steep. Overall, its a big shift."
+"Torres, Allen and Taylor Pvt. Ltd.",Finance,Brazil,Groq,2023,2600,1,2571,13.1,Theres concern that AI will replace some of us soon. My team adapted faster than others.
+Swanson LLC Pvt. Ltd.,Retail,Australia,Groq,2023,16328,30,17515,30.8,"Mixed responses—management excited, staff feel uncertain. Clients now expect faster results due to AI use."
+Simmons-Harris Pvt. Ltd.,Advertising,France,ChatGPT,2022,16422,30,18196,31.5,Our workflows have improved drastically with generative AI. HR hosted webinars weekly.
+Reyes-Holland Pvt. Ltd.,Telecom,Australia,ChatGPT,2022,17027,27,690,28.8,"AI helped me reduce repetitive tasks, but learning curve was steep. Managers were initially skeptical."
+"Roberts, Manning and Solis Pvt. Ltd.",Utilities,Canada,Gemini,2024,8692,10,10850,12.7,Our workflows have improved drastically with generative AI. HR hosted webinars weekly.
+Jones-Collins Pvt. Ltd.,Legal Services,Brazil,Mixtral,2024,9854,10,11112,17.3,"AI helped me reduce repetitive tasks, but learning curve was steep. Internal newsletters now highlight AI use cases."
+Hill and Sons Pvt. Ltd.,Utilities,USA,Groq,2024,15633,3,12066,30.3,"Job roles have shifted a lot, which is both good and scary. It changed how we communicate internally."
+"Baker, Greene and Ortiz Pvt. Ltd.",Transportation,Singapore,Claude,2023,14329,3,5067,25.3,"I love using AI—it makes my job easier and more fun. Overall, its a big shift."
